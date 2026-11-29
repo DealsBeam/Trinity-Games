@@ -1,5 +1,11 @@
 [
  {
+  "at": "2026-11-29",
+  "type": "release",
+  "repo": "Supermedo/uncharted_pc",
+  "tag": "v0.3.16"
+ },
+ {
   "at": "2026-11-28",
   "type": "release",
   "repo": "valentderah/totk-pc-recomp",
