@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-03",
+  "type": "release",
+  "repo": "sonicnext-dev/MarathonRecomp",
+  "tag": "v1.0.1"
+ },
+ {
+  "at": "2026-12-03",
+  "type": "release",
+  "repo": "morerokk/MHGURecomp",
+  "tag": "0.21.2"
+ },
+ {
+  "at": "2026-12-03",
+  "type": "release",
+  "repo": "Dittobyte/Recompia",
+  "tag": "v0.22.5"
+ },
+ {
   "at": "2026-12-01",
   "type": "release",
   "repo": "morerokk/MHGURecomp",
