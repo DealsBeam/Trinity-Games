@@ -10260,8 +10260,16 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Banjo: Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Banjo-Kazooie",
+  "summary": "Banjo: Recompiled is a native static recompilation of Banjo-Kazooie with widescreen, high frame rates and mod support. It requires your own US 1.0 ROM and ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Banjo+Kazooie+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "banteg/crimson": {
   "repo": "banteg/crimson",
@@ -26424,8 +26432,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dethrace",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Carmageddon",
+  "summary": "Dethrace rebuilds the 1997 Carmageddon engine to run natively on modern systems. It ships no game content and expects you to use data from your own copy of the original game.",
+  "buy": "https://www.amazon.com/s?k=Carmageddon+PC+game&tag=indkin-20"
  },
  "dethrace-labs/rec2": {
   "repo": "dethrace-labs/rec2",
@@ -27120,8 +27135,15 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DevilutionX",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Diablo",
+  "summary": "DevilutionX is a modern source port of the original Diablo with cross-platform builds, bug fixes and quality-of-life options. It requires your own copy of the game data.",
+  "buy": "https://www.amazon.com/s?k=Diablo+PC+game&tag=indkin-20"
  },
  "dickblackshack/days-of-thunder-nes-unpublished": {
   "repo": "DickBlackshack/Days-of-Thunder-NES-Unpublished",
@@ -43966,8 +43988,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SpaghettiKart",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mario Kart 64",
+  "summary": "SpaghettiKart turns Mario Kart 64 into a native PC port with widescreen, higher frame rates and modern rendering options. It does not include the game, so you need your own US ROM.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+64+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harbourmasters/starship": {
   "repo": "HarbourMasters/Starship",
@@ -50054,8 +50084,16 @@
    "topic:n64recomp"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Snap64 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Pokémon Snap",
+  "summary": "Snap64 Recomp is a native static recompilation of Pokémon Snap with optional enhancements and mod support. It requires your own N64 dump and does not include any game assets.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Snap+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jackgllghr/bigmission-recomp": {
   "repo": "jackgllghr/bigmission-recomp",
@@ -81629,8 +81667,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenGOAL",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Jak and Daxter trilogy",
+  "summary": "OpenGOAL brings the Jak and Daxter trilogy to PC by rebuilding the games from their original GOAL code. Jak 1 is complete, Jak 2 is in beta and Jak 3 is still in progress; you supply your own game data.",
+  "buy": "https://www.amazon.com/s?k=Jak+and+Daxter+PS2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "open-ribbon/open-ribbon": {
   "repo": "open-ribbon/open-ribbon",
@@ -129431,8 +129477,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Emerald 3DS",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Pokémon Emerald",
+  "summary": "Emerald 3DS is a native Nintendo 3DS port of Pokémon Emerald with dual-screen play, touch controls and an optional voxel overworld. It builds its game data from your own supported ROM.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Emerald+Game+Boy+Advance&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "zaneavernathy/fireemblem5": {
   "repo": "ZaneAvernathy/FireEmblem5",
@@ -130073,8 +130127,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Wind Waker HD Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii U",
+  "original": "The Legend of Zelda: The Wind Waker HD",
+  "summary": "The Wind Waker HD Recomp is a static recompilation of the Wii U game for modern systems, using native Metal or Vulkan rendering without Cemu. You need your own Wii U copy; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Legend+of+Zelda+Wind+Waker+HD+Wii+U&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "zelkin1/fe-awakening-recomp": {
   "repo": "Zelkin1/fe-awakening-recomp",
@@ -130793,8 +130855,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "re:Blue",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Blue Dragon",
+  "summary": "re:Blue rebuilds Blue Dragon as a native application for modern PCs, adding higher frame rates, modern resolutions and mod support. You need your own three-disc set; no game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Blue+Dragon+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "zombieman1041/blakedawesomenaughts": {
   "repo": "zombieman1041/BlakedAwesomenaughts",
@@ -130916,8 +130986,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "G-Diffuser",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "F-Zero X",
+  "summary": "G-Diffuser is a native F-Zero X port built from its decompilation, with widescreen, shaders and 64DD Expansion Kit support. It ships no game data and needs your own US ROM and disk image.",
+  "buy": "https://www.amazon.com/s?k=F-Zero+X+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "zortos293/lichii": {
   "repo": "zortos293/Lichii",
