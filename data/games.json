@@ -35742,8 +35742,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War III Remastered",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "God of War III Remastered",
+  "summary": "SpartanPort runs God of War III Remastered from a PS4 dump on Windows and Linux, executing the game's x86-64 code directly and using shadPS4's Vulkan renderer for graphics. It adds a launcher, controller icons, upscaling and frame-rate options up to 240 fps; the campaign was played from start to finish in testing, and no game files are bundled.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+III+Remastered+PS4&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "femloy/opentower": {
   "repo": "femloy/OpenTower",
@@ -35967,8 +35975,16 @@
    "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Forza Horizon: ReImagined",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Forza Horizon",
+  "summary": "Forza Horizon: ReImagined statically recompiles the 2012 Xbox 360 racer to run natively on Windows and Linux. Its launcher builds the game on your PC from your own disc or package, supports Title Update 4 and the DLC, and restores online play through a public or self-hosted server. No game code or data is included.",
+  "buy": "https://www.amazon.com/s?k=Forza+Horizon+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ficed/braver": {
   "repo": "ficed/Braver",
@@ -44418,8 +44434,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Last Guardian",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "The Last Guardian",
+  "summary": "This port runs the PS4 version of The Last Guardian natively on Windows and Linux. The game's own x86-64 code runs through a custom runtime while the shadPS4 video core translates graphics to Vulkan; it targets a stable 30 fps with experimental 60 fps and unlocked modes. You need your own game dump, and audio requires a system module copied from your own console firmware.",
+  "buy": "https://www.amazon.com/s?k=The+Last+Guardian+PS4&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "hayatog/tlou_pc": {
   "repo": "HayatoG/tlou_pc",
@@ -58446,8 +58470,15 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Halo 2 Decompilation",
+  "type": "decomp",
+  "platform": "Xbox",
+  "original": "Halo 2",
+  "summary": "Halo 2 Decompilation recreates the original Xbox game's code in C and C++ and checks each function against the retail executable. All 1,436 Havok functions and about 88% of the game's own functions now match byte for byte, with 70.55% of all in-scope functions matched; the project is still working toward a complete build. It contains no game assets, executable, SDK files or leaked source.",
+  "buy": "https://www.amazon.com/s?k=Halo+2+Xbox&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "kitaaaaaa/oratan-recomp": {
   "repo": "kitaaaaaa/Oratan-recomp",
