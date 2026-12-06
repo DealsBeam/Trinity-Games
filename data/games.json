@@ -556,7 +556,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:13Z",
+  "pushedAt": "2026-12-06T19:41:56Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -1237,7 +1237,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:01:10Z",
+  "pushedAt": "2026-12-06T19:22:33Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -1582,8 +1582,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -1664,7 +1663,7 @@
   "repo": "AbdelmoumenDeghbouche/wipeout_pc",
   "url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc",
   "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
-  "stars": 420,
+  "stars": 421,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-28T10:11:21Z",
@@ -1739,7 +1738,7 @@
   "repo": "abedegno/borland-reborn",
   "url": "https://github.com/abedegno/borland-reborn",
   "description": "Borland's DOS compilers, recovered as source that rebuilds the original binaries byte for byte. First up: Borland C++ 2.0's BCC.EXE.",
-  "stars": 493,
+  "stars": 494,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T13:51:51Z",
@@ -2525,7 +2524,7 @@
   "repo": "adriadam10/mkw-recomp",
   "url": "https://github.com/adriadam10/mkw-recomp",
   "description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
-  "stars": 2082,
+  "stars": 2083,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:08:08Z",
@@ -3191,7 +3190,7 @@
   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
   "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
   "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-  "stars": 1072,
+  "stars": 1073,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T07:21:25Z",
@@ -3411,7 +3410,7 @@
   "repo": "AIshihzong/awesome-reverse-engineer-anything",
   "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything",
   "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
-  "stars": 1145,
+  "stars": 1146,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T13:49:22Z",
@@ -3431,7 +3430,7 @@
   "repo": "AIshihzong/awesome-switch-recomp",
   "url": "https://github.com/AIshihzong/awesome-switch-recomp",
   "description": "Awesome Switch Recomp: list of Nintendo Switch and Switch 2 static recompilation (recomp) projects and native ports. Play your own Switch games on iPhone, iPad, Mac, PC, Android and Steam Deck. Bring-your-own-copy only: no ROMs, no keys. Bilingual EN/中文.",
-  "stars": 24,
+  "stars": 25,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-30T13:39:05Z",
@@ -3830,7 +3829,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:59:12Z",
+  "pushedAt": "2026-12-06T19:48:45Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.5",
@@ -3851,7 +3850,7 @@
   "repo": "Alano6678/hwaoi-recomp",
   "url": "https://github.com/Alano6678/hwaoi-recomp",
   "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
-  "stars": 133,
+  "stars": 134,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-25T20:01:23Z",
@@ -4098,7 +4097,7 @@
   "repo": "alesson000/Dark-Souls-2-RECOMP-ARM64",
   "url": "https://github.com/alesson000/Dark-Souls-2-RECOMP-ARM64",
   "description": null,
-  "stars": 38,
+  "stars": 39,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-23T23:21:16Z",
@@ -5854,7 +5853,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:03:12Z",
+  "pushedAt": "2026-12-06T19:43:20Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -6464,7 +6463,7 @@
   "repo": "andrei-drexler/ironwail",
   "url": "https://github.com/andrei-drexler/ironwail",
   "description": "High-performance QuakeSpasm fork",
-  "stars": 1170,
+  "stars": 1169,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-11-17T18:38:39Z",
@@ -6571,7 +6570,7 @@
   "repo": "AndrewAltimit/legend-of-legaia-re",
   "url": "https://github.com/AndrewAltimit/legend-of-legaia-re",
   "description": "Reverse-engineering Legend of Legaia (PSX, 1999): Ghidra-traced format documentation, Rust extractors for every asset on the disc, and an engine reimplementation targeting wgpu/SDL3 with optional WASM.  BYO-disc model, no assets distributed.",
-  "stars": 47,
+  "stars": 48,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T21:49:37Z",
@@ -6757,11 +6756,11 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:44:04Z",
+  "pushedAt": "2026-12-06T19:51:19Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.2.0",
-   "date": "2026-12-06T17:25:09Z"
+   "tag": "v0.2.1",
+   "date": "2026-12-06T19:31:59Z"
   },
   "sources": [
    "topic:static-recompilation"
@@ -7058,8 +7057,7 @@
   },
   "sources": [
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:pc-port"
+   "native-ports"
   ],
   "firstSeen": "2026-11-29",
   "approved": false,
@@ -7069,7 +7067,7 @@
   "repo": "angstsmurf/spatterlight",
   "url": "https://github.com/angstsmurf/spatterlight",
   "description": "Updated fork of Spatterlight",
-  "stars": 143,
+  "stars": 144,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-27T20:25:42Z",
@@ -7518,7 +7516,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T00:48:49Z",
+  "pushedAt": "2026-12-06T19:30:13Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -7543,8 +7541,7 @@
   },
   "sources": [
    "topic:decompilation",
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-12-05",
   "approved": false,
@@ -7779,7 +7776,7 @@
   "repo": "aoxzh/bayo3-recomp",
   "url": "https://github.com/aoxzh/bayo3-recomp",
   "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files.",
-  "stars": 64,
+  "stars": 65,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-30T16:39:47Z",
@@ -7899,7 +7896,7 @@
   "repo": "apexJCL/automodellista-recomp",
   "url": "https://github.com/apexJCL/automodellista-recomp",
   "description": "Auto Modellista — xbox recomp",
-  "stars": 35,
+  "stars": 39,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T04:04:32Z",
@@ -8028,7 +8025,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:33:14Z",
+  "pushedAt": "2026-12-06T19:45:06Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -8410,7 +8407,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:50Z",
+  "pushedAt": "2026-12-06T19:27:34Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -9786,7 +9783,7 @@
   "repo": "AureoLightz/CitroWaker",
   "url": "https://github.com/AureoLightz/CitroWaker",
   "description": "An experimental native Wind Waker port for New Nintendo 3DS. Built on SwitchWaker and Aurora, with a GX-to-PICA renderer.",
-  "stars": 79,
+  "stars": 80,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T01:38:25Z",
@@ -10012,7 +10009,7 @@
   "repo": "Awakenchan/LanternEngine",
   "url": "https://github.com/Awakenchan/LanternEngine",
   "description": "Lantern Engine: run your own copy of Bloodborne on Windows. A launcher and engine where the game's code runs natively; bring your own game dump.",
-  "stars": 2106,
+  "stars": 2107,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-17T06:48:41Z",
@@ -10035,7 +10032,7 @@
   "repo": "Awis13/liberty-pro-max",
   "url": "https://github.com/Awis13/liberty-pro-max",
   "description": "GTA IV (PC 1.0.8.0) statically recompiled to run natively on Apple silicon Macs and iPads (Apple TV experimental): Metal renderer, the episodes, ~100 fixes, saves through iCloud. Build it from your own copy with the Builder app; no game data included.",
-  "stars": 361,
+  "stars": 362,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-29T12:58:11Z",
@@ -10163,7 +10160,7 @@
   "repo": "ayozetr/bloodborne_linux",
   "url": "https://github.com/ayozetr/bloodborne_linux",
   "description": "Bloodborne running natively on Linux and the Steam Deck, built on bbport: online play and Seamless Co-op, unlocked FPS, ultrawide, FSR and DLSS, any controller, trophies, Add to Steam and a self-updating AppImage. Requires your own legally dumped copy of the game.",
-  "stars": 202,
+  "stars": 203,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-05T14:50:52Z",
@@ -10250,7 +10247,7 @@
   "stars": 198,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:48:44Z",
+  "pushedAt": "2026-12-06T19:12:03Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -10270,7 +10267,7 @@
   "stars": 198,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:48:44Z",
+  "pushedAt": "2026-12-06T19:12:03Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -10450,7 +10447,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T04:30:17Z",
+  "pushedAt": "2026-12-06T19:15:48Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -10881,7 +10878,7 @@
   "repo": "batinium/gta-stories-recompiled",
   "url": "https://github.com/batinium/gta-stories-recompiled",
   "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
-  "stars": 110,
+  "stars": 111,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T16:40:47Z",
@@ -10967,8 +10964,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:static-recompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -11037,7 +11033,7 @@
   "repo": "bc160201983/GoW-Ascension-Recomp",
   "url": "https://github.com/bc160201983/GoW-Ascension-Recomp",
   "description": "Static recompilation of God of War: Ascension (PS3) to native Windows. Bring your own game. Single player and community online multiplayer.",
-  "stars": 293,
+  "stars": 295,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T01:43:44Z",
@@ -11859,7 +11855,7 @@
   "repo": "bhuiyah/ff7-recomp-android",
   "url": "https://github.com/bhuiyah/ff7-recomp-android",
   "description": "FINAL FANTASY VII (PC) statically recompiled to native ARM64 Android, with an FFNx renderer and a 7th Heaven-style mod launcher. No game files included.",
-  "stars": 152,
+  "stars": 153,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T22:53:08Z",
@@ -12025,7 +12021,7 @@
   "repo": "bigmak94/GalaxyQuest",
   "url": "https://github.com/bigmak94/GalaxyQuest",
   "description": "GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (Claude Opus 5.5 in Claude Code).",
-  "stars": 146,
+  "stars": 147,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-26T12:09:14Z",
@@ -12359,7 +12355,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:31:14Z",
+  "pushedAt": "2026-12-06T19:44:34Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v3.4.2",
@@ -13974,10 +13970,10 @@
   "repo": "boykopovar/AnyPS5",
   "url": "https://github.com/boykopovar/AnyPS5",
   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-  "stars": 63791,
+  "stars": 63792,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:41:06Z",
+  "pushedAt": "2026-12-06T19:40:20Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v0.1.5",
@@ -14045,7 +14041,7 @@
   "repo": "Brandon04Gonzalez/p5r-android",
   "url": "https://github.com/Brandon04Gonzalez/p5r-android",
   "description": "Persona 5 Royal for Android: a native port that runs your own dump (the APK holds no game code or data)",
-  "stars": 285,
+  "stars": 286,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-20T11:40:58Z",
@@ -14399,7 +14395,7 @@
   "stars": 1547,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:10:43Z",
+  "pushedAt": "2026-12-06T19:48:37Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v1.15.1",
@@ -15070,7 +15066,7 @@
   "repo": "Buku313/Skate3-Mobile",
   "url": "https://github.com/Buku313/Skate3-Mobile",
   "description": "Play Skate 3 natively on Android. Download one APK, select your own ISO, and skate. ARM64 recompilation with Vulkan rendering.",
-  "stars": 292,
+  "stars": 293,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-16T00:08:01Z",
@@ -15151,7 +15147,7 @@
   "stars": 28,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T21:29:51Z",
+  "pushedAt": "2026-12-06T19:46:49Z",
   "license": null,
   "release": null,
   "sources": [
@@ -15170,7 +15166,7 @@
   "stars": 24,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T13:20:57Z",
+  "pushedAt": "2026-12-06T19:47:30Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -15268,7 +15264,7 @@
   "stars": 58,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:41:25Z",
+  "pushedAt": "2026-12-06T19:27:44Z",
   "license": "MIT",
   "release": {
    "tag": "v1.6.4",
@@ -15463,7 +15459,7 @@
   "stars": 68,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:59:29Z",
+  "pushedAt": "2026-12-06T19:39:56Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.14.1",
@@ -15953,8 +15949,7 @@
    "date": "2026-12-05T12:44:35Z"
   },
   "sources": [
-   "native-ports",
-   "topic:pc-port"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -16659,7 +16654,7 @@
   "repo": "Card-Forge/forge",
   "url": "https://github.com/Card-Forge/forge",
   "description": "An unofficial rules engine for the world's greatest card game.",
-  "stars": 2955,
+  "stars": 2954,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:23:59Z",
@@ -16940,8 +16935,8 @@
   "pushedAt": "2026-12-06T13:22:18Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "cataclysm-tlg-1.0-2026-12-03-1136",
-   "date": "2026-12-03T11:37:02Z"
+   "tag": "cataclysm-tlg-1.0-2026-12-06-1322",
+   "date": "2026-12-06T13:22:18Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -17090,8 +17085,7 @@
    "date": "2026-11-08T12:28:29Z"
   },
   "sources": [
-   "native-ports",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -17573,7 +17567,7 @@
   "stars": 19,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T10:26:26Z",
+  "pushedAt": "2026-12-06T19:33:06Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -18246,7 +18240,7 @@
   "repo": "CharlotteCross1998/awesome-game-decompilations",
   "url": "https://github.com/CharlotteCross1998/awesome-game-decompilations",
   "description": "A curated list of awesome game decompilations, recompilations and disassemblies.",
-  "stars": 880,
+  "stars": 879,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-14T22:12:50Z",
@@ -18271,7 +18265,7 @@
   "stars": 226,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:02Z",
+  "pushedAt": "2026-12-06T19:41:52Z",
   "license": "MIT",
   "release": {
    "tag": "v0.6.1",
@@ -19660,11 +19654,11 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T00:25:33Z",
+  "pushedAt": "2026-12-06T19:06:06Z",
   "license": "MIT",
   "release": {
-   "tag": "set-v0.1.2",
-   "date": "2026-12-06T00:23:12Z"
+   "tag": "set-v0.1.3",
+   "date": "2026-12-06T19:06:07Z"
   },
   "sources": [
    "topic:pc-port"
@@ -19917,7 +19911,7 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:54:07Z",
+  "pushedAt": "2026-12-06T19:42:19Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -20293,7 +20287,7 @@
   "repo": "CleverRaven/Cataclysm-DDA",
   "url": "https://github.com/CleverRaven/Cataclysm-DDA",
   "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
-  "stars": 13621,
+  "stars": 13622,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:50:52Z",
@@ -20430,7 +20424,7 @@
   "repo": "Cloudiny/totk-ps5-recomp",
   "url": "https://github.com/Cloudiny/totk-ps5-recomp",
   "description": "Native PlayStation 5 port & all-in-one Linux AppImage builder for Tears of the Kingdom (PPSA99199) — 1440p @ 120Hz, AMD FSR 3.1.5 Frame Gen, 38 PS5 Trophies, DualSense & GameBanana Mod Browser",
-  "stars": 25,
+  "stars": 26,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T08:40:51Z",
@@ -20616,7 +20610,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:40:44Z",
+  "pushedAt": "2026-12-06T19:43:04Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.13.1",
@@ -21852,7 +21846,7 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:40:44Z",
+  "pushedAt": "2026-12-06T19:09:40Z",
   "license": null,
   "release": null,
   "sources": [
@@ -21944,14 +21938,15 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-11-16T22:21:11Z",
+  "pushedAt": "2026-12-06T19:03:38Z",
   "license": null,
   "release": null,
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "samidy-decomps"
+   "samidy-decomps",
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -23310,7 +23305,7 @@
   "repo": "CTR-tools/CTR-ModSDK",
   "url": "https://github.com/CTR-tools/CTR-ModSDK",
   "description": "ModSDK - a modding toolkit to create mods for Crash Team Racing in C. This repository also houses an effort to fully decompile and reverse-engineer CTR in C.",
-  "stars": 462,
+  "stars": 461,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-07-05T11:20:07Z",
@@ -23448,7 +23443,7 @@
   "repo": "cuesta4/GOW3rehooked",
   "url": "https://github.com/cuesta4/GOW3rehooked",
   "description": "GOW3rehooked - the definitive GOW3 Remastered experience on PC. ",
-  "stars": 442,
+  "stars": 443,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T00:35:57Z",
@@ -24385,7 +24380,7 @@
   "repo": "dalves408/nhlhitzpro-recomp",
   "url": "https://github.com/dalves408/nhlhitzpro-recomp",
   "description": "NHL Hitz Pro (Xbox, 2003) recompiled to run natively on Windows and Linux: widescreen, up to 5x resolution and 240 fps, 4-player controllers, optional hi-res textures and a one-step installer. Bring your own disc; no game content included.",
-  "stars": 8,
+  "stars": 9,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T23:38:55Z",
@@ -25466,7 +25461,7 @@
   "stars": 76,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:15:37Z",
+  "pushedAt": "2026-12-06T19:21:22Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -25859,8 +25854,7 @@
    "date": "2026-12-06T10:29:12Z"
   },
   "sources": [
-   "native-ports",
-   "topic:static-recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -25870,7 +25864,7 @@
   "repo": "deadinside28/bloodborne_pc",
   "url": "https://github.com/deadinside28/bloodborne_pc",
   "description": "Bloodborne (v1.09) running natively on Linux and Windows: the game's x86-64 code runs as is, GPU side translated to Vulkan; FSR 4 / DLSS, co-op (BBSC). Bring your own dump.",
-  "stars": 4276,
+  "stars": 4275,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-28T23:56:07Z",
@@ -26800,7 +26794,7 @@
   "stars": 113,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T12:48:05Z",
+  "pushedAt": "2026-12-06T19:11:39Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.11.2",
@@ -26963,7 +26957,7 @@
   "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
   "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
   "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
-  "stars": 105,
+  "stars": 106,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:50:50Z",
@@ -26984,7 +26978,7 @@
   "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
   "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
   "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
-  "stars": 105,
+  "stars": 106,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:50:50Z",
@@ -27054,7 +27048,7 @@
   "stars": 62,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:11:19Z",
+  "pushedAt": "2026-12-06T19:16:54Z",
   "license": "MPL-2.0",
   "release": null,
   "sources": [
@@ -27352,7 +27346,7 @@
   "repo": "dfdx047/Bonfire",
   "url": "https://github.com/dfdx047/Bonfire",
   "description": "Bonfire: native Android ports of DS1 and DS2 SotFS (Xbox 360 static recompilation, ReXGlue, Vulkan). Bring your own disc. · Nativo no Android · Nativo en Android",
-  "stars": 23,
+  "stars": 24,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T22:59:26Z",
@@ -27577,7 +27571,7 @@
   "stars": 145,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:01:39Z",
+  "pushedAt": "2026-12-06T19:43:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "st-v0.5.8",
@@ -27599,7 +27593,7 @@
   "stars": 145,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:37:16Z",
+  "pushedAt": "2026-12-06T19:43:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "st-v0.5.8",
@@ -27750,7 +27744,7 @@
   "stars": 9016,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:41:30Z",
+  "pushedAt": "2026-12-06T19:14:34Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -28228,7 +28222,7 @@
   "stars": 1215,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:56:27Z",
+  "pushedAt": "2026-12-06T19:25:59Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.23.1",
@@ -28239,7 +28233,8 @@
    "awesome-decomp-games-zh",
    "awesome-switch-recomp",
    "gamingnews5-decomps",
-   "topic:recompilation"
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": true,
@@ -28300,7 +28295,7 @@
   "stars": 307,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T03:36:25Z",
+  "pushedAt": "2026-12-06T19:37:13Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.8.34",
@@ -28738,7 +28733,7 @@
   "stars": 11,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-06T14:57:30Z",
+  "pushedAt": "2026-12-06T19:39:23Z",
   "license": null,
   "release": {
    "tag": "v0.14.9",
@@ -28792,7 +28787,7 @@
   "repo": "doc-haz/infinite-undiscovery-recomp",
   "url": "https://github.com/doc-haz/infinite-undiscovery-recomp",
   "description": "Infinite Undiscovery Recomp — native PC recompilation project.",
-  "stars": 59,
+  "stars": 60,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-23T10:57:58Z",
@@ -29443,8 +29438,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:decompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -30926,8 +30920,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -30962,7 +30955,7 @@
   "stars": 127,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:51:59Z",
+  "pushedAt": "2026-12-06T19:41:42Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "20230905",
@@ -31156,7 +31149,7 @@
   "repo": "ec-/Quake3e",
   "url": "https://github.com/ec-/Quake3e",
   "description": "Improved Quake III Arena engine",
-  "stars": 1584,
+  "stars": 1583,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-29T21:26:55Z",
@@ -32411,11 +32404,11 @@
   "stars": 174,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T13:37:45Z",
+  "pushedAt": "2026-12-06T19:30:21Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.5.5-alpha",
-   "date": "2026-12-06T13:37:45Z"
+   "tag": "v0.5.6-alpha",
+   "date": "2026-12-06T19:30:22Z"
   },
   "sources": [
    "gamingnews5-decomps"
@@ -32442,8 +32435,7 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:pc-port",
-   "topic:recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -32672,7 +32664,7 @@
   "repo": "ElKiro1311/smrpg-recompiled",
   "url": "https://github.com/ElKiro1311/smrpg-recompiled",
   "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
-  "stars": 79,
+  "stars": 81,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T01:54:02Z",
@@ -32693,7 +32685,7 @@
   "repo": "ElKiro1311/smrpg-recompiled-android",
   "url": "https://github.com/ElKiro1311/smrpg-recompiled-android",
   "description": "SMRPG Recomp for Android: an unofficial static recompilation of Super Mario RPG (Switch, 2023), built on LASRecomp. No game files included.",
-  "stars": 11,
+  "stars": 12,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T02:56:01Z",
@@ -34510,7 +34502,7 @@
   "repo": "EstebanPdN/zelda-tmc-3ds",
   "url": "https://github.com/EstebanPdN/zelda-tmc-3ds",
   "description": "Native Nintendo 3DS port of The Legend of Zelda: The Minish Cap based on Project Picori",
-  "stars": 860,
+  "stars": 861,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-25T05:01:08Z",
@@ -34641,7 +34633,6 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:pc-port",
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
@@ -35161,7 +35152,7 @@
   "stars": 96,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:33Z",
+  "pushedAt": "2026-12-06T19:03:08Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -35616,14 +35607,15 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-04T21:17:03Z",
+  "pushedAt": "2026-12-06T19:08:52Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "v0.7.2",
-   "date": "2026-12-04T20:49:15Z"
+   "tag": "v0.7.3",
+   "date": "2026-12-06T19:08:52Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:recompilation"
   ],
   "firstSeen": "2026-12-04",
   "approved": false,
@@ -35691,7 +35683,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:42:50Z",
+  "pushedAt": "2026-12-06T19:33:37Z",
   "license": "BSD-3-Clause",
   "release": null,
   "sources": [
@@ -37126,7 +37118,7 @@
   "stars": 31,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:00:47Z",
+  "pushedAt": "2026-12-06T19:51:22Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.8.0",
@@ -37458,11 +37450,11 @@
   "stars": 989,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-11-15T16:31:14Z",
+  "pushedAt": "2026-12-06T19:20:29Z",
   "license": null,
   "release": {
-   "tag": "v0.8.6-beta-hotfix",
-   "date": "2026-11-08T00:00:17Z"
+   "tag": "v0.8.7-beta",
+   "date": "2026-12-06T19:20:29Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -38085,7 +38077,7 @@
   "stars": 839,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T18:51:51Z",
+  "pushedAt": "2026-12-06T19:06:07Z",
   "license": null,
   "release": null,
   "sources": [
@@ -38844,7 +38836,7 @@
   "stars": 1070,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T19:36:47Z",
+  "pushedAt": "2026-12-06T19:29:25Z",
   "license": null,
   "release": {
    "tag": "v0.5.1.2",
@@ -40272,7 +40264,7 @@
   "repo": "gameflorist/dunedynasty",
   "url": "https://github.com/gameflorist/dunedynasty",
   "description": "Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engineered game engine and adds many enhancements, modernizations and new features. Windows, macOS and Linux are supported. (This is a continuation of the abandoned sourceforge project.)",
-  "stars": 172,
+  "stars": 173,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T13:55:22Z",
@@ -41438,7 +41430,7 @@
   "stars": 13,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:54:41Z",
+  "pushedAt": "2026-12-06T19:28:22Z",
   "license": null,
   "release": null,
   "sources": [
@@ -42149,7 +42141,7 @@
   "stars": 287,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-06T18:35:13Z",
+  "pushedAt": "2026-12-06T19:32:46Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.6.9.6",
@@ -42213,7 +42205,7 @@
   "repo": "godotengine/godot",
   "url": "https://github.com/godotengine/godot",
   "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-  "stars": 121594,
+  "stars": 121595,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T21:53:22Z",
@@ -42541,7 +42533,7 @@
   "repo": "goodjoeth/gj-materia",
   "url": "https://github.com/goodjoeth/gj-materia",
   "description": "FINAL FANTASY VII (Steam) as a native Mac app, with a 7th Heaven-style mod manager. Bring your own game. The macOS port of FF7Recomp.",
-  "stars": 9,
+  "stars": 10,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T16:05:27Z",
@@ -42773,7 +42765,7 @@
   "repo": "GoyDevv/Horizon-Android",
   "url": "https://github.com/GoyDevv/Horizon-Android",
   "description": "Unofficial Horizon Android port: Rust Minecraft 26.3, Vulkan, editable touch controls and native .hmod mods.",
-  "stars": 125,
+  "stars": 126,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T08:06:15Z",
@@ -43885,7 +43877,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:58Z",
+  "pushedAt": "2026-12-06T19:48:15Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -44307,7 +44299,7 @@
   "repo": "hachi23/unicorn_overlord_pc",
   "url": "https://github.com/hachi23/unicorn_overlord_pc",
   "description": "Unicorn Overlord (PS4) native PC port",
-  "stars": 313,
+  "stars": 312,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T14:24:38Z",
@@ -47030,7 +47022,7 @@
   "repo": "hitchhikr/alienbreed",
   "url": "https://github.com/hitchhikr/alienbreed",
   "description": "A complete disassembly of the Amiga CD32 version of the game \"Alien Breed SE\"",
-  "stars": 21,
+  "stars": 22,
   "archived": false,
   "fork": false,
   "pushedAt": "2025-10-28T15:19:54Z",
@@ -47441,7 +47433,7 @@
   "repo": "hrydgard/ppsspp",
   "url": "https://github.com/hrydgard/ppsspp",
   "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-  "stars": 15062,
+  "stars": 15063,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T08:12:12Z",
@@ -47792,7 +47784,7 @@
   "stars": 173,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:50:28Z",
+  "pushedAt": "2026-12-06T19:41:24Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "4.3.0-51",
@@ -48198,7 +48190,7 @@
   "stars": 131,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T21:02:01Z",
+  "pushedAt": "2026-12-06T19:22:52Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "playtest-20261205",
@@ -49963,7 +49955,7 @@
   "repo": "Interkarma/daggerfall-unity",
   "url": "https://github.com/Interkarma/daggerfall-unity",
   "description": "Open source recreation of Daggerfall in the Unity engine",
-  "stars": 3604,
+  "stars": 3605,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-13T16:51:22Z",
@@ -50235,7 +50227,7 @@
   "repo": "irnutsmurt/Cubic.Heroes",
   "url": "https://github.com/irnutsmurt/Cubic.Heroes",
   "description": "Native PC port (Windows/Linux) of the US PS3 version of 3D Dot Game Heroes via static recompilation. Bring your own legally acquired disc; no game data included.",
-  "stars": 112,
+  "stars": 113,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:41:03Z",
@@ -50791,7 +50783,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:18Z",
+  "pushedAt": "2026-12-06T19:47:18Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.5.1",
@@ -50849,14 +50841,15 @@
   "repo": "itsv1eds/watchdogs-nx",
   "url": "https://github.com/itsv1eds/watchdogs-nx",
   "description": "Experimental Watch Dogs (Xbox 360) static recompilation port for Nintendo Switch. Early development; gameplay unverified.",
-  "stars": 12,
+  "stars": 13,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-03T22:24:48Z",
+  "pushedAt": "2026-12-06T19:25:44Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-29",
   "approved": false,
@@ -51028,7 +51021,7 @@
   "stars": 262,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-06T18:52:29Z",
+  "pushedAt": "2026-12-06T19:06:12Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v20.0.0",
@@ -51085,7 +51078,7 @@
   "repo": "izzy2lost/perfect_dark",
   "url": "https://github.com/izzy2lost/perfect_dark",
   "description": "Android Port!! work in progress port of n64decomp/perfect_dark to modern platforms",
-  "stars": 112,
+  "stars": 113,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-08-27T17:15:18Z",
@@ -51107,7 +51100,7 @@
   "repo": "izzy2lost/SpaghettiKart",
   "url": "https://github.com/izzy2lost/SpaghettiKart",
   "description": "Android",
-  "stars": 126,
+  "stars": 127,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-08-03T01:56:41Z",
@@ -51493,7 +51486,7 @@
   "stars": 95,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:35Z",
+  "pushedAt": "2026-12-06T19:25:22Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -52718,7 +52711,7 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:28:34Z",
+  "pushedAt": "2026-12-06T19:17:34Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "0.2.1",
@@ -53310,7 +53303,7 @@
   "stars": 101,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:25:11Z",
+  "pushedAt": "2026-12-06T19:48:53Z",
   "license": "CC0-1.0",
   "release": {
    "tag": "0.0.11",
@@ -53671,10 +53664,10 @@
   "repo": "jhaizhou-ops/S2Arm",
   "url": "https://github.com/jhaizhou-ops/S2Arm",
   "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
-  "stars": 4562,
+  "stars": 4563,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:56:05Z",
+  "pushedAt": "2026-12-06T19:44:09Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.7.2",
@@ -54222,7 +54215,7 @@
   "stars": 436,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-04T20:02:29Z",
+  "pushedAt": "2026-12-06T19:02:03Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.23",
@@ -54857,7 +54850,7 @@
   "stars": 660,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:30:59Z",
+  "pushedAt": "2026-12-06T19:27:20Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.1",
@@ -56763,7 +56756,7 @@
   "repo": "JulioFerrero/pocket-foundry",
   "url": "https://github.com/JulioFerrero/pocket-foundry",
   "description": "Play your own copy of Factorio on Android: the official Linux ARM64 build, run without emulation on the phone's GPU, with an on-screen controller.",
-  "stars": 245,
+  "stars": 246,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:01:13Z",
@@ -56869,7 +56862,7 @@
   "repo": "junminlee2004/GR2port",
   "url": "https://github.com/junminlee2004/GR2port",
   "description": "An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64), macOS (ARM64), and android (ARM64)",
-  "stars": 347,
+  "stars": 348,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:42:23Z",
@@ -57032,7 +57025,7 @@
   "repo": "justxor/awesome-decomp-games-ru",
   "url": "https://github.com/justxor/awesome-decomp-games-ru",
   "description": "🎮 Каталог и гайд на русском: декомпиляции, рекомпиляции и нативные порты игр — Zelda, Mario 64, Sonic, Diablo, GTA на ПК, Mac, Linux, Android и в браузере без эмулятора. 2100+ проектов, топ, FAQ, как декомпилировать самому",
-  "stars": 101,
+  "stars": 102,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T13:36:33Z",
@@ -58332,7 +58325,7 @@
   "repo": "keepvaibin/nebula",
   "url": "https://github.com/keepvaibin/nebula",
   "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
-  "stars": 694,
+  "stars": 695,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:23:04Z",
@@ -58467,8 +58460,7 @@
   },
   "sources": [
    "native-ports",
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-05",
   "approved": false,
@@ -58944,7 +58936,7 @@
   "stars": 145,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T15:46:58Z",
+  "pushedAt": "2026-12-06T19:40:52Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "0.17.1",
@@ -59344,8 +59336,7 @@
    "date": "2026-12-06T10:52:59Z"
   },
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-06",
   "approved": false,
@@ -59611,7 +59602,7 @@
   "stars": 175,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:46:15Z",
+  "pushedAt": "2026-12-06T19:43:02Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -59907,8 +59898,7 @@
    "native-ports",
    "topic:decompilation",
    "topic:pc-port",
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -59921,7 +59911,7 @@
   "stars": 160,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:53:39Z",
+  "pushedAt": "2026-12-06T19:33:46Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -60636,7 +60626,7 @@
   "repo": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
   "url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
   "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
-  "stars": 355,
+  "stars": 356,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T12:00:35Z",
@@ -60962,8 +60952,7 @@
   "license": "GPL-3.0",
   "release": null,
   "sources": [
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
@@ -61001,7 +60990,7 @@
   "stars": 251,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-04T22:41:03Z",
+  "pushedAt": "2026-12-06T19:16:34Z",
   "license": null,
   "release": {
    "tag": "v0.6.1",
@@ -61122,7 +61111,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T04:20:29Z",
+  "pushedAt": "2026-12-06T19:26:13Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -61199,7 +61188,7 @@
   "repo": "kylofon/F117-2Enhanced",
   "url": "https://github.com/kylofon/F117-2Enhanced",
   "description": "Enhanced native SDL3 port of MicroProse F-117A Nighthawk Stealth Fighter 2.0: higher resolution, wider view, true night (original game files not included)",
-  "stars": 55,
+  "stars": 56,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-30T15:39:05Z",
@@ -61477,7 +61466,7 @@
   "repo": "KytyPS5/KytyPS5",
   "url": "https://github.com/KytyPS5/KytyPS5",
   "description": "PlayStation 5 translation layer for Windows, Linux and macOS",
-  "stars": 13080,
+  "stars": 13082,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T01:23:55Z",
@@ -61691,7 +61680,6 @@
    "date": "2026-12-06T09:31:51Z"
   },
   "sources": [
-   "topic:decompilation",
    "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
@@ -63034,7 +63022,7 @@
   "repo": "leoncon99/Spyro-Recomp-Trilogy",
   "url": "https://github.com/leoncon99/Spyro-Recomp-Trilogy",
   "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
-  "stars": 39,
+  "stars": 40,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T16:07:25Z",
@@ -63368,7 +63356,7 @@
   "repo": "levy-street/pokemon-claude-red",
   "url": "https://github.com/levy-street/pokemon-claude-red",
   "description": "Pokémon Red, rebuilt from raw pixels by Claude Opus 5.5. Every sprite, tile, battle effect and song is code: zero image files. Plays in the browser.",
-  "stars": 79,
+  "stars": 80,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-30T05:53:32Z",
@@ -64773,14 +64761,14 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 9382,
+  "stars": 9384,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:47:28Z",
+  "pushedAt": "2026-12-06T19:06:36Z",
   "license": "MIT",
   "release": {
-   "tag": "v1.5.3",
-   "date": "2026-12-02T11:56:53Z"
+   "tag": "v1.5.4",
+   "date": "2026-12-06T19:03:46Z"
   },
   "sources": [
    "awesome-switch-recomp"
@@ -65024,10 +65012,10 @@
   "repo": "LootJunkieAzza/NVForever",
   "url": "https://github.com/LootJunkieAzza/NVForever",
   "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
-  "stars": 363,
+  "stars": 364,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:54:39Z",
+  "pushedAt": "2026-12-06T19:30:44Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -65624,7 +65612,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:32:44Z",
+  "pushedAt": "2026-12-06T19:23:55Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.2.0",
@@ -65818,7 +65806,7 @@
   "stars": 51,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T01:33:20Z",
+  "pushedAt": "2026-12-06T19:27:50Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -66329,7 +66317,7 @@
   "stars": 8554,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:03:43Z",
+  "pushedAt": "2026-12-06T19:09:40Z",
   "license": "MIT",
   "release": {
    "tag": "v2026.10.25",
@@ -66384,7 +66372,7 @@
   "repo": "M-HT/SR",
   "url": "https://github.com/M-HT/SR",
   "description": "A project to statically recompile following games to create Windows or Linux (x86 or arm) versions of the games - Albion, X-Com: UFO Defense (UFO: Enemy Unknown), X-Com: Terror from the Deep, Warcraft: Orcs & Humans, Septerra Core: Legacy of the Creator, Battle Isle 3: Shadow of the Emperor",
-  "stars": 445,
+  "stars": 446,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-08-27T18:37:42Z",
@@ -66405,7 +66393,7 @@
   "repo": "m-x-d/Heretic2R",
   "url": "https://github.com/m-x-d/Heretic2R",
   "description": "Heretic II (1998, Raven Software) reverse-engineered source port.",
-  "stars": 285,
+  "stars": 286,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-08-21T12:42:22Z",
@@ -66786,7 +66774,7 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:06:25Z",
+  "pushedAt": "2026-12-06T19:39:54Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -67661,7 +67649,7 @@
   "repo": "mamcjr/TOTKDroid",
   "url": "https://github.com/mamcjr/TOTKDroid",
   "description": "TOTKDroid (formerly TOTKRecompAndroid): The Legend of Zelda: Tears of the Kingdom (Switch 1.4.3) running natively on Android - no game files included",
-  "stars": 411,
+  "stars": 412,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T20:47:39Z",
@@ -67679,7 +67667,7 @@
   "repo": "mamesj/fulldex",
   "url": "https://github.com/mamesj/fulldex",
   "description": "FullDex: an all-in-one launcher for DS, GBA and 3DS games on PC, Mac, Steam Deck, Android, iPhone and Switch. Widescreen, 60 fps. Bring your own ROMs.",
-  "stars": 1602,
+  "stars": 1603,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-05T22:22:30Z",
@@ -67807,7 +67795,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:42:20Z",
+  "pushedAt": "2026-12-06T19:50:54Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -67882,7 +67870,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:18Z",
+  "pushedAt": "2026-12-06T19:47:18Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.5.1",
@@ -68956,7 +68944,7 @@
   "stars": 80,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:45:33Z",
+  "pushedAt": "2026-12-06T19:45:47Z",
   "license": null,
   "release": null,
   "sources": [
@@ -69601,10 +69589,10 @@
   "repo": "matt-pulsipher/GT3-revisited",
   "url": "https://github.com/matt-pulsipher/GT3-revisited",
   "description": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
-  "stars": 435,
+  "stars": 436,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:25:09Z",
+  "pushedAt": "2026-12-06T19:39:34Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.4",
@@ -69623,10 +69611,10 @@
   "repo": "matt-pulsipher/GT4-revisited",
   "url": "https://github.com/matt-pulsipher/GT4-revisited",
   "description": "Gran Turismo 4 engine reimplementation on GT3 Revisited's engine (bring your own disc)",
-  "stars": 252,
+  "stars": 251,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:45:04Z",
+  "pushedAt": "2026-12-06T19:13:34Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.5",
@@ -71109,7 +71097,7 @@
   "repo": "mechakotik/tails-adventure",
   "url": "https://github.com/mechakotik/tails-adventure",
   "description": "Tails Adventure remade from the ground up for PC and Android",
-  "stars": 163,
+  "stars": 164,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-11T19:37:57Z",
@@ -71743,7 +71731,7 @@
   "repo": "MercuryWorkshop/celeste-wasm",
   "url": "https://github.com/MercuryWorkshop/celeste-wasm",
   "description": "Browser port of Celeste (2018) and Everest using WebAssembly",
-  "stars": 274,
+  "stars": 275,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-19T04:57:46Z",
@@ -72103,7 +72091,7 @@
   "stars": 9,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:47Z",
+  "pushedAt": "2026-12-06T19:15:01Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.9",
@@ -73647,7 +73635,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:39:42Z",
+  "pushedAt": "2026-12-06T19:49:03Z",
   "license": null,
   "release": null,
   "sources": [
@@ -74069,7 +74057,7 @@
   "repo": "moesuito/gt4-staticrecomp",
   "url": "https://github.com/moesuito/gt4-staticrecomp",
   "description": null,
-  "stars": 702,
+  "stars": 703,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-17T23:55:39Z",
@@ -74233,11 +74221,11 @@
   "stars": 24,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:45:06Z",
+  "pushedAt": "2026-12-06T19:15:44Z",
   "license": "MIT",
   "release": {
-   "tag": "v0.1.35",
-   "date": "2026-11-25T02:55:40Z"
+   "tag": "v0.1.36",
+   "date": "2026-12-06T19:15:45Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -74258,8 +74246,8 @@
   "pushedAt": "2026-12-06T19:00:46Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "v1.2.7",
-   "date": "2026-12-06T18:09:10Z"
+   "tag": "v1.2.8",
+   "date": "2026-12-06T19:12:11Z"
   },
   "sources": [
    "topic:source-port"
@@ -75486,7 +75474,7 @@
   "stars": 112,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:47Z",
+  "pushedAt": "2026-12-06T19:33:42Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.11",
@@ -75510,7 +75498,7 @@
   "stars": 23,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:50:08Z",
+  "pushedAt": "2026-12-06T19:33:30Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.5",
@@ -75919,7 +75907,7 @@
   "stars": 149,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:26Z",
+  "pushedAt": "2026-12-06T19:33:40Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.33",
@@ -75943,7 +75931,7 @@
   "stars": 69,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:32Z",
+  "pushedAt": "2026-12-06T19:33:39Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.0.4",
@@ -75964,7 +75952,7 @@
   "stars": 90,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:44:28Z",
+  "pushedAt": "2026-12-06T19:33:49Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.2.0",
@@ -75985,7 +75973,7 @@
   "repo": "mstan/MegaManXSNESRecomp",
   "url": "https://github.com/mstan/MegaManXSNESRecomp",
   "description": "Mega Man X recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
-  "stars": 250,
+  "stars": 251,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T21:28:25Z",
@@ -76512,7 +76500,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:42Z",
+  "pushedAt": "2026-12-06T19:33:41Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.3.7",
@@ -76534,7 +76522,7 @@
   "stars": 86,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:37Z",
+  "pushedAt": "2026-12-06T19:46:16Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.23.0-alpha",
@@ -76558,7 +76546,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:51:57Z",
+  "pushedAt": "2026-12-06T19:33:44Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.2",
@@ -76740,7 +76728,7 @@
   "stars": 76,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:31:07Z",
+  "pushedAt": "2026-12-06T19:48:05Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -77463,12 +77451,11 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:14Z",
+  "pushedAt": "2026-12-06T19:44:01Z",
   "license": "MIT",
   "release": null,
   "sources": [
-   "openportsgames",
-   "topic:decompilation"
+   "openportsgames"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -77498,7 +77485,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:21Z",
+  "pushedAt": "2026-12-06T19:44:06Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -77587,7 +77574,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:39Z",
+  "pushedAt": "2026-12-06T19:44:17Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -77621,7 +77608,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:27Z",
+  "pushedAt": "2026-12-06T19:44:10Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -77812,7 +77799,7 @@
   "stars": 37,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:32:38Z",
+  "pushedAt": "2026-12-06T19:01:57Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.2.45",
@@ -77909,7 +77896,7 @@
   "repo": "N64Recomp/N64Recomp",
   "url": "https://github.com/N64Recomp/N64Recomp",
   "description": "Tool to statically recompile N64 games into native executables",
-  "stars": 8473,
+  "stars": 8472,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-03T06:18:50Z",
@@ -78431,7 +78418,7 @@
   "stars": 612,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-03T20:19:58Z",
+  "pushedAt": "2026-12-06T19:44:19Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.12.0",
@@ -78442,7 +78429,8 @@
    "awesome-decomp-games-ru",
    "awesome-decomp-games-zh",
    "awesome-game-remakes",
-   "gamingnews5-decomps"
+   "gamingnews5-decomps",
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": true,
@@ -78501,7 +78489,7 @@
   "repo": "NationalSecurityAgency/ghidra",
   "url": "https://github.com/NationalSecurityAgency/ghidra",
   "description": "Ghidra is a software reverse engineering (SRE) framework",
-  "stars": 102307,
+  "stars": 102312,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T17:29:31Z",
@@ -78547,8 +78535,8 @@
   "pushedAt": "2026-12-06T17:57:06Z",
   "license": "AGPL-3.0",
   "release": {
-   "tag": "v0.1.39.6-R3.7",
-   "date": "2026-11-28T12:19:23Z"
+   "tag": "v0.1.40.0",
+   "date": "2026-12-06T19:19:56Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -78571,8 +78559,8 @@
   "pushedAt": "2026-12-06T17:57:06Z",
   "license": "AGPL-3.0",
   "release": {
-   "tag": "v0.1.39.6-R3.7",
-   "date": "2026-11-28T12:19:23Z"
+   "tag": "v0.1.40.0",
+   "date": "2026-12-06T19:19:56Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -78719,7 +78707,7 @@
   "stars": 20,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:53:07Z",
+  "pushedAt": "2026-12-06T19:43:32Z",
   "license": "EPL-1.0",
   "release": {
    "tag": "2026.9.1",
@@ -78739,7 +78727,7 @@
   "stars": 274,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:07:27Z",
+  "pushedAt": "2026-12-06T19:10:54Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "2.0.118",
@@ -79758,7 +79746,7 @@
   "stars": 48,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:24:36Z",
+  "pushedAt": "2026-12-06T19:38:12Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.0.0",
@@ -79766,8 +79754,7 @@
   },
   "sources": [
    "native-ports",
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-26",
   "approved": false,
@@ -79880,7 +79867,7 @@
   "stars": 56,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T10:58:25Z",
+  "pushedAt": "2026-12-06T19:08:11Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -80263,8 +80250,7 @@
   },
   "sources": [
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:static-recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -80632,7 +80618,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T20:38:01Z",
+  "pushedAt": "2026-12-06T19:33:02Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -80924,10 +80910,10 @@
   "repo": "Noelo-Lab/kuna",
   "url": "https://github.com/Noelo-Lab/kuna",
   "description": "An agent-first decompiler designed to be refined by other agents. Kuna is written in Rust and was originally ported from Ghidra.",
-  "stars": 1081,
+  "stars": 1082,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:08:47Z",
+  "pushedAt": "2026-12-06T19:33:25Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1016",
@@ -80947,7 +80933,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:45:18Z",
+  "pushedAt": "2026-12-06T19:16:27Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -81079,7 +81065,7 @@
   "stars": 44,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:15:50Z",
+  "pushedAt": "2026-12-06T19:36:52Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -81110,8 +81096,7 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:pc-port",
-   "topic:recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -81652,7 +81637,7 @@
   "repo": "nsmbu-recomp/nsmbu-recomp",
   "url": "https://github.com/nsmbu-recomp/nsmbu-recomp",
   "description": "New Super Mario Bros. U: Native Port / Recompilation",
-  "stars": 201,
+  "stars": 202,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T19:55:24Z",
@@ -82082,7 +82067,7 @@
   "stars": 23,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:20:38Z",
+  "pushedAt": "2026-12-06T19:39:06Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -82952,7 +82937,7 @@
   "repo": "oliverjessner/OpenEmperor",
   "url": "https://github.com/oliverjessner/OpenEmperor",
   "description": "🤴🏼 Clean-room reimplementation of Emperor: Rise of the Middle Kingdom in C++20 and SDL3. Built for modern systems, starting with Apple Silicon macOS. Early development; original game data required.",
-  "stars": 44,
+  "stars": 45,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T14:20:56Z",
@@ -83146,7 +83131,7 @@
   "stars": 511,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T15:55:00Z",
+  "pushedAt": "2026-12-06T19:10:10Z",
   "license": "MIT",
   "release": {
    "tag": "0.8.6",
@@ -83844,7 +83829,7 @@
   "repo": "OpenD2K/opend2k",
   "url": "https://github.com/OpenD2K/opend2k",
   "description": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
-  "stars": 393,
+  "stars": 394,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T08:30:53Z",
@@ -84059,7 +84044,7 @@
   "repo": "OpenFodder/openfodder",
   "url": "https://github.com/OpenFodder/openfodder",
   "description": "Open Fodder: An open source port of Cannon Fodder",
-  "stars": 627,
+  "stars": 628,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T05:51:24Z",
@@ -84430,10 +84415,10 @@
   "repo": "OpenMW/openmw",
   "url": "https://github.com/OpenMW/openmw",
   "description": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
-  "stars": 6818,
+  "stars": 6819,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:34:10Z",
+  "pushedAt": "2026-12-06T19:08:59Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "openmw-0.51.0",
@@ -84673,11 +84658,11 @@
   "stars": 266,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:02:59Z",
+  "pushedAt": "2026-12-06T19:30:20Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "launcher-v1.1.0",
-   "date": "2026-11-18T12:48:56Z"
+   "tag": "launcher-v1.2.0",
+   "date": "2026-12-06T19:35:11Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -84776,7 +84761,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:52:50Z",
+  "pushedAt": "2026-12-06T19:47:52Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -85087,7 +85072,7 @@
   "repo": "OpenSmash-Ultimate/WindowSmash",
   "url": "https://github.com/OpenSmash-Ultimate/WindowSmash",
   "description": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
-  "stars": 479,
+  "stars": 478,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-17T14:30:03Z",
@@ -85131,7 +85116,7 @@
   "stars": 124,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:56:47Z",
+  "pushedAt": "2026-12-06T19:50:00Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "release-2026-12-06-2feff3c42",
@@ -85364,7 +85349,7 @@
   "stars": 655,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T01:09:43Z",
+  "pushedAt": "2026-12-06T19:26:43Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.0",
@@ -85383,7 +85368,7 @@
   "repo": "OpenTTD/OpenTTD",
   "url": "https://github.com/OpenTTD/OpenTTD",
   "description": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
-  "stars": 8564,
+  "stars": 8566,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T14:30:38Z",
@@ -86225,7 +86210,7 @@
   "repo": "otavix010/gow-ascension-pc",
   "url": "https://github.com/otavix010/gow-ascension-pc",
   "description": "God of War: Ascension native PC port (static recompilation, bring your own disc)",
-  "stars": 118,
+  "stars": 119,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T11:44:52Z",
@@ -86857,8 +86842,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:static-recompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -88071,10 +88055,10 @@
   "repo": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
   "url": "https://github.com/PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
   "description": "SplatPC SPLATOON 1 PORT",
-  "stars": 155,
+  "stars": 157,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:56:51Z",
+  "pushedAt": "2026-12-06T19:28:08Z",
   "license": "MPL-2.0",
   "release": {
    "tag": "v1.0.11",
@@ -88249,10 +88233,10 @@
   "repo": "peiikai/LASRecomp",
   "url": "https://github.com/peiikai/LASRecomp",
   "description": "Static recompilation of Link's Awakening (Switch) to native macOS, Windows, Linux, iOS and Android.",
-  "stars": 2691,
+  "stars": 2692,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:52:16Z",
+  "pushedAt": "2026-12-06T19:45:05Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.6.2",
@@ -88284,7 +88268,7 @@
   "stars": 139,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:12:17Z",
+  "pushedAt": "2026-12-06T19:43:13Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.0",
@@ -89287,7 +89271,7 @@
   "stars": 3783,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:50:03Z",
+  "pushedAt": "2026-12-06T19:14:20Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "0.4.2",
@@ -89542,7 +89526,7 @@
   "repo": "Plastiquewind/BatmanArkhamCityRecomp",
   "url": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
   "description": "Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-  "stars": 52,
+  "stars": 53,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T14:16:58Z",
@@ -89676,8 +89660,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "samidy-decomps",
-   "topic:decompilation"
+   "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -89731,7 +89714,7 @@
   "repo": "plv890/dsouls-nx",
   "url": "https://github.com/plv890/dsouls-nx",
   "description": "DSouls NX is an unofficial Nintendo Switch port of Demon's Souls (PS3) through static recompilation. In-game public preview.",
-  "stars": 11,
+  "stars": 12,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T09:37:55Z",
@@ -90349,7 +90332,7 @@
   "stars": 13,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:13:05Z",
+  "pushedAt": "2026-12-06T19:40:59Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.1.0",
@@ -91449,7 +91432,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:54:09Z",
+  "pushedAt": "2026-12-06T19:43:15Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -91558,7 +91541,7 @@
   "repo": "Project-Holon/eidos",
   "url": "https://github.com/Project-Holon/eidos",
   "description": "Native PC port of Pokemon Black and White, built on aletheia",
-  "stars": 151,
+  "stars": 152,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T15:56:49Z",
@@ -92163,10 +92146,10 @@
   "repo": "psyrax/child-of-eden-recomp",
   "url": "https://github.com/psyrax/child-of-eden-recomp",
   "description": "Unofficial static recompilation of Child of Eden (Xbox 360) for Linux: build scripts, runtime patches, hooks and docs. No game code or data.",
-  "stars": 8,
+  "stars": 9,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:48:09Z",
+  "pushedAt": "2026-12-06T19:47:29Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -92370,7 +92353,7 @@
   "repo": "punpckhdq/halo",
   "url": "https://github.com/punpckhdq/halo",
   "description": "Halo 1 decompilation",
-  "stars": 215,
+  "stars": 216,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-18T23:05:13Z",
@@ -92718,7 +92701,7 @@
   "repo": "Qilin1066/ApbArcade--QilinRecomp",
   "url": "https://github.com/Qilin1066/ApbArcade--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of APB (Atari arcade, 1987) by static recompilation: arcade-exact frames, CRT look, direct-drive wheel support, saved high scores.",
-  "stars": 0,
+  "stars": 1,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T02:05:24Z",
@@ -92740,7 +92723,7 @@
   "repo": "Qilin1066/BarbieWildHorseRescue--QilinRecomp",
   "url": "https://github.com/Qilin1066/BarbieWildHorseRescue--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Barbie Horse Adventures: Wild Horse Rescue (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
-  "stars": 0,
+  "stars": 1,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:17:34Z",
@@ -92761,7 +92744,7 @@
   "repo": "Qilin1066/GBTGhoulies--QilinRecomp",
   "url": "https://github.com/Qilin1066/GBTGhoulies--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Grabbed by the Ghoulies (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:17:29Z",
@@ -92782,7 +92765,7 @@
   "repo": "Qilin1066/MarioKartDD--QilinRecomp",
   "url": "https://github.com/Qilin1066/MarioKartDD--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs.",
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T11:34:26Z",
@@ -92802,7 +92785,7 @@
   "repo": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
   "url": "https://github.com/Qilin1066/MetropolisStreetRacer--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T18:21:11Z",
@@ -92822,7 +92805,7 @@
   "repo": "Qilin1066/PunchOutWii--QilinRecomp",
   "url": "https://github.com/Qilin1066/PunchOutWii--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Punch-Out!! (Wii) by static recompilation: ultrawide, high frame rates, up to 8x resolution, texture packs.",
-  "stars": 2,
+  "stars": 3,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:17:48Z",
@@ -92843,7 +92826,7 @@
   "repo": "Qilin1066/RhythmHeavenFever--QilinRecomp",
   "url": "https://github.com/Qilin1066/RhythmHeavenFever--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture packs.",
-  "stars": 0,
+  "stars": 1,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:17:53Z",
@@ -92864,7 +92847,7 @@
   "repo": "Qilin1066/RidgeRacer7--QilinRecomp",
   "url": "https://github.com/Qilin1066/RidgeRacer7--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of Ridge Racer 7 (PS3) by static recompilation: 21:9 and 32:9, up to 4x resolution, 120 fps, SMAA, AMD FSR 1, texture packs.",
-  "stars": 8,
+  "stars": 9,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T23:17:14Z",
@@ -92884,10 +92867,10 @@
   "repo": "Qilin1066/SimsponsRoadRage--QilinRecomp",
   "url": "https://github.com/Qilin1066/SimsponsRoadRage--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone port of The Simpsons: Road Rage (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
-  "stars": 1,
+  "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:59:18Z",
+  "pushedAt": "2026-12-06T19:40:40Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -92905,7 +92888,7 @@
   "repo": "Qilin1066/ToyCommander--QilinRecomp",
   "url": "https://github.com/Qilin1066/ToyCommander--QilinRecomp",
   "description": "Native PC, Mac, Linux and iPad/iPhone ports of Toy Commander and Toy Racer (Dreamcast) by static recompilation: widescreen, up to 8x resolution, MSAA, texture packs, four players.",
-  "stars": 4,
+  "stars": 5,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T16:10:07Z",
@@ -93186,7 +93169,7 @@
   "repo": "QuiverLauncher/quiver-launcher",
   "url": "https://github.com/QuiverLauncher/quiver-launcher",
   "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-  "stars": 4844,
+  "stars": 4843,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T12:27:38Z",
@@ -93472,11 +93455,11 @@
   "stars": 168,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:40:06Z",
+  "pushedAt": "2026-12-06T19:33:23Z",
   "license": null,
   "release": {
-   "tag": "v5.0.10",
-   "date": "2026-12-05T00:51:52Z"
+   "tag": "v5.0.11",
+   "date": "2026-12-06T19:33:23Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -93494,11 +93477,11 @@
   "stars": 168,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:40:06Z",
+  "pushedAt": "2026-12-06T19:33:23Z",
   "license": null,
   "release": {
-   "tag": "v5.0.10",
-   "date": "2026-12-05T00:51:52Z"
+   "tag": "v5.0.11",
+   "date": "2026-12-06T19:33:23Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -94423,11 +94406,11 @@
   "stars": 59,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:30Z",
+  "pushedAt": "2026-12-06T19:44:43Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "v0.8.7",
-   "date": "2026-12-06T18:25:11Z"
+   "tag": "v0.8.8",
+   "date": "2026-12-06T19:33:15Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -94718,7 +94701,7 @@
   "stars": 198,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:00:08Z",
+  "pushedAt": "2026-12-06T19:24:33Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -94876,7 +94859,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:30:13Z",
+  "pushedAt": "2026-12-06T19:31:29Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -94893,7 +94876,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:42:15Z",
+  "pushedAt": "2026-12-06T19:46:07Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -94984,8 +94967,7 @@
    "date": "2026-12-06T01:55:00Z"
   },
   "sources": [
-   "gamingnews5-decomps",
-   "topic:pc-port"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -95277,7 +95259,7 @@
   "stars": 298,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:48:55Z",
+  "pushedAt": "2026-12-06T19:29:24Z",
   "license": null,
   "release": {
    "tag": "v0.22.0",
@@ -95659,7 +95641,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:23:00Z",
+  "pushedAt": "2026-12-06T19:05:57Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -95737,7 +95719,7 @@
   "repo": "Redgrave961/Vajra",
   "url": "https://github.com/Redgrave961/Vajra",
   "description": "Asura's Wrath PS3 static recompilation",
-  "stars": 65,
+  "stars": 66,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T17:37:42Z",
@@ -96776,7 +96758,7 @@
   "stars": 130,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:51Z",
+  "pushedAt": "2026-12-06T19:46:03Z",
   "license": "MIT",
   "release": {
    "tag": "v2.1.2",
@@ -96798,7 +96780,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:25Z",
+  "pushedAt": "2026-12-06T19:04:14Z",
   "license": null,
   "release": null,
   "sources": [
@@ -97052,10 +97034,10 @@
   "repo": "Revivedx/SavageWindRecomp",
   "url": "https://github.com/Revivedx/SavageWindRecomp",
   "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
-  "stars": 5704,
+  "stars": 5706,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:16:39Z",
+  "pushedAt": "2026-12-06T19:05:22Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -97445,7 +97427,7 @@
   "stars": 232,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T10:55:57Z",
+  "pushedAt": "2026-12-06T19:10:05Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.4.1",
@@ -97457,8 +97439,7 @@
    "gamingnews5-decomps",
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -97532,7 +97513,7 @@
   "repo": "rimidalv333/longshot-oberon",
   "url": "https://github.com/rimidalv333/longshot-oberon",
   "description": "Port of Longshot targeting 0400486024****** rev 1.1.1 NS2 for Oberon APU optimized for RDNA2-class GPU (compute shaders) and a stable 30 (up to 60 with framegen) on PS5. Build on Linux/Windows(WSL) - No copyrighted files included ",
-  "stars": 126,
+  "stars": 127,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T08:35:37Z",
@@ -98283,7 +98264,7 @@
   "stars": 49,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:21:56Z",
+  "pushedAt": "2026-12-06T19:18:57Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -98855,7 +98836,7 @@
   "stars": 67,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:44:34Z",
+  "pushedAt": "2026-12-06T19:25:33Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -100463,11 +100444,11 @@
   "stars": 111,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:16Z",
+  "pushedAt": "2026-12-06T19:10:57Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v36.4",
-   "date": "2026-12-02T05:29:05Z"
+   "tag": "v36.5",
+   "date": "2026-12-06T19:10:51Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -101459,7 +101440,7 @@
   "stars": 25,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:17:40Z",
+  "pushedAt": "2026-12-06T19:45:27Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.3.5",
@@ -101638,7 +101619,7 @@
   "repo": "saulob/13-sentinels-aegis-rim-pc",
   "url": "https://github.com/saulob/13-sentinels-aegis-rim-pc",
   "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
-  "stars": 164,
+  "stars": 165,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-09T01:29:41Z",
@@ -101704,7 +101685,7 @@
   "repo": "saulob/dragons-crown-pro-pc",
   "url": "https://github.com/saulob/dragons-crown-pro-pc",
   "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
-  "stars": 629,
+  "stars": 630,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T18:59:10Z",
@@ -102258,7 +102239,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:56:49Z",
+  "pushedAt": "2026-12-06T19:50:03Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -102566,7 +102547,7 @@
   "repo": "sciaschi/CBFD-Recompiled",
   "url": "https://github.com/sciaschi/CBFD-Recompiled",
   "description": "Conker's Bad Fur Day Recompiled",
-  "stars": 357,
+  "stars": 358,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-02T19:12:37Z",
@@ -102794,7 +102775,7 @@
   "stars": 2922,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:02:53Z",
+  "pushedAt": "2026-12-06T19:16:44Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2026.4.0",
@@ -102888,7 +102869,7 @@
   "repo": "SDW-Community/Sheep-Dog-n-Wolf-Rewooled",
   "url": "https://github.com/SDW-Community/Sheep-Dog-n-Wolf-Rewooled",
   "description": null,
-  "stars": 44,
+  "stars": 45,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T22:19:28Z",
@@ -103062,7 +103043,7 @@
   "repo": "sebsebseb1982/crusader-no-regret-decomp",
   "url": "https://github.com/sebsebseb1982/crusader-no-regret-decomp",
   "description": "No pity... No mercy... No Regret.",
-  "stars": 35,
+  "stars": 36,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T14:02:12Z",
@@ -103084,7 +103065,7 @@
   "repo": "sebsebseb1982/crusader-no-remorse-decomp",
   "url": "https://github.com/sebsebseb1982/crusader-no-remorse-decomp",
   "description": "No pity... No mercy... No Remorse.",
-  "stars": 60,
+  "stars": 61,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T14:01:00Z",
@@ -103251,7 +103232,7 @@
   "repo": "seedds/nxnative",
   "url": "https://github.com/seedds/nxnative",
   "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-  "stars": 17357,
+  "stars": 17360,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:37:24Z",
@@ -103484,7 +103465,7 @@
   "stars": 202,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T14:14:58Z",
+  "pushedAt": "2026-12-06T19:10:10Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -103502,7 +103483,7 @@
   "repo": "SerenityG4K/SpaceAnimalsRecomp",
   "url": "https://github.com/SerenityG4K/SpaceAnimalsRecomp",
   "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
-  "stars": 352,
+  "stars": 353,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T10:00:38Z",
@@ -103743,7 +103724,7 @@
   "stars": 125,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-11-29T21:38:56Z",
+  "pushedAt": "2026-12-06T19:40:16Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.5.5",
@@ -104000,7 +103981,7 @@
   "repo": "SFTtech/openage",
   "url": "https://github.com/SFTtech/openage",
   "description": "Clone of the Age of Empires II engine 🚀 ",
-  "stars": 14663,
+  "stars": 14664,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-22T18:19:47Z",
@@ -104101,7 +104082,7 @@
   "repo": "ShadowMario/FNF-PsychEngine",
   "url": "https://github.com/ShadowMario/FNF-PsychEngine",
   "description": "Engine originally used on Mind Games mod",
-  "stars": 1437,
+  "stars": 1438,
   "archived": true,
   "fork": false,
   "pushedAt": "2025-03-24T18:03:54Z",
@@ -104176,8 +104157,7 @@
    "gamingnews5-decomps",
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -104300,7 +104280,7 @@
   "stars": 132,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-06T17:04:07Z",
+  "pushedAt": "2026-12-06T19:25:30Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "1.63.32",
@@ -105020,7 +105000,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T12:50:38Z",
+  "pushedAt": "2026-12-06T19:16:43Z",
   "license": null,
   "release": {
    "tag": "v0.0.7",
@@ -105588,7 +105568,7 @@
   "repo": "simipoB/Galar-Native-Android",
   "url": "https://github.com/simipoB/Galar-Native-Android",
   "description": "Pokémon Shield running natively on Android phones. Bring your own legally obtained dump and keys; no game files included.",
-  "stars": 44,
+  "stars": 45,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-02T06:21:03Z",
@@ -105649,7 +105629,7 @@
   "stars": 833,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T02:45:05Z",
+  "pushedAt": "2026-12-06T19:41:14Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.2.5",
@@ -106725,11 +106705,11 @@
   "stars": 164,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:22:42Z",
+  "pushedAt": "2026-12-06T19:01:25Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.3.6",
-   "date": "2026-11-23T20:57:23Z"
+   "tag": "v0.3.7",
+   "date": "2026-12-06T19:01:25Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -107987,7 +107967,7 @@
   "stars": 163,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T11:09:39Z",
+  "pushedAt": "2026-12-06T19:39:49Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -108001,7 +107981,7 @@
   "repo": "OpenSmash-Ultimate/WindowSmash",
   "url": "https://github.com/OpenSmash-Ultimate/WindowSmash",
   "description": "Experimental Windows x64 native porting toolkit for Super Smash Bros. Ultimate: static AArch64 recompilation, a D3D11 runtime, and Local Wireless relay netplay.",
-  "stars": 479,
+  "stars": 478,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-17T14:30:03Z",
@@ -108725,8 +108705,7 @@
    "awesome-decomp-games-ru",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": true,
@@ -109055,7 +109034,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:58:28Z",
+  "pushedAt": "2026-12-06T19:47:26Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -109277,7 +109256,7 @@
   "stars": 394,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T04:15:30Z",
+  "pushedAt": "2026-12-06T19:15:53Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -109932,7 +109911,7 @@
   "repo": "sp00nznet/recomp-launcher",
   "url": "https://github.com/sp00nznet/recomp-launcher",
   "description": "The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS.",
-  "stars": 210,
+  "stars": 211,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T11:05:03Z",
@@ -110754,7 +110733,7 @@
   "stars": 3924,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:54:32Z",
+  "pushedAt": "2026-12-06T19:03:34Z",
   "license": "MIT",
   "release": {
    "tag": "v2026.07.27.1",
@@ -112164,7 +112143,7 @@
   "stars": 377,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:32:05Z",
+  "pushedAt": "2026-12-06T19:35:44Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.8.5",
@@ -113165,6 +113144,27 @@
   "approved": false,
   "gone": false
  },
+ "sumeriangod/goodjobrecomp": {
+  "repo": "sumeriangod/goodjobrecomp",
+  "url": "https://github.com/sumeriangod/goodjobrecomp",
+  "description": "Native Windows port (Linux in testing) of Good Job! (v1.0.0) by static recompilation. Bring your own NSP / XCI or extracted game files: no game code or assets included.",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-06T19:50:41Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "v0.1.0",
+   "date": "2026-12-06T19:43:08Z"
+  },
+  "sources": [
+   "topic:pc-port",
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-06",
+  "approved": false,
+  "gone": false
+ },
  "summers-aaron/halo-3": {
   "repo": "summers-aaron/halo-3",
   "url": "https://github.com/summers-aaron/halo-3",
@@ -113347,7 +113347,7 @@
   "repo": "Supermedo/bloodborne_pc",
   "url": "https://github.com/Supermedo/bloodborne_pc",
   "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
-  "stars": 5872,
+  "stars": 5873,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-06T10:30:39Z",
@@ -113444,7 +113444,7 @@
   "repo": "SuperTux/supertux",
   "url": "https://github.com/SuperTux/supertux",
   "description": "SuperTux source code",
-  "stars": 3237,
+  "stars": 3238,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T15:19:50Z",
@@ -114573,7 +114573,7 @@
   "stars": 83,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-01T13:25:42Z",
+  "pushedAt": "2026-12-06T19:14:09Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -115104,7 +115104,7 @@
   "stars": 275,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:37:18Z",
+  "pushedAt": "2026-12-06T19:21:48Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "4.06.00",
@@ -115732,9 +115732,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:pc-port",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": true,
@@ -115858,7 +115856,7 @@
   "repo": "TekRantGaming/earthworm-jim-hd-recompiled",
   "url": "https://github.com/TekRantGaming/earthworm-jim-hd-recompiled",
   "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
-  "stars": 151,
+  "stars": 152,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T21:00:53Z",
@@ -116587,7 +116585,7 @@
   "repo": "QuiverLauncher/quiver-launcher",
   "url": "https://github.com/QuiverLauncher/quiver-launcher",
   "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-  "stars": 4844,
+  "stars": 4843,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T12:27:38Z",
@@ -116716,8 +116714,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -116750,7 +116747,7 @@
   "repo": "TGP482/SaintsRow-XEXRecomp",
   "url": "https://github.com/TGP482/SaintsRow-XEXRecomp",
   "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
-  "stars": 39,
+  "stars": 40,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T11:55:17Z",
@@ -116876,7 +116873,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:56Z",
+  "pushedAt": "2026-12-06T19:48:09Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -116891,7 +116888,7 @@
   "repo": "ThatGuyMcd/DKR-R",
   "url": "https://github.com/ThatGuyMcd/DKR-R",
   "description": "Diddy Kong Racing - Recompiled (By ThatGuyMcd)",
-  "stars": 279,
+  "stars": 280,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:51:53Z",
@@ -117258,7 +117255,10 @@
    "date": "2026-12-03T15:46:24Z"
   },
   "sources": [
-   "topic:pc-port"
+   "topic:decompilation",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -117271,11 +117271,11 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:43:21Z",
+  "pushedAt": "2026-12-06T19:13:51Z",
   "license": "MIT",
   "release": {
-   "tag": "v0.7.31",
-   "date": "2026-12-06T16:10:32Z"
+   "tag": "v0.7.32",
+   "date": "2026-12-06T19:15:09Z"
   },
   "sources": [
    "topic:decompilation",
@@ -117340,7 +117340,10 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports"
+   "native-ports",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -117360,7 +117363,9 @@
    "date": "2026-12-03T15:21:52Z"
   },
   "sources": [
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-12-03",
   "approved": false,
@@ -117400,7 +117405,10 @@
    "date": "2026-12-03T15:28:31Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -117413,14 +117421,18 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:59:28Z",
+  "pushedAt": "2026-12-06T19:31:31Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.1.5",
    "date": "2026-12-03T23:28:05Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:decompilation",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -117483,7 +117495,10 @@
    "date": "2026-12-05T13:18:42Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -117506,7 +117521,10 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports"
+   "native-ports",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -117519,7 +117537,7 @@
   "stars": 39,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:27:59Z",
+  "pushedAt": "2026-12-06T19:08:45Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -118390,7 +118408,7 @@
   "stars": 31,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:34:56Z",
+  "pushedAt": "2026-12-06T19:43:56Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -118428,7 +118446,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T13:00:14Z",
+  "pushedAt": "2026-12-06T19:22:31Z",
   "license": null,
   "release": null,
   "sources": [
@@ -119222,7 +119240,7 @@
   "repo": "thibautbus/top",
   "url": "https://github.com/thibautbus/top",
   "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, European languages, item hotkeys, Lua mods and fan games.",
-  "stars": 174,
+  "stars": 175,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T10:52:11Z",
@@ -119324,7 +119342,7 @@
   "stars": 126,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-06T15:46:35Z",
+  "pushedAt": "2026-12-06T19:48:10Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "0.9.20.0-beta-stable-vr-support",
@@ -119364,7 +119382,7 @@
   "stars": 482,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:00:09Z",
+  "pushedAt": "2026-12-06T19:49:17Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "Seed7_release_2026-07-11",
@@ -119746,9 +119764,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:decompilation",
-   "topic:recompilation"
+   "native-ports"
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
@@ -119771,8 +119787,7 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports",
-   "topic:pc-port"
+   "native-ports"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -119826,7 +119841,7 @@
   "repo": "timschneeb/nsmbw-nx",
   "url": "https://github.com/timschneeb/nsmbw-nx",
   "description": "New Super Mario Bros Wii port for the Nintendo Switch",
-  "stars": 16,
+  "stars": 17,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T00:18:58Z",
@@ -119934,8 +119949,8 @@
   "pushedAt": "2026-12-06T17:52:30Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v2.3.0",
-   "date": "2026-12-06T01:55:36Z"
+   "tag": "v2.3.1",
+   "date": "2026-12-06T19:40:08Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -120063,7 +120078,7 @@
   "stars": 189,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:30:39Z",
+  "pushedAt": "2026-12-06T19:37:43Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.1.0",
@@ -120103,7 +120118,7 @@
   "stars": 1547,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:10:43Z",
+  "pushedAt": "2026-12-06T19:48:37Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v1.15.1",
@@ -120849,11 +120864,11 @@
   "stars": 31,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:07:10Z",
+  "pushedAt": "2026-12-06T19:12:19Z",
   "license": "MIT",
   "release": {
-   "tag": "v1.1.2",
-   "date": "2026-12-06T01:53:17Z"
+   "tag": "v1.1.3",
+   "date": "2026-12-06T19:12:19Z"
   },
   "sources": [
    "topic:static-recompilation"
@@ -121114,7 +121129,7 @@
   "stars": 10924,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:06:25Z",
+  "pushedAt": "2026-12-06T19:31:14Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "TDB335.26091",
@@ -121391,7 +121406,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -121409,7 +121426,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -121419,7 +121438,7 @@
   "repo": "tsapZ/SkylandersCoreOfLight",
   "url": "https://github.com/tsapZ/SkylandersCoreOfLight",
   "description": "Skylanders: Core of Light - the launcher for the six recompiled Skylanders games: sets them up from your own discs, works with your real Portal of Power or none, keeps your figures and saves.",
-  "stars": 81,
+  "stars": 82,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T17:04:36Z",
@@ -121444,7 +121463,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -121462,7 +121483,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -121480,7 +121503,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -121498,7 +121523,9 @@
   "release": null,
   "sources": [
    "native-ports",
-   "topic:pc-port"
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -122568,7 +122595,7 @@
   "stars": 1325,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:45:44Z",
+  "pushedAt": "2026-12-06T19:29:03Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v2026.12.0",
@@ -122647,7 +122674,7 @@
   "repo": "un4ckn0wl3z/house-of-the-dead-recomp-web",
   "url": "https://github.com/un4ckn0wl3z/house-of-the-dead-recomp-web",
   "description": "The House of the Dead (PC 1998) static recompilation to C, SDL2 and WebAssembly with online P1+P2 co-op. No game data included: bring your own copy.",
-  "stars": 9,
+  "stars": 10,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-26T10:44:33Z",
@@ -122664,7 +122691,7 @@
   "repo": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
   "url": "https://github.com/krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
   "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
-  "stars": 355,
+  "stars": 356,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T12:00:35Z",
@@ -123405,7 +123432,7 @@
   "repo": "valentderah/totk-pc-recomp",
   "url": "https://github.com/valentderah/totk-pc-recomp",
   "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-  "stars": 8877,
+  "stars": 8878,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T11:21:40Z",
@@ -123559,7 +123586,7 @@
   "stars": 280,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T08:01:20Z",
+  "pushedAt": "2026-12-06T19:32:07Z",
   "license": "MIT",
   "release": {
    "tag": "v2.18.0",
@@ -123758,7 +123785,7 @@
   "repo": "vasist15-source/BOTWRecomp",
   "url": "https://github.com/vasist15-source/BOTWRecomp",
   "description": "Breath of the Wild (Wii U 1.5.0) statically recompiled to native macOS/Metal. Bring your own dump: the installer builds the game on your Mac.",
-  "stars": 45,
+  "stars": 46,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T15:15:11Z",
@@ -124371,7 +124398,7 @@
   "repo": "vfjoo888/Super3D",
   "url": "https://github.com/vfjoo888/Super3D",
   "description": "A static recompilation of Super Mario 3D World for the Nintendo Switch.",
-  "stars": 214,
+  "stars": 215,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T13:03:53Z",
@@ -124396,7 +124423,7 @@
   "stars": 329,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-02T18:49:53Z",
+  "pushedAt": "2026-12-06T19:43:14Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.0",
@@ -124665,7 +124692,7 @@
   "stars": 102,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:55:16Z",
+  "pushedAt": "2026-12-06T18:59:43Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -125759,7 +125786,7 @@
   "stars": 195,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:37:51Z",
+  "pushedAt": "2026-12-06T19:35:24Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "launcher-v1.24.0",
@@ -125821,7 +125848,7 @@
   "stars": 356,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:48:39Z",
+  "pushedAt": "2026-12-06T19:29:59Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.7.0",
@@ -125867,7 +125894,7 @@
   "stars": 130,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:35:40Z",
+  "pushedAt": "2026-12-06T19:10:08Z",
   "license": "MIT",
   "release": {
    "tag": "v0.4.2",
@@ -126029,7 +126056,7 @@
   "stars": 19,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T15:26:07Z",
+  "pushedAt": "2026-12-06T19:46:24Z",
   "license": null,
   "release": {
    "tag": "v0.4.0",
@@ -126070,7 +126097,7 @@
   "stars": 1094,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T09:08:22Z",
+  "pushedAt": "2026-12-06T19:39:29Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v10.8.0-2051-28dd6c3",
@@ -126385,7 +126412,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:36:38Z",
+  "pushedAt": "2026-12-06T19:14:35Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -126403,7 +126430,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:36:41Z",
+  "pushedAt": "2026-12-06T19:14:45Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -126440,7 +126467,7 @@
   "repo": "vyanhursky/DefJamFFNY-recomp",
   "url": "https://github.com/vyanhursky/DefJamFFNY-recomp",
   "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
-  "stars": 299,
+  "stars": 300,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T14:47:23Z",
@@ -126453,7 +126480,10 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports"
+   "native-ports",
+   "topic:pc-port",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -126635,7 +126665,7 @@
   "repo": "Wangblows2000/Sonic-Rush-Decomp",
   "url": "https://github.com/Wangblows2000/Sonic-Rush-Decomp",
   "description": "A decompilation of Sonic Rush (PAL) for the Nintendo DS.",
-  "stars": 22,
+  "stars": 23,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-29T20:22:45Z",
@@ -127041,8 +127071,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-29",
   "approved": false,
@@ -127341,7 +127370,7 @@
   "repo": "Wemino/MadnessPatch",
   "url": "https://github.com/Wemino/MadnessPatch",
   "description": "A patch that fixes various issues in the PC port of Alice: Madness Returns",
-  "stars": 506,
+  "stars": 507,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T12:09:29Z",
@@ -127364,7 +127393,7 @@
   "repo": "Wemino/VorpalFix",
   "url": "https://github.com/Wemino/VorpalFix",
   "description": "A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice",
-  "stars": 358,
+  "stars": 357,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T11:58:01Z",
@@ -127387,7 +127416,7 @@
   "repo": "WenVil/13SentinelsRecomp",
   "url": "https://github.com/WenVil/13SentinelsRecomp",
   "description": "13 Sentinels: Aegis Rim (Switch) static recompilation for PC",
-  "stars": 15,
+  "stars": 16,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-28T06:22:42Z",
@@ -127591,7 +127620,7 @@
   "repo": "whovian64/pocket-native",
   "url": "https://github.com/whovian64/pocket-native",
   "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
-  "stars": 294,
+  "stars": 295,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T22:53:00Z",
@@ -127671,7 +127700,7 @@
   "repo": "widelands/widelands",
   "url": "https://github.com/widelands/widelands",
   "description": "Widelands is a free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode. The game was inspired by Settlers II™ (© Bluebyte) but has significantly more variety and depth to it.",
-  "stars": 3145,
+  "stars": 3146,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T03:53:58Z",
@@ -129177,7 +129206,7 @@
   "stars": 198,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:00:08Z",
+  "pushedAt": "2026-12-06T19:24:33Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -129275,7 +129304,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T13:56:37Z",
+  "pushedAt": "2026-12-06T19:43:20Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -129313,7 +129342,7 @@
   "stars": 59,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:34:50Z",
+  "pushedAt": "2026-12-06T19:49:58Z",
   "license": "MIT",
   "release": {
    "tag": "v0.0.0056",
@@ -129350,7 +129379,7 @@
   "stars": 206,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:23:45Z",
+  "pushedAt": "2026-12-06T19:18:35Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.46",
@@ -130348,7 +130377,7 @@
   "stars": 1172,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:53:11Z",
+  "pushedAt": "2026-12-06T19:17:53Z",
   "license": "LGPL-3.0",
   "release": {
    "tag": "v0.15.0",
@@ -130524,7 +130553,7 @@
   "repo": "yassinsolim/mw3-recomp",
   "url": "https://github.com/yassinsolim/mw3-recomp",
   "description": "Call of Duty: Modern Warfare 3 natively on Android (ARM64) and PC, statically recompiled from your own Xbox 360 disc. No game files included.",
-  "stars": 54,
+  "stars": 55,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T19:23:59Z",
@@ -130776,7 +130805,7 @@
   "stars": 238,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:33:57Z",
+  "pushedAt": "2026-12-06T19:44:59Z",
   "license": "GPL-2.0",
   "release": null,
   "sources": [
@@ -131616,10 +131645,10 @@
   "repo": "YuriPlanet/vera20k",
   "url": "https://github.com/YuriPlanet/vera20k",
   "description": "Red Alert 2: Yuri's Revenge rebuilt in Rust / 用 Rust 重写的《红警2：尤里的复仇》",
-  "stars": 1061,
+  "stars": 1062,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T19:02:06Z",
+  "pushedAt": "2026-12-06T19:38:55Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.7",
@@ -131718,10 +131747,10 @@
   "repo": "YuriPlanet/vera20k",
   "url": "https://github.com/YuriPlanet/vera20k",
   "description": "Red Alert 2: Yuri's Revenge rebuilt in Rust / 用 Rust 重写的《红警2：尤里的复仇》",
-  "stars": 1061,
+  "stars": 1062,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:57:09Z",
+  "pushedAt": "2026-12-06T19:38:55Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.7",
@@ -131743,7 +131772,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-05T15:23:37Z",
+  "pushedAt": "2026-12-06T19:11:52Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.2.0",
@@ -132388,7 +132417,7 @@
   "stars": 32,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:32:05Z",
+  "pushedAt": "2026-12-06T19:31:57Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.15",
@@ -132566,7 +132595,7 @@
   "repo": "zeldaret/oot",
   "url": "https://github.com/zeldaret/oot",
   "description": "Decompilation of The Legend of Zelda: Ocarina of Time",
-  "stars": 5822,
+  "stars": 5823,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-30T06:23:41Z",
@@ -132830,7 +132859,7 @@
   "stars": 1868,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:56:18Z",
+  "pushedAt": "2026-12-06T19:43:35Z",
   "license": "MPL-2.0",
   "release": {
    "tag": "v0.5.3",
@@ -133084,10 +133113,10 @@
   "repo": "Zertrox123/x64-mac-recomp",
   "url": "https://github.com/Zertrox123/x64-mac-recomp",
   "description": "Turn Windows, Linux, and classic 32-bit Mac apps into native Apple Silicon macOS apps without Rosetta or Wine.",
-  "stars": 62,
+  "stars": 73,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:22:14Z",
+  "pushedAt": "2026-12-06T19:24:39Z",
   "license": "MIT",
   "release": {
    "tag": "v0.2.0",
@@ -133144,7 +133173,7 @@
   "repo": "Zexyen/Hotel-Luigi",
   "url": "https://github.com/Zexyen/Hotel-Luigi",
   "description": "Unofficial static recompilation of Luigi's Mansion 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
-  "stars": 151,
+  "stars": 155,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:44:30Z",
@@ -133496,7 +133525,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:50:46Z",
+  "pushedAt": "2026-12-06T19:30:34Z",
   "license": null,
   "release": null,
   "sources": [
@@ -133756,7 +133785,7 @@
   "stars": 10695,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T18:59:26Z",
+  "pushedAt": "2026-12-06T19:10:34Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "build-457",
@@ -134093,11 +134122,11 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T17:27:07Z",
+  "pushedAt": "2026-12-06T19:21:41Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "v0.1.12-lazy",
-   "date": "2026-12-06T16:57:43Z"
+   "tag": "v0.1.13-lazy",
+   "date": "2026-12-06T19:21:41Z"
   },
   "sources": [
    "topic:recompilation",
