@@ -54,7 +54,7 @@ const eligible = (g) => {
     Boolean(g.description) &&
     (g.pushedAt || '').slice(0, 10) >= SINCE &&
     !NAME_JUNK.test(g.repo || '') &&
-    ((g.stars || 0) >= 100 || ((g.stars || 0) >= 50 && sources >= 2))
+    ((g.stars || 0) >= 100 || ((g.stars || 0) >= 25 && sources >= 2))
   );
 };
 
@@ -158,7 +158,7 @@ const releaseText = (release) => (release ? `${release.tag} (${String(release.da
 
 const manifest = {
   generatedAt: new Date().toISOString(),
-  gate: 'not approved/rejected/gone/fork/archived/alias; has description; pushed since 2024-11-25; 100+ stars OR 50+ stars with 2+ sources',
+  gate: 'not approved/rejected/gone/fork/archived/alias; has description; pushed since 2024-11-25; 100+ stars OR 25+ stars with 2+ sources',
   totals,
   selected: selected.length,
   candidates: selected,

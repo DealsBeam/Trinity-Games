@@ -52,6 +52,8 @@ git add data/games.json && git commit -m "review: batch" && git push
 
 ## Batch audit (Phase 1)
 
+Target: 2,000 published entries over 9–12 months; 400 in 90 days and 1,000 at month 6. The batch gate is 100+ stars, or 25+ stars with 2+ independent sources.
+
 ```bash
 npm run canonicalize                 # dry run: report duplicate repo entries
 npm run canonicalize -- --write      # mark all but one entry per repo as aliasOf
