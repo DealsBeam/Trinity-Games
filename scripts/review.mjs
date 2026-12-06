@@ -8,7 +8,7 @@ const NAME_JUNK = /awesome|[-_]list|list[-_]|resources|tools?|toolkit|tooling|te
 const DESC_JUNK = /\b(emulator|emulation|launcher|frontend|library|framework|sdk|plugin|installer|patcher|script|scripts|docker|website|tutorial|course|benchmark|loader|wrapper|tool|tools|engine|decompiler|api)\b/i;
 const highConfidence = (g) => (g.sources ?? []).some((s) => s === 'native-ports' || s.startsWith('topic:'));
 const reviewable = (g) =>
-  g.stars >= min && !g.approved && !g.rejected && !g.gone &&
+  g.stars >= min && !g.approved && !g.rejected && !g.gone && !g.aliasOf &&
   !g.fork && !g.archived && g.description &&
   g.pushedAt?.slice(0, 10) >= SINCE &&
   !NAME_JUNK.test(g.repo) && !DESC_JUNK.test(g.description);

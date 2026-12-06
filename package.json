@@ -13,6 +13,8 @@
     "astro": "astro",
     "sync": "node scripts/sync.mjs",
     "review": "node scripts/review.mjs",
+    "canonicalize": "node scripts/canonicalize.mjs",
+    "audit": "node scripts/audit.mjs",
     "digest": "node scripts/digest.mjs"
   },
   "dependencies": {

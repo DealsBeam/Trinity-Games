@@ -35,9 +35,9 @@ GITHUB_TOKEN=$(gh auth token) npm run sync
 ## How data works
 
 - `data/sources.json` lists the 13 discovery sources.
-- `data/games.json` is the catalog. Only entries with `"approved": true` appear on the site.
+- `data/games.json` is the catalog. Only entries with `"approved": true` and no `aliasOf` appear on the site.
 - The `site` workflow runs at 04:17 UTC daily and on push to `main`. It syncs data, commits changes as `sync-bot`, builds, and deploys to Pages. Manual run: `gh workflow run site`.
-- The sync preserves owner-maintained fields: `title`, `type`, `stage`, `platform`, `original`, `summary`, `buy`, `buyConsole`, `featured`, `approved`, `rejected`, `notes`.
+- The sync preserves owner-maintained fields: `title`, `type`, `stage`, `platform`, `original`, `summary`, `buy`, `buyConsole`, `featured`, `approved`, `rejected`, `aliasOf`, `notes`.
 
 ## Review entries (owner only)
 
@@ -49,6 +49,16 @@ git add data/games.json && git commit -m "review: batch" && git push
 ```
 
 `npm run review` shows unreviewed repos (best candidates first) and asks approve / reject / skip. It saves after every answer, so you can quit any time. Use `npm run review -- --min-stars=0` to see low-star repos too. Every entry is hand-approved by the owner.
+
+## Batch audit (Phase 1)
+
+```bash
+npm run canonicalize                 # dry run: report duplicate repo entries
+npm run canonicalize -- --write      # mark all but one entry per repo as aliasOf
+npm run audit -- --limit=100 --out=/tmp/trinity-phase1
+```
+
+`canonicalize` hides duplicate entries with `aliasOf`; aliases are excluded from the site and from the review queue. `audit` writes `manifest.json`, `manifest.md` and `manifest.csv` with candidate facts, flags and a heuristic verdict. It never approves anything; the owner makes the final decision. Likely-out candidates are excluded by default; add `--include-out` to inspect them.
 
 ## Weekly routine (owner)
 

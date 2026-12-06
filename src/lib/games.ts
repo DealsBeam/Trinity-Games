@@ -6,6 +6,7 @@ export type Game = {
   pushedAt: string; license: string | null; release: { tag: string; date: string } | null;
   title: string; slug: string; type?: string; stage?: string; platform?: string;
   original?: string; summary?: string; buy?: string; buyConsole?: string; featured?: boolean;
+  aliasOf?: string;
 };
 
 const TYPES: Record<string, string> = { recomp: 'Recomp', port: 'Source port', decomp: 'Decomp', remake: 'Engine remake' };
@@ -24,7 +25,7 @@ const pageSlug = (repo: string) => repo.split('/').map(slugify).join('--');
 const prettify = (name: string) => name.replace(/[-_.]+/g, ' ').replace(/([a-z])([A-Z])/g, '$1 $2').trim();
 
 export const games: Game[] = Object.values(data as Record<string, any>)
-  .filter((g) => g.approved && !g.gone)
+  .filter((g) => g.approved && !g.gone && !g.aliasOf)
   .map((g) => ({ ...g, title: g.title || prettify(g.repo.split('/')[1]), slug: pageSlug(g.repo) }))
   .sort((a, b) => b.stars - a.stars);
 

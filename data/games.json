@@ -279,7 +279,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "dq9-remastered/dq9-remastered"
  },
  "0c0de/splatterhouse-decomp": {
   "repo": "0c0de/splatterhouse-decomp",
@@ -339,7 +340,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "woodys-workshop/toy2-pc-decomp"
  },
  "0herculabs/hl360-forza2": {
   "repo": "0herculabs/hl360-Forza2",
@@ -1773,7 +1775,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "opentrac/tm1_re-arc"
  },
  "abelbriggs1/tmb_decomp": {
   "repo": "OpenTrac/tmb_Re-Arc",
@@ -1791,7 +1794,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "opentrac/tmb_re-arc"
  },
  "abergmeier/jedi_academy": {
   "repo": "abergmeier/jedi_academy",
@@ -2666,7 +2670,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "themoonpeople/chronicle"
  },
  "adumah/alice-nx": {
   "repo": "adumah/alice-nx",
@@ -3869,7 +3874,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openlierox/openlierox"
  },
  "aldonunez/zelda1-disassembly": {
   "repo": "aldonunez/zelda1-disassembly",
@@ -6873,7 +6879,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "angle-brackets/uprisingrecompiled"
  },
  "angle-brackets/uprisingrecompiled": {
   "repo": "Angle-Brackets/UprisingRecompiled",
@@ -9906,7 +9913,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "awtomi/hotpursuit2pc"
  },
  "awtomi/hotpursuit2pc": {
   "repo": "awtomi/HotPursuit2PC",
@@ -10084,7 +10092,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "azmasm/hermit"
  },
  "azmawee/emperorreborn": {
   "repo": "azmawee/EmperorReborn",
@@ -11498,7 +11507,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "beveltipdrip/medievil-dans-revival"
  },
  "beveltipdrip/medievil-dans-revival": {
   "repo": "BevelTipDrip/medievil-dans-revival",
@@ -11637,7 +11647,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "pbr-ret/pbr-decomp"
  },
  "bgyss/snatcher-port": {
   "repo": "bgyss/snatcher-port",
@@ -11977,7 +11988,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "bingies24/cuttherope-dx"
  },
  "bingies24/cuttherope-dx": {
   "repo": "Bingies24/cuttherope-dx",
@@ -12127,7 +12139,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "chupathingyce/halo-ce-vita"
  },
  "bishop-333/omega-engine": {
   "repo": "Bishop-333/OmegA-engine",
@@ -12637,7 +12650,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "k64ret/cv64"
  },
  "blecki/dwarfcorp": {
   "repo": "Blecki/dwarfcorp",
@@ -13559,7 +13573,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "bomberhackers/bm64tsa"
  },
  "boneykk/bright-dawn": {
   "repo": "BoneyKK/Bright-Dawn",
@@ -17611,7 +17626,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "biggestsonicfan/stfdisasm"
  },
  "chameleontwistret/chameleontwist2v1.0-jp": {
   "repo": "chameleonTwistRet/chameleonTwist2v1.0-JP",
@@ -18198,7 +18214,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "chenxukk-web/tboi-arm64"
  },
  "chenxukk-web/tboi-arm64": {
   "repo": "chenxukk-web/tboi-arm64",
@@ -21019,7 +21036,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "zdoom/raze"
  },
  "cognitivegears/dungeonsofdaggorath": {
   "repo": "cognitivegears/DungeonsOfDaggorath",
@@ -26644,7 +26662,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "destinity13/timesplitters-2-native-recomp-windows-linux-steamdeck"
  },
  "destinity13/timesplitters-2-native-recomp-windows-linux-steamdeck": {
   "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
@@ -27148,7 +27167,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "dgcor/dgengine"
  },
  "dginovker/2006rebotted": {
   "repo": "dginovker/2006rebotted",
@@ -29605,7 +29625,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "stewmath/oracles-disasm"
  },
  "drewol/unnamed-sdvx-clone": {
   "repo": "Drewol/unnamed-sdvx-clone",
@@ -30442,7 +30463,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "fh1-reimagined/forzahorizon1-reimagined"
  },
  "dyotson/recompiledhaloreach": {
   "repo": "Dyotson/RecompiledHaloReach",
@@ -35202,7 +35224,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "qw-group/ezquake-source"
  },
  "fabegalo/ps2-native": {
   "repo": "fabegalo/ps2-native",
@@ -36008,7 +36031,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "felipeprado0/spartanport"
  },
  "felipeprado0/spartanport": {
   "repo": "FelipePrado0/SpartanPort",
@@ -36239,7 +36263,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "perfect-dark-pc-port/perfect_dark"
  },
  "fh1-reimagined/forzahorizon1-reimagined": {
   "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
@@ -36468,7 +36493,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "finalpantasy/new-pokemon-snap-recomp"
  },
  "finalpantasy/new-pokemon-snap-recomp": {
   "repo": "finalpantasy/new-pokemon-snap-recomp",
@@ -36511,7 +36537,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "finalpantasy/new-pokemon-snap-recomp"
  },
  "finalpantasy/star-road-recomp": {
   "repo": "finalpantasy/star-road-recomp",
@@ -37170,7 +37197,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "flyngmt/nookery"
  },
  "flyngmt/nookery": {
   "repo": "flyngmt/Nookery",
@@ -37251,7 +37279,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ashfordfamily/recvx-decomp"
  },
  "fmil95/recvx-gc-decomp": {
   "repo": "fmil95/recvx-gc-decomp",
@@ -38798,7 +38827,8 @@
   ],
   "firstSeen": "2026-12-05",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "fthomys/resettlered2"
  },
  "fthomys/resettlered2": {
   "repo": "fthomys/ReSettlered2",
@@ -39189,7 +39219,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "g-guthrie/mvc2-port-and-decomp"
  },
  "g30vamv/mh3u-nativepc": {
   "repo": "G30vamv/MH3U-NativePC",
@@ -42901,7 +42932,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "in0finite/sanandreasunity"
  },
  "gta-reversed/gta-reversed": {
   "repo": "gta-reversed/gta-reversed",
@@ -44169,7 +44201,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "gensokyoclub/th06"
  },
  "hapqe/ssbu-recomp": {
   "repo": "hapqe/ssbu-recomp",
@@ -44226,7 +44259,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "2ship2harkinian/2ship2harkinian"
  },
  "harbourmasters/ghostship": {
   "repo": "HarbourMasters/Ghostship",
@@ -48801,7 +48835,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "indrasundanese/kamenrider-recomp-pc"
  },
  "indrasundanese/kamenrider-recomp-pc": {
   "repo": "indrasundanese/KamenRider-Recomp-PC",
@@ -53001,7 +53036,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "omegaelmegadivo/kamo"
  },
  "jhorneman/ambermoon": {
   "repo": "jhorneman/ambermoon",
@@ -53075,7 +53111,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "jhuyghue/donburi-recomp"
  },
  "jhuyghue/donburi-recomp": {
   "repo": "Jhuyghue/donburi-recomp",
@@ -54965,7 +55002,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "halkuncode/raiders2600"
  },
  "josiahg2502-glitch/brawlrecompiled": {
   "repo": "josiahg2502-glitch/BrawlRecompiled",
@@ -58484,7 +58522,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "kiltedkernel/cogbox-trilogy"
  },
  "kinduff/tlkrecomp": {
   "repo": "kinduff/TLKRecomp",
@@ -59510,7 +59549,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "dsda-org/dsda-doom"
  },
  "kraftmacandchee/mercenaries-recompiled": {
   "repo": "KraftMacAndChee/Mercenaries-Recompiled",
@@ -61639,7 +61679,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "legend-of-dragoon-modding/severed-chains"
  },
  "legend-of-dragoon-modding/severed-chains": {
   "repo": "Legend-of-Dragoon-Modding/Severed-Chains",
@@ -62177,7 +62218,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openrecomp/open-recomp"
  },
  "leonardorobertomotalvao/demons-souls-pc": {
   "repo": "Leonardorobertomotalvao/demons-souls-pc",
@@ -62295,7 +62337,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "leonzordhue/n64-3ds-ports"
  },
  "leproide/banjokazooie-ita-recompiled": {
   "repo": "Leproide/BanjoKazooie-ITA-Recompiled",
@@ -62483,7 +62526,8 @@
   ],
   "firstSeen": "2026-11-29",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "letramchi/kofxi-port"
  },
  "leurqum/rtype": {
   "repo": "leurqum/Rtype",
@@ -63152,7 +63196,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "linkzenic/2ship2harkinian-ports"
  },
  "linkzenic/2ship2harkinian-ports": {
   "repo": "linkzenic/2ship2harkinian-Ports",
@@ -63233,7 +63278,8 @@
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "linox-idk/lnx-xsp"
  },
  "linox-idk/lnx-xsp": {
   "repo": "Linox-IDK/LNX-xsp",
@@ -64638,7 +64684,8 @@
   ],
   "firstSeen": "2026-11-26",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "lowrezbandit/nxcompile"
  },
  "lswtcs-nx/lswtcs-nx": {
   "repo": "lswtcs-nx/lswtcs-nx",
@@ -64885,7 +64932,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "theforceengine/theforceengine"
  },
  "luckvj/streetball-revival": {
   "repo": "luckvj/streetball-revival",
@@ -65438,7 +65486,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openrac/rac1-decomp"
  },
  "lyndir/gorillas": {
   "repo": "Lyndir/Gorillas",
@@ -65518,7 +65567,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "kidwizardoftheweb/srzgdecomp"
  },
  "m0rekz/syobonkz": {
   "repo": "M0REKZ/SyobonKZ",
@@ -66434,7 +66484,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "makipl/openviii-monogame"
  },
  "makipl/openviii-monogame": {
   "repo": "MaKiPL/OpenVIII-monogame",
@@ -66949,7 +67000,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "itskimo/lodestar-recomp"
  },
  "marchc1/clonedash": {
   "repo": "marchc1/CloneDash",
@@ -67946,7 +67998,8 @@
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "martinnicev/coinblocklauncher"
  },
  "martinohanlon/mayhem": {
   "repo": "martinohanlon/mayhem",
@@ -68428,7 +68481,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "lombyte-project/lombyte"
  },
  "matfsouza/sh3vita": {
   "repo": "matfsouza/sh3vita",
@@ -70264,7 +70318,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "swfans/syndwarsfx"
  },
  "mega-drive-developers-collective/sonic-1-prototype": {
   "repo": "Mega-Drive-Developers-Collective/Sonic-1-Prototype",
@@ -74113,7 +74168,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "zelda64recomp/zelda64recomp"
  },
  "mrbaazzman/asphalt6-native": {
   "repo": "mrbaazzman/Asphalt6-Native",
@@ -77117,7 +77173,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nancysadkov/dest"
  },
  "nancysadkov/dest": {
   "repo": "NancySadkov/dest",
@@ -77503,7 +77560,8 @@
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nautaro/dbz-bt4-tag-team-decomp"
  },
  "nautaro/dbz-bt4-tag-team-decomp": {
   "repo": "NauTaro/DBZ-BT4-Tag-Team-Decomp",
@@ -78149,7 +78207,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nautilusbits/mdk-sdl"
  },
  "nenadalm/train": {
   "repo": "nenadalm/Train",
@@ -78814,7 +78873,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "opensc2k/opensc2k"
  },
  "nicholasdominici/super-mario-odyssey-ios": {
   "repo": "NicholasDominici/super-mario-odyssey-ios",
@@ -80675,7 +80735,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nblood/nblood"
  },
  "nuno-faria/pong-game": {
   "repo": "nuno-faria/pong-game",
@@ -80932,7 +80993,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nxaevora/nxaevora"
  },
  "nxengine/nxengine-evo": {
   "repo": "nxengine/nxengine-evo",
@@ -81036,7 +81098,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "nycolazs/projectdodo"
  },
  "nycolazs/eowrecomp": {
   "repo": "Nycolazs/EoWRecomp",
@@ -81904,7 +81967,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "tribal-trouble/tribaltrouble"
  },
  "omarchehab98/io-reboot": {
   "repo": "omarchehab98/io-reboot",
@@ -82389,7 +82453,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "open-siege/siege-studio"
  },
  "open-siege/siege-studio": {
   "repo": "open-siege/siege-studio",
@@ -84375,7 +84440,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openzt1/openzt"
  },
  "operativecanopy/gta6-gtavi-pc-port-6de87f78": {
   "repo": "OperativeCanopy/GTA6-GTAVI-PC-PORT-6de87f78",
@@ -86057,7 +86123,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "papand7/battlefield-1943-bc-recompilation"
  },
  "papand7/nightfire-recomp": {
   "repo": "papand7/007-NightFire-Remastered",
@@ -86079,7 +86146,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "papand7/007-nightfire-remastered"
  },
  "paralhama/crash-nitro-kart-pc": {
   "repo": "paralhama/crash-nitro-kart-pc",
@@ -87353,7 +87421,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "petexy/golden-fist-launcher"
  },
  "petrishevgeorgii-debug/prototype-pc-slop": {
   "repo": "petrishevgeorgii-debug/prototype-pc-slop",
@@ -87562,7 +87631,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "sfall-team/sfall"
  },
  "phobos665/payne-recomp": {
   "repo": "phobos665/payne-recomp",
@@ -88561,7 +88631,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "pmrazor/ssx-deadlyrecomp"
  },
  "pmret/papermario": {
   "repo": "pmret/papermario",
@@ -89020,7 +89091,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "squiddonaut/pokeblack"
  },
  "polaco1782/v64recomp": {
   "repo": "polaco1782/v64recomp",
@@ -89442,7 +89514,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "adipocira/doraemon1"
  },
  "pranchad/re-sonic06demo": {
   "repo": "PranchaD/re-Sonic06Demo",
@@ -92227,7 +92300,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "r1delta/r1delta"
  },
  "r1sc/open76": {
   "repo": "r1sc/Open76",
@@ -92725,7 +92799,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "refreshing-lemonade/megaman3-disassembly"
  },
  "raidenthequick/megaman4-disassembly": {
   "repo": "refreshing-lemonade/megaman4-disassembly",
@@ -92742,7 +92817,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "refreshing-lemonade/megaman4-disassembly"
  },
  "raidenthequick/megaman5-disassembly": {
   "repo": "refreshing-lemonade/megaman5-disassembly",
@@ -92759,7 +92835,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "refreshing-lemonade/megaman5-disassembly"
  },
  "raihwy3/conker3dsrecomp": {
   "repo": "Raihwy3/Conker3DSRecomp",
@@ -96054,7 +96131,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openciv2/openciv2"
  },
  "richcarl/hobbitgfx": {
   "repo": "richcarl/hobbitgfx",
@@ -96211,7 +96289,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "snailspeed3/mkw"
  },
  "rikujoukoro/stardew-valley-enhanced-vita": {
   "repo": "rikujoukoro/stardew-valley-enhanced-vita",
@@ -97239,7 +97318,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "shad0w77-code/mc_la_recompiled"
  },
  "robertoqimin/battride-war-recomp": {
   "repo": "robertoqimin/battride-war-recomp",
@@ -98239,7 +98319,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "rsdkmodding/rsdkv4-decompilation"
  },
  "rubberduckycooly/sonic-cd-11-decompilation": {
   "repo": "RSDKModding/RSDKv3-Decompilation",
@@ -98260,7 +98341,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "rsdkmodding/rsdkv3-decompilation"
  },
  "rubberduckycooly/sonic-mania-decompilation": {
   "repo": "RSDKModding/Sonic-Mania-Decompilation",
@@ -98281,7 +98363,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "rsdkmodding/sonic-mania-decompilation"
  },
  "rubymatrix/xi-on-anything": {
   "repo": "ff-on-anything/xi-on-anything",
@@ -98301,7 +98384,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ff-on-anything/xi-on-anything"
  },
  "rudolfolah/gnuski": {
   "repo": "rudolfolah/gnuski",
@@ -101019,7 +101103,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "scd5dev/grannydecompilationlegacy"
  },
  "scd5dev/grannydecompilationlegacy": {
   "repo": "scd5dev/GrannyDecompilationLegacy",
@@ -102050,7 +102135,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "seilc/incredibles"
  },
  "sekyleky/zakuroishi": {
   "repo": "Sekyleky/Zakuroishi",
@@ -103129,7 +103215,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "sdw-community/sdw-decomp"
  },
  "sheerst/pokewilds": {
   "repo": "SheerSt/pokewilds",
@@ -105774,7 +105861,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "slickamogus/sh1pc"
  },
  "slickamogus/silent-hill-pc-nightly": {
   "repo": "SlickAmogus/silent-hill-pc-nightly",
@@ -106624,7 +106712,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "opensmash-ultimate/windowsmash"
  },
  "snoutmate/sea-defender": {
   "repo": "snoutmate/Sea-Defender",
@@ -110515,7 +110604,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ssxdecomp/ssxtricky"
  },
  "ssxdecomp/ssxtricky": {
   "repo": "ssxdecomp/ssxtricky",
@@ -112093,7 +112183,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "openxcom/openxcom"
  },
  "surblazer/legobatman-recomp": {
   "repo": "surblazer/legobatman-recomp",
@@ -112671,7 +112762,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "solen1985/civone"
  },
  "synamaxmusic/bar-decomp": {
   "repo": "synamaxmusic/bar-decomp",
@@ -113769,7 +113861,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "teamblossomdevs/deltarunedecomp_beta"
  },
  "teamblossomdevs/deltarunedecomp": {
   "repo": "TeamBlossomDevs/DeltaruneDecomp",
@@ -115076,7 +115169,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ridgeracerforever/ridgeracertype4modernized"
  },
  "tetrisgm/ridgeracertype4remaster": {
   "repo": "RidgeRacerForever/RidgeRacerType4Modernized",
@@ -115098,7 +115192,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ridgeracerforever/ridgeracertype4modernized"
  },
  "tgacquin/mm3d-dekui": {
   "repo": "tgacquin/mm3d-dekui",
@@ -115175,7 +115270,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "quiverlauncher/quiver-launcher"
  },
  "tgg12321/rebushido": {
   "repo": "tgg12321/ReBushido",
@@ -116884,7 +116980,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "opentpw/opentpw"
  },
  "themobycollective/spyro-1": {
   "repo": "TheMobyCollective/spyro-1",
@@ -117267,7 +117364,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "theokyr/project8native"
  },
  "theonlyzac/sly1": {
   "repo": "TheOnlyZac/sly1",
@@ -120464,7 +120562,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "twilitrealm/dusklight"
  },
  "twilitrealm/dusklight": {
   "repo": "TwilitRealm/dusklight",
@@ -121208,7 +121307,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "krystalgamer/yu-gi-oh-forbidden-memories-recompiled"
  },
  "unchiga/yugiohforbiddenmemoriesrecomp": {
   "repo": "Unchiga/YuGiOhForbiddenMemoriesRecomp",
@@ -122341,7 +122441,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "shdecompilations/silent-hill-decomp"
  },
  "vaultsparkstudios/vaultfront": {
   "repo": "VaultSparkStudios/vaultfront",
@@ -123082,7 +123183,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "vibintoast/jetforcegemini-recompiled"
  },
  "vibintoast/jetforcegemini-recompiled": {
   "repo": "VibinToast/JetForceGemini-Recompiled",
@@ -123987,7 +124089,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "retrocast/retrocast"
  },
  "virtualonno/turismo": {
   "repo": "virtualonno/turismo",
@@ -127537,7 +127640,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ranveersoni98/xenora"
  },
  "xenosagaport/xenosaga-ep1-port": {
   "repo": "xenosagaport/xenosaga-ep1-port",
@@ -127616,7 +127720,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "lbalab/twin-e"
  },
  "xfynx/prsche-disasm": {
   "repo": "xfynx/prsche-disasm",
@@ -128358,7 +128463,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": true
+  "gone": true,
+  "aliasOf": "limitedstopsoftware/creatures-2-decompilation"
  },
  "xynnpg/gt6pp": {
   "repo": "xynnpg/GT6PP",
@@ -129994,7 +130100,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "yuriplanet/vera20k"
  },
  "ysrdevs/goldeneye-metal": {
   "repo": "ysrdevs/goldeneye-metal",
@@ -131246,7 +131353,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "zenit2893-cmyk/call-of-duty-3-pc-editon"
  },
  "zenorogue/hyperrogue": {
   "repo": "zenorogue/hyperrogue",
