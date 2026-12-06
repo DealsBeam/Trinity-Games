@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import GameCard from '../../components/GameCard.astro';
+import { originals, typeLabel, type OriginalGroup } from '../../lib/games';
+import { u } from '../../site';
+
+export function getStaticPaths() {
+  return originals.map((o) => ({ params: { slug: o.slug }, props: { o } }));
+}
+const { o } = Astro.props as { o: OriginalGroup };
+const platforms = [...new Set(o.games.map((g) => g.platform).filter(Boolean) as string[])];
+const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
+---
+<Base title={o.name} description={`Decompilations, recompilations, ports and remakes for ${o.name}.`}>
+  <nav class="small" aria-label="Breadcrumb">
+    <a href={u()}>Browse</a> / <a href={u('original/')}>By game</a> / {o.name}
+  </nav>
+  <div class="section">
+    <h1 style="font-size:34px">{o.name}</h1>
+    <p class="lead">
+      {o.games.length} project{o.games.length === 1 ? '' : 's'} covering {o.name}: decompilations, recompilations,
+      ports and remakes. Each project links to its own repository; no games or downloads are hosted here.
+    </p>
+    <div class="tags">
+      {platforms.map((p) => <span class="tag">{p}</span>)}
+      {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
+    </div>
+  </div>
+  <div class="grid">{o.games.map((g) => <GameCard g={g} />)}</div>
+  <p class="small"><a href={u('original/')}>← All games</a></p>
+</Base>

@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { originals, typeLabel } from '../../lib/games';
+import { u } from '../../site';
+
+const projectCount = originals.reduce((n, o) => n + o.games.length, 0);
+---
+<Base
+  title="Games by original title"
+  description={`Browse ${originals.length} original games and the ${projectCount} decompilation, recompilation and port projects that cover them.`}
+>
+  <nav class="small" aria-label="Breadcrumb"><a href={u()}>Browse</a> / By game</nav>
+  <div class="section">
+    <h1 style="font-size:34px">Games by original title</h1>
+    <p class="lead">Every project is grouped under the game it covers. Pick a game to see its decompilations, recompilations, ports and remakes in one place.</p>
+    <p class="notice">{originals.length} games · {projectCount} projects</p>
+  </div>
+  <div class="cols">
+    {originals.map((o) => {
+      const platforms = [...new Set(o.games.map((g) => g.platform).filter(Boolean) as string[])];
+      const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
+      return (
+        <a class="panel" href={u(`original/${o.slug}/`)}>
+          <h2 style="font-size:19px">{o.name}</h2>
+          <p class="sub" style="margin-top:6px">
+            {o.games.length} project{o.games.length === 1 ? '' : 's'}
+            {platforms.length > 0 && ` · ${platforms.join(', ')}`}
+          </p>
+          <div class="tags" style="margin-top:10px">
+            {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
+          </div>
+        </a>
+      );
+    })}
+  </div>
+</Base>

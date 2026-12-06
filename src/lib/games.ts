@@ -40,6 +40,34 @@ export const platforms = [...new Set(games.map((g) => g.platform).filter(Boolean
   .sort()
   .map((name) => ({ name, slug: slugify(name) }));
 
+// Game groups use the owner-maintained `original` field. Slugs are independent of
+// repository page slugs, and clean up accents and apostrophes for readable URLs.
+export const gameSlug = (name: string) =>
+  slugify(name.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/['’]/g, ''));
+
+export type OriginalGroup = { name: string; slug: string; games: Game[] };
+
+const normalizedOriginal = (s: string) => s.trim().replace(/\s+/g, ' ');
+const grouped = new Map<string, { name: string; games: Game[] }>();
+for (const g of games) {
+  if (!g.original) continue;
+  const name = normalizedOriginal(g.original);
+  const key = name.toLowerCase();
+  const entry = grouped.get(key) ?? { name, games: [] };
+  entry.games.push(g);
+  grouped.set(key, entry);
+}
+
+export const originals: OriginalGroup[] = [...grouped.values()]
+  .map((o) => ({ ...o, slug: gameSlug(o.name), games: [...o.games].sort((a, b) => b.stars - a.stars) }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+
+const originalSlugs = new Set<string>();
+for (const o of originals) {
+  if (originalSlugs.has(o.slug)) throw new Error(`Duplicate original game slug: ${o.slug}`);
+  originalSlugs.add(o.slug);
+}
+
 export const recentChanges = (n: number) => {
   const known = new Map(games.map((g) => [g.repo, g]));
   return (changeLog as any[])

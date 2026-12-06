@@ -36,6 +36,7 @@ GITHUB_TOKEN=$(gh auth token) npm run sync
 
 - `data/sources.json` lists the 13 discovery sources.
 - `data/games.json` is the catalog. Only entries with `"approved": true` and no `aliasOf` appear on the site.
+- `original` is the game title used to group projects on the `/original/` pages. Keep it consistent across projects for the same game.
 - The `site` workflow runs at 04:17 UTC daily and on push to `main`. It syncs data, commits changes as `sync-bot`, builds, and deploys to Pages. Manual run: `gh workflow run site`.
 - The sync preserves owner-maintained fields: `title`, `type`, `stage`, `platform`, `original`, `summary`, `buy`, `buyConsole`, `featured`, `approved`, `rejected`, `aliasOf`, `notes`.
 

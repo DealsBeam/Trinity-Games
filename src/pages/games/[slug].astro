@@ -1,16 +1,22 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
-import { games, typeLabel, stageLabel, initials, color, fmt, type Game } from '../../lib/games';
+import { games, typeLabel, stageLabel, initials, color, fmt, gameSlug, type Game } from '../../lib/games';
 import { u } from '../../site';
 
 export function getStaticPaths() {
   return games.map((g) => ({ params: { slug: g.slug }, props: { g } }));
 }
 const { g } = Astro.props as { g: Game };
-const related = games
-  .filter((x) => x.slug !== g.slug && ((g.platform && x.platform === g.platform) || (!g.platform && g.type && x.type === g.type)))
-  .slice(0, 3);
+const sameGame = g.original
+  ? games.filter((x) => x.slug !== g.slug && x.original?.trim().toLowerCase() === g.original!.trim().toLowerCase())
+  : [];
+const related = sameGame.length
+  ? sameGame.slice(0, 3)
+  : games
+      .filter((x) => x.slug !== g.slug && ((g.platform && x.platform === g.platform) || (!g.platform && g.type && x.type === g.type)))
+      .slice(0, 3);
+const relatedHeading = sameGame.length && g.original ? `More for ${g.original}` : g.platform ? `More for ${g.platform}` : 'Related projects';
 const rows: [string, string | null][] = [
   ['Original game', g.original ?? null],
   ['Platform', g.platform ?? null],
@@ -38,6 +44,9 @@ const text = g.summary ?? g.description ?? '';
       <div>
         <h2 style="font-size:22px;margin-bottom:8px">Details</h2>
         {rows.filter(([, v]) => v).map(([k, v]) => <div class="row"><b>{k}</b><span>{v}</span></div>)}
+        {g.original && (
+          <div class="row"><b>Browse by game</b><span><a href={u(`original/${gameSlug(g.original)}/`)} style="text-decoration:underline">All projects for {g.original}</a></span></div>
+        )}
         <div class="row"><b>Source</b><span><a href={g.url} target="_blank" rel="noopener" style="text-decoration:underline">{g.repo}</a></span></div>
       </div>
       <div>
@@ -64,7 +73,7 @@ const text = g.summary ?? g.description ?? '';
   </div>
   {related.length > 0 && (
     <section class="section">
-      <h2 style="font-size:24px">{g.platform ? `More for ${g.platform}` : 'Related projects'}</h2>
+      <h2 style="font-size:24px">{relatedHeading}</h2>
       <div class="grid">{related.map((x) => <GameCard g={x} />)}</div>
     </section>
   )}

@@ -33,6 +33,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
         <a class="logo" href={u()}><i></i><b>{SITE.name}</b></a>
         <nav class="nav" aria-label="Browse">
           <a href={u()} aria-current={here('')}>Browse all</a>
+          <a href={u('original/')} aria-current={here('original/')}>By game</a>
           <a href={u('updates/')} aria-current={here('updates/')}>New &amp; updated</a>
           <a href={u('news/')} aria-current={here('news/')}>News</a>
         </nav>
