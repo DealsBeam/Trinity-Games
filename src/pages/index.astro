@@ -32,16 +32,18 @@ const releases = recentChanges(6);
     </section>
   )}
 
-  <section class="section">
+  <section class="section" id="catalog">
     {types.length > 0 && (
       <div class="chips" role="group" aria-label="Filter by type">
         <button class="chip on" data-filter="all" aria-pressed="true">All</button>
         {types.map((t) => <button class="chip" data-filter={t} aria-pressed="false">{typeLabel(t)}</button>)}
       </div>
     )}
+    <p class="small" id="result-count" aria-live="polite"></p>
     {games.length === 0 && <p class="notice">The catalog is being built. Check back soon.</p>}
     <div class="grid">{games.map((g) => <GameCard g={g} />)}</div>
     <p id="no-results" class="notice" hidden>No projects match your search.</p>
+    <nav class="chips" id="pagination" aria-label="Pagination"></nav>
   </section>
 
   {releases.length > 0 && (
@@ -75,22 +77,23 @@ const releases = recentChanges(6);
 </Base>
 
 <script>
+  import { initPager } from '../lib/pager';
+
   const q = document.querySelector<HTMLInputElement>('input[name=q]')!;
-  const cards = [...document.querySelectorAll<HTMLElement>('.card[data-search]')];
   const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
-  const none = document.getElementById('no-results');
   let type = 'all';
 
-  function apply() {
-    const t = q.value.trim().toLowerCase();
-    let shown = 0;
-    for (const c of cards) {
-      const ok = (type === 'all' || c.dataset.type === type) && (!t || c.dataset.search!.includes(t));
-      c.hidden = !ok;
-      if (ok) shown++;
-    }
-    if (none) none.hidden = shown > 0 || cards.length === 0;
-  }
+  const pager = initPager({
+    filter: (card) => {
+      const term = q.value.trim().toLowerCase();
+      return (
+        (type === 'all' || card.dataset.type === type) &&
+        (!term || card.dataset.search!.includes(term))
+      );
+    },
+  });
+
+  const apply = (reset = false) => pager.refresh(reset);
 
   for (const b of chips) {
     b.addEventListener('click', () => {
@@ -99,11 +102,12 @@ const releases = recentChanges(6);
         x.classList.toggle('on', x === b);
         x.setAttribute('aria-pressed', String(x === b));
       }
-      apply();
+      apply(true);
     });
   }
-  q.addEventListener('input', apply);
-  q.form?.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
+
+  q.addEventListener('input', () => apply(true));
+  q.form?.addEventListener('submit', (e) => { e.preventDefault(); apply(true); });
   q.value = new URLSearchParams(location.search).get('q') ?? '';
-  apply();
+  apply(false);
 </script>

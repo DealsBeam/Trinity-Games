@@ -41,6 +41,8 @@ a{color:inherit;text-decoration:none}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chip{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--line2);border-radius:999px;background:transparent;color:var(--text2);font:500 14px 'Inter Variable',sans-serif;cursor:pointer}
 .chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.chip:disabled{opacity:.45;cursor:default}
+.chip:disabled:hover{border-color:var(--line2)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
 .card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .card:hover{border-color:var(--accent)}
