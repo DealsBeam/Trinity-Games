@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-06",
+  "type": "release",
+  "repo": "OpenRCT2/OpenRCT2",
+  "tag": "v0.5.8"
+ },
+ {
+  "at": "2026-12-06",
+  "type": "release",
+  "repo": "OpenLoco/OpenLoco",
+  "tag": "v26.12"
+ },
+ {
+  "at": "2026-12-06",
+  "type": "release",
+  "repo": "morerokk/MHGURecomp",
+  "tag": "0.21.5"
+ },
+ {
   "at": "2026-12-05",
   "type": "release",
   "repo": "valentderah/totk-pc-recomp",
