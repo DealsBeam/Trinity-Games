@@ -2137,8 +2137,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Animal Crossing Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Animal Crossing",
+  "summary": "This project decompiles Animal Crossing for the Nintendo GameCube into matching C code. It documents the original game's structure and supports native port projects; it contains no game assets.",
+  "buy": "https://www.amazon.com/s?k=Animal+Crossing+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "acreteam/afe-decomp": {
   "repo": "ACreTeam/afe-decomp",
@@ -2514,8 +2521,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart World Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Mario Kart World",
+  "summary": "This project statically recompiles Mario Kart World for Nintendo Switch 2 into a native PC program. It boots the game and runs races on Windows and Linux, and it requires your own game files.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+World+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "adrianpol-projects/notblood-chosen": {
   "repo": "AdrianPol-projects/NotBlood-Chosen",
@@ -2878,8 +2893,14 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTESArena",
+  "type": "port",
+  "platform": "MS-DOS",
+  "original": "The Elder Scrolls: Arena",
+  "summary": "OpenTESArena is an open-source reimplementation of The Elder Scrolls: Arena. It aims to run the original game data natively on modern systems with improved rendering and controls, and it is still in development.",
+  "buy": "https://www.amazon.com/s?k=The+Elder+Scrolls+Arena+PC&tag=indkin-20"
  },
  "afsenovilla/tombi-decomp": {
   "repo": "afsenovilla/Tombi-Decomp",
@@ -3469,8 +3490,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shadow of the Colossus PC",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Shadow of the Colossus",
+  "summary": "This project runs the PlayStation 4 version of Shadow of the Colossus natively on Windows and Linux. The game's x86-64 code executes directly with a custom runtime and a Vulkan renderer, and it requires your own game dump.",
+  "buy": "https://www.amazon.com/s?k=Shadow+of+the+Colossus+PlayStation+4&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "akari1982/q-gears_reverse": {
   "repo": "Akari1982/q-gears_reverse",
@@ -4160,8 +4189,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fallout 1 Community Edition",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Fallout",
+  "summary": "Fallout 1 Community Edition is a source port of the original Fallout engine for modern operating systems. It adds high-resolution support, bug fixes and quality-of-life options, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Fallout+1+PC&tag=indkin-20"
  },
  "alexbatalov/fallout1-re": {
   "repo": "alexbatalov/fallout1-re",
@@ -4204,8 +4240,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fallout 2 Community Edition",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Fallout 2",
+  "summary": "Fallout 2 Community Edition is a source port of the original Fallout 2 engine for modern operating systems. It adds high-resolution support, bug fixes and quality-of-life options, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Fallout+2+PC&tag=indkin-20"
  },
  "alexbatalov/fallout2-re": {
   "repo": "alexbatalov/fallout2-re",
@@ -12430,8 +12473,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SymphonyRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Castlevania: Symphony of the Night",
+  "summary": "SymphonyRecomp statically recompiles Castlevania: Symphony of the Night for PlayStation into a native PC build. It requires your own copy of the game and adds modern display and input options.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Symphony+of+the+Night+PlayStation&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+console&tag=indkin-20"
  },
  "blacklineinteractive/driveclub-port": {
   "repo": "BlackLineInteractive/Driveclub-Port",
@@ -15149,8 +15200,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Julius",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Caesar III",
+  "summary": "Julius is a clean reimplementation of the Caesar III engine. It runs the original game data natively on modern platforms and adds widescreen support, windowed play and fixes for common compatibility problems.",
+  "buy": "https://www.amazon.com/s?k=Caesar+III+PC&tag=indkin-20"
  },
  "bylexus/sensitive-js": {
   "repo": "bylexus/sensitive-js",
@@ -18632,8 +18690,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Chocolate Doom",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "DOOM",
+  "summary": "Chocolate Doom is a conservative source port of DOOM that aims to reproduce the original game's behaviour and limits. It supports the classic Doom games and adds accurate multiplayer, demo compatibility and modern system support without changing the gameplay.",
+  "buy": "https://www.amazon.com/s?k=DOOM+1993+PC&tag=indkin-20"
  },
  "chrisguo/beijing_fushengji": {
   "repo": "chrisguo/beijing_fushengji",
@@ -18845,8 +18910,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "BlueWake",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "The Legend of Zelda: The Wind Waker",
+  "summary": "BlueWake is a static recompilation of The Legend of Zelda: The Wind Waker for GameCube. It runs natively on Windows, Linux, macOS, iOS, iPadOS and Android and requires your own game disc; no assets are included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+The+Wind+Waker+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "chrissotraidis/brawlerpad": {
   "repo": "chrissotraidis/brawlerpad",
@@ -21982,8 +22055,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CorsixTH",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Theme Hospital",
+  "summary": "CorsixTH recreates the Theme Hospital engine for modern systems and uses the original game's data. It adds higher resolutions, a map editor and fixes for long-standing bugs while keeping the original hospital management gameplay.",
+  "buy": "https://www.amazon.com/s?k=Theme+Hospital+PC&tag=indkin-20"
  },
  "cortex-command-community/cortex-command-community-project": {
   "repo": "cortex-command-community/Cortex-Command-Community-Project",
@@ -27412,8 +27492,14 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Devilution",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Diablo",
+  "summary": "Devilution is a reverse-engineered reconstruction of the original Diablo source code. It documents and rebuilds the 1996 game's engine and serves as the foundation for modern ports such as DevilutionX; it contains no game assets.",
+  "buy": "https://www.amazon.com/s?k=Diablo+1996+PC&tag=indkin-20"
  },
  "diasurgical/devilutionx": {
   "repo": "diasurgical/DevilutionX",
@@ -28588,8 +28674,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Melee Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Super Smash Bros. Melee",
+  "summary": "This project is a matching decompilation of Super Smash Bros. Melee. It reconstructs the GameCube game's code in C so the resulting binary can be verified against the retail release; it ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Super+Smash+Bros+Melee+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "doldecomp/mkdd": {
   "repo": "doldecomp/mkdd",
@@ -35223,8 +35316,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Exult",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Ultima VII: The Black Gate",
+  "summary": "Exult recreates the Ultima VII engine so the original games can run on modern hardware. It supports The Black Gate and Serpent Isle, adds higher resolutions and bug fixes, and requires your own copy of the games.",
+  "buy": "https://www.amazon.com/s?k=Ultima+VII+The+Black+Gate+PC&tag=indkin-20"
  },
  "exxistancedc/fm4ever": {
   "repo": "ExxistanceDC/FM4ever",
@@ -37275,8 +37375,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Nookery",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Animal Crossing",
+  "summary": "Nookery is a native port of Animal Crossing for the GameCube based on the ac-decomp decompilation. It runs on Windows, Linux, macOS, Android and iOS and requires your own disc image; no game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Animal+Crossing+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "fmayer/thromolusng": {
   "repo": "fmayer/thromolusng",
@@ -44381,8 +44489,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Lighthouse",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Banjo-Kazooie",
+  "summary": "Lighthouse is a native PC port of Banjo-Kazooie with multiplayer, romhack and multi-language support and a built-in randomizer. It requires your own copy of the game and ships no assets.",
+  "buy": "https://www.amazon.com/s?k=Banjo+Kazooie+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harbourmasters/paperboat": {
   "repo": "HarbourMasters/PaperBoat",
@@ -44406,8 +44522,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PaperBoat",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Paper Mario",
+  "summary": "PaperBoat is a native PC port of Paper Mario built on the Paper Mario decompilation. It adds widescreen and modern display options and requires your own ROM.",
+  "buy": "https://www.amazon.com/s?k=Paper+Mario+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harbourmasters/shipwright": {
   "repo": "HarbourMasters/Shipwright",
@@ -44490,8 +44614,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Starship",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Star Fox 64",
+  "summary": "Starship is a native PC port of Star Fox 64 built from the game's decompilation. It adds widescreen, higher frame rates and modern rendering options, and requires your own ROM.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+64+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harchvertelol/dangerous-dave-2-modification-edition": {
   "repo": "Harchvertelol/Dangerous-Dave-2-Modification-Edition",
@@ -48336,8 +48468,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "fheroes2",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Heroes of Might and Magic II",
+  "summary": "fheroes2 recreates the Heroes of Might and Magic II engine from scratch. It runs the original game's data with higher resolutions, improved AI, bug fixes and optional quality-of-life features.",
+  "buy": "https://www.amazon.com/s?k=Heroes+of+Might+and+Magic+II+PC&tag=indkin-20"
  },
  "iimarckus/megaman": {
   "repo": "iimarckus/megaman",
@@ -49401,8 +49540,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Daggerfall Unity",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "The Elder Scrolls II: Daggerfall",
+  "summary": "Daggerfall Unity rebuilds The Elder Scrolls II: Daggerfall in the Unity engine. It runs the free original game data with modern resolutions, bug fixes, mod support and extensive quality-of-life options.",
+  "buy": "https://www.amazon.com/s?k=The+Elder+Scrolls+II+Daggerfall+PC&tag=indkin-20"
  },
  "interrupt/delverengine": {
   "repo": "Interrupt/delverengine",
@@ -49446,8 +49592,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shockolate",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "System Shock",
+  "summary": "Shockolate is a cross-platform source port of System Shock. It runs the original game data with modern display support, bug fixes and quality-of-life options while preserving the original immersive-sim gameplay.",
+  "buy": "https://www.amazon.com/s?k=System+Shock+PC&tag=indkin-20"
  },
  "interrupt/ultima-underworld": {
   "repo": "Interrupt/ultima-underworld",
@@ -50864,8 +51017,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenJK",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars Jedi Knight: Jedi Academy",
+  "summary": "OpenJK is a community continuation of the Jedi Academy and Jedi Outcast source code. It maintains and improves the games on modern systems with bug fixes, widescreen support and dedicated server tools; you still need the original game assets.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Jedi+Knight+Jedi+Academy+PC&tag=indkin-20"
  },
  "jadehemomancer/ivory-beacon": {
   "repo": "JadeHemomancer/ivory-beacon",
@@ -64351,8 +64511,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "P.T. for PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "P.T.",
+  "summary": "P.T. for PC is a native port of the 2014 PlayStation 4 teaser. It runs the game's logic natively on Windows, Linux and macOS with modern display options and requires your own game files.",
+  "buy": "https://www.amazon.com/s?k=P.T.+PlayStation+4&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "lorransouzaaguiar/digimon-world-4-recomp": {
   "repo": "lorransouzaaguiar/Digimon-World-4-Recomp",
@@ -77529,8 +77697,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ico-pc",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "ICO",
+  "summary": "ico-pc runs ICO for the PlayStation 2 as a native program on Windows, Linux, macOS, Android and iOS. It supports multiple regional discs and adds optional widescreen and higher-resolution rendering; it requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=ICO+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "nathanknet/duskonvita": {
   "repo": "NathanKneT/DuskOnVita",
@@ -80628,8 +80804,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "vkQuake",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Quake",
+  "summary": "vkQuake is a Vulkan-based source port of Quake built on QuakeSpasm. It keeps the original game's movement and combat while adding modern rendering, widescreen support and improved performance.",
+  "buy": "https://www.amazon.com/s?k=Quake+PC&tag=indkin-20"
  },
  "noxiousgit/nitrokart3d-recomp": {
   "repo": "NoxiousGit/NitroKart3D-Recomp",
@@ -83312,8 +83495,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenLoco",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Chris Sawyer's Locomotion",
+  "summary": "OpenLoco is an open-source reimplementation of Chris Sawyer's Locomotion. It runs the original game's asset files with modern display options, bug fixes and improvements to the transport simulation.",
+  "buy": "https://www.amazon.com/s?k=Chris+Sawyer+Locomotion+PC&tag=indkin-20"
  },
  "openlsr/openlsr": {
   "repo": "OpenLSR/OpenLSR",
@@ -83412,8 +83602,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenMoHAA",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Medal of Honor: Allied Assault",
+  "summary": "OpenMoHAA is an open-source reimplementation of Medal of Honor: Allied Assault and its Spearhead and Breakthrough expansions. It runs the original game data with modern platform support, bug fixes and multiplayer improvements.",
+  "buy": "https://www.amazon.com/s?k=Medal+of+Honor+Allied+Assault+PC&tag=indkin-20"
  },
  "openmw/openmw": {
   "repo": "OpenMW/openmw",
@@ -83883,8 +84080,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenRCT2",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "RollerCoaster Tycoon 2",
+  "summary": "OpenRCT2 is an open-source reimplementation of RollerCoaster Tycoon 2 that runs the original game's data on modern systems. It adds multiplayer, a scenario editor, higher resolutions and many bug fixes while preserving the original park-building gameplay.",
+  "buy": "https://www.amazon.com/s?k=RollerCoaster+Tycoon+2+PC&tag=indkin-20"
  },
  "openrecomp/open-recomp": {
   "repo": "openrecomp/open-recomp",
@@ -84375,8 +84579,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTTD",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Transport Tycoon Deluxe",
+  "summary": "OpenTTD is an open-source transport simulation built on Transport Tycoon Deluxe. It expands the original with larger maps, multiplayer, AI competitors and NewGRF support, and can run with free graphics and sound sets instead of the original data.",
+  "buy": "https://www.amazon.com/s?k=Transport+Tycoon+Deluxe+PC&tag=indkin-20"
  },
  "opentyrian/opentyrian": {
   "repo": "opentyrian/opentyrian",
@@ -84454,8 +84665,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenXcom",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "X-COM: UFO Defense",
+  "summary": "OpenXcom is an open-source reimplementation of the original X-COM: UFO Defense engine. It runs the original game data with bug fixes, mod support, higher resolutions and optional gameplay improvements.",
+  "buy": "https://www.amazon.com/s?k=X-COM+UFO+Defense+PC&tag=indkin-20"
  },
  "openxray/xray-16": {
   "repo": "OpenXRay/xray-16",
@@ -87221,8 +87439,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "LAS Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Link's Awakening",
+  "summary": "LAS Recomp is a static recompilation of The Legend of Zelda: Link's Awakening for Nintendo Switch. It produces a native application for Windows, macOS, Linux, Android and iOS and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Links+Awakening+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "peiikai/retri": {
   "repo": "peiikai/ReTri",
@@ -88726,8 +88952,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Paper Mario Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Paper Mario",
+  "summary": "This project is a matching decompilation of Paper Mario for the Nintendo 64. It reconstructs the game's code in C and verifies it against the retail ROM; it ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Paper+Mario+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "pobtastic/180": {
   "repo": "pobtastic/180",
@@ -98351,8 +98584,14 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic Mania Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Sonic Mania",
+  "summary": "This project is a complete decompilation of Sonic Mania. It reconstructs the 2017 game's code so it can be studied and ported; it contains no game assets and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Mania+PC&tag=indkin-20"
  },
  "rt64/rt64": {
   "repo": "rt64/rt64",
@@ -101668,8 +101907,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SDLPal",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "The Legend of Sword and Fairy (PAL)",
+  "summary": "SDLPal is a cross-platform reimplementation of the classic Chinese role-playing game PAL, also known as The Legend of Sword and Fairy. It runs the original game data on modern systems and adds cross-platform support and quality-of-life options.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Sword+and+Fairy+PC&tag=indkin-20"
  },
  "sdw-community/sdw-decomp": {
   "repo": "SDW-Community/sdw-decomp",
@@ -105910,8 +106156,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-04",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "sh1pc",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Silent Hill",
+  "summary": "sh1pc is a native PC port of Silent Hill built on the PlayStation decompilation. It adds modern resolution, mod support, translations and optional enhancements while preserving the original game logic; it requires your own disc.",
+  "buy": "https://www.amazon.com/s?k=Silent+Hill+PlayStation&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+console&tag=indkin-20"
  },
  "slickamogus/silent-hill-decomp": {
   "repo": "SlickAmogus/sh1pc",
@@ -106260,8 +106514,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Petari",
+  "type": "decomp",
+  "platform": "Wii",
+  "original": "Super Mario Galaxy",
+  "summary": "Petari is a decompilation of Super Mario Galaxy for the Wii. It reconstructs the game's code so it can be studied and used by port projects; it contains no game assets.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Galaxy+Wii&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "smidley/atv-recomp": {
   "repo": "smidley/atv-recomp",
@@ -120042,8 +120303,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenGothic",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Gothic II",
+  "summary": "OpenGothic is an open-source reimplementation of Gothic II and its Night of the Raven expansion. It runs the original game data with modern rendering, controller support and quality-of-life fixes.",
+  "buy": "https://www.amazon.com/s?k=Gothic+II+PC&tag=indkin-20"
  },
  "trygentic/damnationx": {
   "repo": "trygentic/damnationx",
@@ -127644,8 +127912,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SotN Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Castlevania: Symphony of the Night",
+  "summary": "This project decompiles Castlevania: Symphony of the Night across its PlayStation, PSP and Saturn releases. It reconstructs the game's code for study and porting and contains no game assets.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Symphony+of+the+Night+PlayStation&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+console&tag=indkin-20"
  },
  "xekriredmane/lode_runner_reveng": {
   "repo": "XekriRedmane/lode_runner_reveng",
@@ -131098,8 +131373,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Breath of the Wild Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Breath of the Wild",
+  "summary": "This project is a work-in-progress decompilation of The Legend of Zelda: Breath of the Wild for Nintendo Switch. It reconstructs the game's code in C++ so it can be studied, modified and eventually rebuilt; it contains no game assets.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Breath+of+the+Wild+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "zeldaret/mm": {
   "repo": "zeldaret/mm",
@@ -131121,8 +131403,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Majora's Mask Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "The Legend of Zelda: Majora's Mask",
+  "summary": "This project decompiles The Legend of Zelda: Majora's Mask into matching C code. The rebuilt source can be studied and modified and is used by native port projects; it contains no game assets and requires your own ROM to build.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Majoras+Mask+N64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "zeldaret/oot": {
   "repo": "zeldaret/oot",
