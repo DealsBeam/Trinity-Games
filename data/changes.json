@@ -2,6 +2,30 @@
  {
   "at": "2026-12-07",
   "type": "release",
+  "repo": "teclilla18/sonic-riders-recomp",
+  "tag": "v0.13.0"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "nathanialf/ico-pc",
+  "tag": "v0.12.1"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "gamboozino/ngbrecomp",
+  "tag": "v1.1.2"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "florinp93/hells-gate-recomp",
+  "tag": "v0.8.8-beta"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
   "repo": "gminustwo/mgs-snakes",
   "tag": "v1.1.1"
  },
