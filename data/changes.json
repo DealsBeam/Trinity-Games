@@ -1,5 +1,35 @@
 [
  {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "spacestate1/albw-native",
+  "tag": "v0.3.0"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.3.1"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "MysteriousAeon/rayman3-hd-recompiled",
+  "tag": "v1.5.0"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "morerokk/MHGURecomp",
+  "tag": "0.21.7"
+ },
+ {
+  "at": "2026-12-07",
+  "type": "release",
+  "repo": "Dittobyte/Recompia",
+  "tag": "v0.24.0"
+ },
+ {
   "at": "2026-12-06",
   "type": "release",
   "repo": "morerokk/MHGURecomp",
