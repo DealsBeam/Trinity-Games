@@ -1520,8 +1520,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metroid Prime Hunters Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo DS",
+  "original": "Metroid Prime Hunters",
+  "summary": "A static recompilation of Metroid Prime Hunters for the Nintendo DS, built for the dual-screen AYN Thor handheld. It runs the game's ARM9 and ARM7 code natively on Android and requires your own cartridge dump; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+Hunters+Nintendo+DS&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "aandersonl/chrono-trigger-c": {
   "repo": "buzzer-re/Chrono-Trigger-C",
@@ -18768,8 +18776,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Teenage Mutant Ninja Turtles Arcade Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Teenage Mutant Ninja Turtles",
+  "summary": "A native port of Konami's 1989 Teenage Mutant Ninja Turtles arcade game, built on a verified decompilation. It includes the arcade game and a home version, and requires your own MAME ROM set.",
+  "buy": "https://www.amazon.com/s?k=Teenage+Mutant+Ninja+Turtles+arcade&tag=indkin-20"
  },
  "cheviman/tmntarcade-decomp": {
   "repo": "cheviman/tmntarcade-decomp",
@@ -23129,8 +23144,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Street Fighter III: 3rd Strike Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Street Fighter III: 3rd Strike",
+  "summary": "A decompilation of Street Fighter III: 3rd Strike for the PlayStation 2. It reconstructs the game's source code from the existing binaries to support ports, preservation and future study, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Street+Fighter+III+3rd+Strike+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "crowded-street/3sx": {
   "repo": "crowded-street/3sx",
@@ -26070,8 +26092,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Jazz² Resurrection",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Jazz Jackrabbit 2",
+  "summary": "An open-source reimplementation of Jazz Jackrabbit 2 with improved performance and modern platform support. It supports several retail and shareware releases and requires the original game data to play.",
+  "buy": "https://www.amazon.com/s?k=Jazz+Jackrabbit+2+PC&tag=indkin-20"
  },
  "deavid/unhaunter": {
   "repo": "deavid/unhaunter",
@@ -28336,8 +28365,15 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Initial D Arcade Stage 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Initial D Arcade Stage 3",
+  "summary": "An early native recompilation of Initial D Arcade Stage 3 for NAOMI 2 arcade hardware. It runs on Windows with Vulkan, adds widescreen support and requires your own game files, CHD and security PIC; no game data or BIOS is included.",
+  "buy": "https://www.amazon.com/s?k=Initial+D+Arcade+Stage+3+arcade&tag=indkin-20"
  },
  "dittobyte/recompia": {
   "repo": "Dittobyte/Recompia",
@@ -29140,8 +29176,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Wii Sports Decompilation",
+  "type": "decomp",
+  "platform": "Wii",
+  "original": "Wii Sports",
+  "summary": "A work-in-progress matching decompilation of Wii Sports for the Wii. It reconstructs the game's code in C++ and requires a dumped copy of a supported release; the repository contains no game assets or assembly.",
+  "buy": "https://www.amazon.com/s?k=Wii+Sports+Nintendo+Wii&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "doldecomp/sadx": {
   "repo": "doldecomp/sadx",
@@ -29762,8 +29805,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Quest IX Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "Dragon Quest IX",
+  "summary": "A decompilation of Dragon Quest IX for the Nintendo DS built with the dsd toolkit. It reconstructs the game's modules and verifies them against the original, and requires a clean ROM plus an ARM7 BIOS dump for byte-accurate builds.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Quest+IX+Nintendo+DS&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "dr-89/opencmr2-vr": {
   "repo": "DR-89/opencmr2-vr",
@@ -30337,8 +30387,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War PSP Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "God of War: Chains of Olympus",
+  "summary": "Native PC recompilations of God of War: Chains of Olympus and Ghost of Sparta for the PSP. Both games run with 4K, MSAA, HDR and high frame rates, and require your own dumped disc image; no game content is included.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+Chains+of+Olympus+PSP&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "drummingbird1/sonic06-recomp": {
   "repo": "DrummingBird1/sonic06-recomp",
@@ -33801,8 +33859,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Voldorium: SoulCalibur Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Dreamcast",
+  "original": "SoulCalibur",
+  "summary": "A static recompilation of SoulCalibur for the Dreamcast, running natively on Windows and Linux with widescreen and rollback online play. It builds the game module from your own disc dump and includes no game code or data.",
+  "buy": "https://www.amazon.com/s?k=SoulCalibur+Dreamcast&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Dreamcast+console&tag=indkin-20"
  },
  "enriquesomolinos/dreerally": {
   "repo": "enriquesomolinos/DreeRally",
@@ -34494,8 +34560,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Wipeout Pure Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Wipeout Pure",
+  "summary": "A static recompilation of Wipeout Pure for the PSP, running natively on Windows and Apple Silicon Macs. It supports high resolutions and ultrawide play, and requires your own disc image; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Wipeout+Pure+PSP&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "erutoruru/battlefield-bad-company-recomp-project": {
   "repo": "erutoruru/Battlefield-Bad-Company-Recomp-Project",
@@ -42063,8 +42137,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metal Gear Solid: The Twin Snakes Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Metal Gear Solid: The Twin Snakes",
+  "summary": "A static recompilation of Metal Gear Solid: The Twin Snakes for the Nintendo GameCube, running natively on Windows, Linux, macOS and Android. It requires your own two-disc copy and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=Metal+Gear+Solid+The+Twin+Snakes+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "gminustwo/minustwo": {
   "repo": "gminustwo/minustwo",
@@ -59158,8 +59240,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Parasite Eve PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Parasite Eve",
+  "summary": "A native PC port of Parasite Eve built on a matching decompilation. It adds modern display and control options and requires your own North American or Japanese disc image; game data is not included.",
+  "buy": "https://www.amazon.com/s?k=Parasite+Eve+PlayStation+1&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "khasinski/rage-racer-decomp": {
   "repo": "khasinski/rage-racer-decomp",
@@ -60263,8 +60353,16 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SSX 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "SSX 3",
+  "summary": "A static recompilation of SSX 3 for the original Xbox, running natively on Windows and Linux at 60 fps with widescreen and HD textures. It requires your own disc rip and includes no game data or code.",
+  "buy": "https://www.amazon.com/s?k=SSX+3+Xbox&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "komasia/sly2-decomp": {
   "repo": "Komasia/sly2-decomp",
@@ -75208,8 +75306,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Virtua Fighter 2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Virtua Fighter 2",
+  "summary": "A static recompilation of Virtua Fighter 2 for Sega Model 2 arcade hardware, running natively on Windows, macOS and Steam Deck. It adds widescreen and 120 fps support, and requires your own MAME ROM set.",
+  "buy": "https://www.amazon.com/s?k=Virtua+Fighter+2+Sega+Saturn&tag=indkin-20"
  },
  "mr-finster/vf3-recomp": {
   "repo": "mr-finster/vf3-recomp",
@@ -75230,8 +75335,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Virtua Fighter 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Virtua Fighter 3",
+  "summary": "A static recompilation of Virtua Fighter 3 for Sega Model 3 arcade hardware, running natively on Windows, macOS and Steam Deck. It adds widescreen and high frame rates, and requires your own MAME ROM set.",
+  "buy": "https://www.amazon.com/s?k=Virtua+Fighter+3+arcade&tag=indkin-20"
  },
  "mr-shizzy/pacmanrecomp": {
   "repo": "Mr-Shizzy/PacManRecomp",
@@ -76413,8 +76525,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic 3 & Knuckles Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Sega Genesis",
+  "original": "Sonic 3 & Knuckles",
+  "summary": "A static recompilation of Sonic 3 & Knuckles for the Sega Genesis, with widescreen, high frame rates and optional mods. It requires your own matching ROM and includes no game files or extracted assets.",
+  "buy": "https://www.amazon.com/s?k=Sonic+3+and+Knuckles+Sega+Genesis&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Genesis+console&tag=indkin-20"
  },
  "mstan/sonicthehedgehog2recomp": {
   "repo": "mstan/SonicTheHedgehog2Recomp",
@@ -76435,8 +76555,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic the Hedgehog 2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Sega Genesis",
+  "original": "Sonic the Hedgehog 2",
+  "summary": "A static recompilation of Sonic the Hedgehog 2 for the Sega Genesis, with widescreen, high frame rates and optional mods. It requires your own matching ROM and includes no game files or extracted assets.",
+  "buy": "https://www.amazon.com/s?k=Sonic+the+Hedgehog+2+Sega+Genesis&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Genesis+console&tag=indkin-20"
  },
  "mstan/sonicthehedgehogrecomp": {
   "repo": "mstan/SonicTheHedgehogRecomp",
@@ -76457,8 +76585,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic the Hedgehog Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Sega Genesis",
+  "original": "Sonic the Hedgehog",
+  "summary": "A static recompilation of the original Sonic the Hedgehog for the Sega Genesis. It runs the 1991 game natively with widescreen and modern display options, and requires your own supported ROM; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Sonic+the+Hedgehog+Sega+Genesis&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Genesis+console&tag=indkin-20"
  },
  "mstan/sonicthehedgehogsmsrecomp": {
   "repo": "mstan/SonicTheHedgehogSMSRecomp",
@@ -81893,8 +82029,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "New Super Mario Bros. DS Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "New Super Mario Bros.",
+  "summary": "An early matching decompilation of New Super Mario Bros. for the Nintendo DS. It reconstructs the game's code and data in C++ and requires a copy of the original ROM, but cannot yet be built into a full ROM.",
+  "buy": "https://www.amazon.com/s?k=New+Super+Mario+Bros+Nintendo+DS&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "nsmbu-recomp/nsmbu-recomp": {
   "repo": "nsmbu-recomp/nsmbu-recomp",
@@ -84432,8 +84575,15 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart Arcade GP Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Mario Kart Arcade GP",
+  "summary": "A static recompilation of Mario Kart Arcade GP and GP 2 for PC, with higher resolutions, widescreen and remappable controls. It builds each game from your own disc image and includes no game code, data or assets.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+Arcade+GP+arcade&tag=indkin-20"
  },
  "opengp-dev/opengp-launcher": {
   "repo": "OpenGP-dev/opengp-launcher",
@@ -85330,8 +85480,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Smash Bros. Ultimate Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Super Smash Bros. Ultimate",
+  "summary": "A static recompilation of Super Smash Bros. Ultimate for the Nintendo Switch, running as a native PC program with online play. It requires a copy of the game dumped from your own console and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=Super+Smash+Bros+Ultimate+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "opensmash-ultimate/ssbu-recomp": {
   "repo": "OpenSmash-Ultimate/ssbu-recomp",
@@ -86705,8 +86863,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OutpostHD",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Outpost",
+  "summary": "An open-source remake of Sierra's 1994 city-building game Outpost, redesigned with a new interface and modern systems. It is a standalone project with its own assets and does not require the original game.",
+  "buy": "https://www.amazon.com/s?k=Outpost+Sierra+PC+game&tag=indkin-20"
  },
  "outsideraboutique/pearl-stone-base": {
   "repo": "Outsideraboutique/pearl-stone-base",
@@ -88042,8 +88207,16 @@
    "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty: Modern Warfare 2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty: Modern Warfare 2",
+  "summary": "A static recompilation of Call of Duty: Modern Warfare 2 for the Xbox 360, running natively on Windows and Linux. It supports up to 4K, high frame rates and split-screen play, and requires your own disc.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Modern+Warfare+2+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "paulie68000/zxspectrumchuckieegg": {
   "repo": "Paulie68000/ZXSpectrumChuckieEgg",
@@ -92041,8 +92214,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pikmin Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Pikmin",
+  "summary": "A decompilation of Pikmin for the Nintendo GameCube. It reconstructs the game's code in C and C++ and supports several retail releases, while requiring an existing copy of the game; no assets are included.",
+  "buy": "https://www.amazon.com/s?k=Pikmin+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "projectpiki/pikmin2": {
   "repo": "projectPiki/pikmin2",
@@ -95615,8 +95795,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ratchet & Clank: Tools of Destruction Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Ratchet & Clank: Tools of Destruction",
+  "summary": "A static recompilation of Ratchet & Clank: Tools of Destruction for the PlayStation 3, running natively on Windows at up to 4K and 60 fps. It requires your own disc image and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=Ratchet+and+Clank+Tools+of+Destruction+PlayStation+3&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "rea-reverse/reverse-engineer-anything": {
   "repo": "rea-reverse/reverse-engineer-anything",
@@ -96774,8 +96962,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic Adventure Decompilation",
+  "type": "decomp",
+  "platform": "Dreamcast",
+  "original": "Sonic Adventure",
+  "summary": "A complete matching decompilation of the Dreamcast release of Sonic Adventure. It rebuilds the Japanese version's code from source, byte for byte, and requires your own disc; no game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Adventure+Dreamcast&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Dreamcast+console&tag=indkin-20"
  },
  "residualvm/residualvm": {
   "repo": "residualvm/residualvm",
@@ -105180,8 +105375,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Jedi Knight: Dark Forces II Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars Jedi Knight: Dark Forces II",
+  "summary": "A function-by-function reimplementation of Star Wars Jedi Knight: Dark Forces II in C, with 64-bit ports to Windows, macOS and Linux. It requires a valid copy of the original game and includes no assets.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Jedi+Knight+Dark+Forces+II+PC&tag=indkin-20"
  },
  "shinywindow/shipwright-vr": {
   "repo": "ShinyWindow/Shipwright-VR",
@@ -105224,8 +105426,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Burnout Revenge Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Burnout Revenge",
+  "summary": "A static recompilation of Burnout Revenge for the Xbox 360, built on RexGlue with a standalone Plume renderer. It runs natively on PC and requires your own game files; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Burnout+Revenge+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "shiromino/shiromino": {
   "repo": "shiromino/shiromino",
@@ -107302,8 +107512,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Downhill Domination PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Downhill Domination",
+  "summary": "A native PC port of Downhill Domination for the PlayStation 2, built on a matching decompilation. It adds widescreen, high frame rates, controller support and a launcher, and requires your own USA disc dump.",
+  "buy": "https://www.amazon.com/s?k=Downhill+Domination+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "skyjake/doomsday-engine": {
   "repo": "skyjake/Doomsday-Engine",
@@ -107365,8 +107583,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Raptor: Call of the Shadows Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Raptor: Call of the Shadows",
+  "summary": "A source port of Raptor: Call of the Shadows rebuilt from reverse-engineered code, with release builds for Windows, macOS and Android. It requires the shareware or full version 1.2 assets and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=Raptor+Call+of+the+Shadows+PC&tag=indkin-20"
  },
  "skyostil/fretsonfire": {
   "repo": "skyostil/fretsonfire",
@@ -108317,8 +108542,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Star Wars Trilogy Arcade Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Star Wars Trilogy",
+  "summary": "A static recompilation of the 1998 Star Wars Trilogy arcade game, running natively on Windows and Apple Silicon Macs with a Vulkan renderer. It requires your own ROM set and includes no game files.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Trilogy+arcade&tag=indkin-20"
  },
  "sniiper0/ue-bulk-export-tool": {
   "repo": "Sniiper0/ue-bulk-export-tool",
@@ -108930,8 +109162,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Duke Nukem Zero Hour Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Duke Nukem Zero Hour",
+  "summary": "A static recompilation of Duke Nukem Zero Hour for the Nintendo 64, built with N64: Recompiled and the RT64 renderer. It adds widescreen, high frame rates and modern controls, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Duke+Nukem+Zero+Hour+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "sonicdcer/mariokart64recomp": {
   "repo": "sonicdcer/MarioKart64Recomp",
@@ -115635,8 +115875,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Monster Hunter Portable 3rd Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Monster Hunter Portable 3rd",
+  "summary": "A static recompilation of Monster Hunter Portable 3rd, running natively with Vulkan and SDL3 from the PS3 HD Ver. game files. It requires your own copy of the game and includes no game assets.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Portable+3rd+PSP&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "teamhypersomnia/hypersomnia": {
   "repo": "TeamHypersomnia/Hypersomnia",
@@ -117551,8 +117799,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Command & Conquer: Tiberian Dawn Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Command & Conquer: Tiberian Dawn",
+  "summary": "A portable rebuild of the first-generation Command & Conquer engine, running Tiberian Dawn and Red Alert natively on modern systems. It works as a drop-in replacement for the original executables and requires the original game data.",
+  "buy": "https://www.amazon.com/s?k=Command+and+Conquer+Tiberian+Dawn+PC&tag=indkin-20"
  },
  "theati1/metal-gear-solid-touch-patriots": {
   "repo": "TheAti1/metal-gear-solid-touch-patriots",
@@ -120438,8 +120693,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fighters Megamix Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Sega Saturn",
+  "original": "Fighters Megamix",
+  "summary": "An early static recompilation of Fighters Megamix for the Sega Saturn, running natively on Windows, macOS and Linux. It adds widescreen support and requires a disc image made from your own copy; no Saturn BIOS or game files are included.",
+  "buy": "https://www.amazon.com/s?k=Fighters+Megamix+Sega+Saturn&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Saturn+console&tag=indkin-20"
  },
  "tmcleroy/muscle-march-recomp": {
   "repo": "tmcleroy/muscle-march-recomp",
@@ -120950,8 +121213,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenKeeper",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Dungeon Keeper II",
+  "summary": "An open-source remake of Dungeon Keeper II and its engine, aiming to recreate the full game with modern cross-platform support. It uses the original game assets and requires a copy of Dungeon Keeper II to play.",
+  "buy": "https://www.amazon.com/s?k=Dungeon+Keeper+2+PC&tag=indkin-20"
  },
  "toniisound/oracles-nx": {
   "repo": "toniisound/oracles-nx",
@@ -126923,8 +127193,16 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Def Jam: Fight for NY Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Def Jam: Fight for NY",
+  "summary": "A static recompilation of Def Jam: Fight for NY for the original Xbox, running natively on Windows, macOS and Linux. It adds higher resolutions, modern controller support and mod support, and requires your own game dump.",
+  "buy": "https://www.amazon.com/s?k=Def+Jam+Fight+for+NY+Xbox&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "vzepec/ac3-decomp": {
   "repo": "vzepec/ac3-decomp",
@@ -130623,8 +130901,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Unciv",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Civilization V",
+  "summary": "An open-source remake of Civilization V for desktop and Android, reimplementing the turn-based strategy rules with its own interface and assets. It is standalone, free, and does not require the original game.",
+  "buy": "https://www.amazon.com/s?k=Civilization+V+PC+game&tag=indkin-20"
  },
  "yancharkin/spelunkyclassichd": {
   "repo": "yancharkin/SpelunkyClassicHD",
@@ -131338,8 +131623,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kingdom Hearts 358/2 Days Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "Kingdom Hearts 358/2 Days",
+  "summary": "A complete matching decompilation of Kingdom Hearts 358/2 Days for the Nintendo DS. It rebuilds the game's code byte for byte and requires your own copy of the game; the ROM, extracted data and assets are not included.",
+  "buy": "https://www.amazon.com/s?k=Kingdom+Hearts+358%2F2+Days+Nintendo+DS&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "yokimitsuro/khdays-port": {
   "repo": "Yokimitsuro/khdays-port",
@@ -132488,8 +132780,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Ball Z: Budokai Tenkaichi 3 PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Dragon Ball Z: Budokai Tenkaichi 3",
+  "summary": "A native PC port of Dragon Ball Z: Budokai Tenkaichi 3 for the PlayStation 2, built on a matching decompilation. It adds a new renderer, sound and input layer, and requires your own disc image.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Ball+Z+Budokai+Tenkaichi+3+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "zachmahan64/pokemon-tbje": {
   "repo": "zachMahan64/pokemon-tbje",
