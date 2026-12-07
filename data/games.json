@@ -1392,8 +1392,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Melee PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Super Smash Bros. Melee",
+  "summary": "A native PC port of Super Smash Bros. Melee for the Nintendo GameCube, built from the doldecomp/melee project on the aurora runtime. It requires your own disc image and includes experimental netplay.",
+  "buy": "https://www.amazon.com/s?k=Super+Smash+Bros.+Melee+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "999sian/tmc": {
   "repo": "999sian/tmc",
@@ -6622,8 +6630,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GTA V Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Grand Theft Auto V",
+  "summary": "A static recompilation of Grand Theft Auto V for the Xbox 360, running natively on Windows, Linux, macOS, Android and iOS. It requires your own discs and title update; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+V+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "andrewnakas/skate3-android": {
   "repo": "andrewnakas/skate3-android",
@@ -11194,8 +11210,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PGR4 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Project Gotham Racing 4",
+  "summary": "A static recompilation of Project Gotham Racing 4 for the Xbox 360, running natively on PC and SteamOS. It supports widescreen and DLC, and requires your own disc dump and title update files.",
+  "buy": "https://www.amazon.com/s?k=Project+Gotham+Racing+4+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "beckerd/psp_jgr_portable": {
   "repo": "beckerd/psp_jgr_portable",
@@ -12278,8 +12302,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Eternal Sonata Reprise",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Eternal Sonata",
+  "summary": "A static recompilation of Eternal Sonata for PC, supporting both the Xbox 360 and PlayStation 3 releases. It adds an overlay, mod manager and modern display options, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Eternal+Sonata+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "birabittoh/nocturnerecomp": {
   "repo": "birabittoh/NocturneRecomp",
@@ -17781,8 +17813,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Wind Waker HD Switch Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii U",
+  "original": "The Legend of Zelda: The Wind Waker HD",
+  "summary": "A static recompilation of The Legend of Zelda: The Wind Waker HD for the Wii U, running natively on the Nintendo Switch. It uses a deko3d renderer and requires your own Wii U game dump.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+The+Wind+Waker+HD+Wii+U&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "cenzo239/radiant-dawn-decomp": {
   "repo": "Cenzo239/radiant-dawn-decomp",
@@ -18552,8 +18592,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OutRunners Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "OutRunners",
+  "summary": "A native port of Sega's 1992 arcade game OutRunners, built on a verified C decompilation. It supports PC, consoles and handhelds and requires your own MAME ROM set.",
+  "buy": "https://www.amazon.com/s?k=OutRunners+arcade&tag=indkin-20"
  },
  "cheviman/robotech-decomp": {
   "repo": "cheviman/robotech-decomp",
@@ -21195,8 +21242,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed Underground 2 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed: Underground 2",
+  "summary": "A static recompilation of Need for Speed: Underground 2 for PC, translating the 32-bit executable to C. It runs on Windows, Linux and Android and requires your own game files; no game code or data is included.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Underground+2+PC&tag=indkin-20"
  },
  "codepdbh/psprecomp-lcs-android": {
   "repo": "codepdbh/PSPRecomp-LCS-Android",
@@ -29061,8 +29115,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Sunshine Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Super Mario Sunshine",
+  "summary": "A work-in-progress decompilation of Super Mario Sunshine for the Nintendo GameCube. It reconstructs the game's code in C and requires an existing copy of the game; the repository contains no game assets or assembly.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Sunshine+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "doldecomp/sonicriders": {
   "repo": "doldecomp/sonicriders",
@@ -29105,8 +29166,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Paper Mario: The Thousand-Year Door Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Paper Mario: The Thousand-Year Door",
+  "summary": "A work-in-progress matching decompilation of Paper Mario: The Thousand-Year Door for the Nintendo GameCube. It reconstructs the game in C++ and requires an existing copy of the game; no assets or assembly are included.",
+  "buy": "https://www.amazon.com/s?k=Paper+Mario+The+Thousand-Year+Door+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "domazinus/cbfd-switch": {
   "repo": "DomazinUS/CBFD-Switch",
@@ -37462,8 +37530,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Hell's Gate: Dante's Inferno Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Dante's Inferno",
+  "summary": "A static recompilation of Dante's Inferno for the Xbox 360, running natively on Windows with a Vulkan renderer. It is playable from start to finish and requires your own dumped game ISO; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Dante%27s+Inferno+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "florinp93/xmd-recompiled": {
   "repo": "florinp93/xmd-recompiled",
@@ -40815,8 +40891,14 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Touhou 6 Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Touhou 6: The Embodiment of Scarlet Devil",
+  "summary": "A decompilation of Touhou 6: The Embodiment of Scarlet Devil for Windows. It reconstructs the 1.02h release in C, supports a portable branch for modern systems, and requires the original executable to build.",
+  "buy": "https://www.amazon.com/s?k=Touhou+6+The+Embodiment+of+Scarlet+Devil+PC&tag=indkin-20"
  },
  "gensokyoclub/th08": {
   "repo": "GensokyoClub/th08",
@@ -43148,8 +43230,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Eternal Darkness Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Eternal Darkness: Sanity's Requiem",
+  "summary": "A static recompilation of Eternal Darkness: Sanity's Requiem for the Nintendo GameCube. It runs natively on Windows, macOS, Linux and Steam Deck and builds from your own disc; no game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Eternal+Darkness+Sanity%27s+Requiem+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "griches/jamespond2robocodrecomp": {
   "repo": "griches/JamesPond2RobocodRecomp",
@@ -49887,8 +49977,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "F-Zero X Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "F-Zero X",
+  "summary": "A matching decompilation of F-Zero X for the Nintendo 64. It reconstructs the US and Japanese releases in C and builds matching ROMs from a prior copy of the game, without shipping assets or assembly.",
+  "buy": "https://www.amazon.com/s?k=F-Zero+X+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "inspectredc/fzerox-expansion-kit": {
   "repo": "inspectredc/fzerox-expansion-kit",
@@ -50446,8 +50543,14 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "LEGO Racers Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "LEGO Racers",
+  "summary": "A decompilation of LEGO Racers for PC. It reconstructs the 1999 game's executables in C++ with the goal of highly accurate, instruction-matching builds for research and future ports.",
+  "buy": "https://www.amazon.com/s?k=LEGO+Racers+PC&tag=indkin-20"
  },
  "isledecomp/racers-portable": {
   "repo": "isledecomp/racers-portable",
@@ -54205,8 +54308,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Xenoblade Chronicles 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Xenoblade Chronicles 3",
+  "summary": "A static recompilation of Xenoblade Chronicles 3 for the Nintendo Switch, running natively on PC. It requires your own dumped base game and 2.2.1 update; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Xenoblade+Chronicles+3+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "jmars125/xcx-recomp": {
   "repo": "jmars125/xcx-recomp",
@@ -71298,8 +71409,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mega Man 64 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mega Man 64",
+  "summary": "A static recompilation of Mega Man 64 for the Nintendo 64, with bug fixes and visual enhancements. It runs as a native PC program with the original game's content.",
+  "buy": "https://www.amazon.com/s?k=Mega+Man+64+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "megamek/mekhq": {
   "repo": "MegaMek/mekhq",
@@ -75488,8 +75607,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ape Escape Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Ape Escape",
+  "summary": "A static recompilation of Ape Escape for the original PlayStation, built with psxrecomp. It runs natively on PC, includes an open-source BIOS, and requires your own disc image.",
+  "buy": "https://www.amazon.com/s?k=Ape+Escape+PlayStation+1&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "mstan/battlearenatoshindenrecomp": {
   "repo": "mstan/BattleArenaToshindenRecomp",
@@ -76444,8 +76571,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario World Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Super Mario World",
+  "summary": "A static recompilation of Super Mario World for the Super Nintendo, built with snesrecomp. It adds widescreen and modern display support and requires your own legally dumped ROM; the ROM is never redistributed.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+World+Super+Nintendo&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "mstan/supermetroidrecomp": {
   "repo": "mstan/SuperMetroidRecomp",
@@ -76467,8 +76602,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Metroid Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Super Metroid",
+  "summary": "A static recompilation of Super Metroid for the Super Nintendo, built with snesrecomp. It runs the game natively with save support and requires your own legally dumped ROM; the ROM is never redistributed.",
+  "buy": "https://www.amazon.com/s?k=Super+Metroid+Super+Nintendo&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "mstan/tetrisgbrecomp": {
   "repo": "mstan/TetrisGBRecomp",
@@ -77151,8 +77294,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rayman 3 HD Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Rayman 3 HD",
+  "summary": "A static recompilation of Rayman 3 HD for the Xbox 360, running natively on Windows and Linux. It adds HD enhancements and controller support, and requires your own Xbox 360 game package.",
+  "buy": "https://www.amazon.com/s?k=Rayman+3+HD+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "mytbk/rich4": {
   "repo": "mytbk/rich4",
@@ -77635,8 +77786,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GoldenEye 007 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "GoldenEye 007",
+  "summary": "A work-in-progress decompilation of GoldenEye 007 for the Nintendo 64. It reconstructs the game's code in C and builds matching US, Japanese and European ROMs from a prior copy of the game.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "n64decomp/banjo-kazooie": {
   "repo": "n64decomp/banjo-kazooie",
@@ -77654,8 +77812,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Banjo-Kazooie Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Banjo-Kazooie",
+  "summary": "A matching decompilation of Banjo-Kazooie for the Nintendo 64. It reconstructs the game's code and data in C, targets the US and Japanese releases, and requires a prior copy of the game to build.",
+  "buy": "https://www.amazon.com/s?k=Banjo-Kazooie+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "n64decomp/majora": {
   "repo": "n64decomp/majora",
@@ -81652,8 +81817,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "New Super Mario Bros. U Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii U",
+  "original": "New Super Mario Bros. U",
+  "summary": "A static recompilation of New Super Mario Bros. U for the Wii U, running natively on Windows, Linux and macOS. It compiles your own legally dumped copy into a native program and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=New+Super+Mario+Bros.+U+Wii+U&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "nsmbw-community/nsmbw-decomp": {
   "repo": "NSMBW-Community/NSMBW-Decomp",
@@ -83145,8 +83318,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenOMF",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "One Must Fall 2097",
+  "summary": "An open-source remake of One Must Fall 2097 with modern networking and cross-platform support. It requires the original freeware game data files and does not include them.",
+  "buy": "https://www.amazon.com/s?k=One+Must+Fall+2097+PC&tag=indkin-20"
  },
  "omuanko/nnjhtrkn": {
   "repo": "omuanko/nnjhtrkn",
@@ -83628,8 +83808,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenBiohazard2",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Resident Evil 2",
+  "summary": "An open-source reimplementation of the original Resident Evil 2 for PC. It recreates the game's engine and requires the data files from your own installed copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+2+PlayStation+1&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "openblack/bw1-decomp": {
   "repo": "openblack/bw1-decomp",
@@ -89643,8 +89831,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenZ",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Z",
+  "summary": "A faithful 3D fan remake of Z (1996) with original assets, new levels and modern controls. It is free, standalone, and does not require the original game.",
+  "buy": "https://www.amazon.com/s?k=Z+1996+PC+game&tag=indkin-20"
  },
  "plinkr/wild9-decompilation": {
   "repo": "plinkr/Wild9-Decompilation",
@@ -91775,8 +91970,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pikmin 2 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Pikmin 2",
+  "summary": "A work-in-progress decompilation of Pikmin 2 for the Nintendo GameCube. It reconstructs the US release in C and requires a prior copy of the game for asset extraction and matching builds.",
+  "buy": "https://www.amazon.com/s?k=Pikmin+2+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "projectreversio/legorockraiders": {
   "repo": "ProjectReversio/LegoRockRaiders",
@@ -98414,8 +98616,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Luigi's Mansion Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Luigi's Mansion",
+  "summary": "A static recompilation of Luigi's Mansion for the Nintendo GameCube, running natively on PC. It supports high frame rates and widescreen, and requires your own disc image; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Luigi%27s+Mansion+Nintendo+GameCube&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "robbert229/lrr-portable": {
   "repo": "robbert229/lrr-portable",
@@ -105641,8 +105851,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Odyssey PC Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Super Mario Odyssey",
+  "summary": "A static recompilation of Super Mario Odyssey for the Nintendo Switch, running natively on Windows, Linux and Steam Deck. It supports high resolutions and frame rates, and requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Odyssey+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "simonalling/kurve": {
   "repo": "SimonAlling/kurve",
@@ -108615,8 +108833,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Star Fox 64 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Star Fox 64",
+  "summary": "A complete matching decompilation of Star Fox 64 for the Nintendo 64. It reconstructs the US 1.1 release in C and builds a matching ROM from a prior copy of the game, without shipping assets or assembly.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+64+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "sonicdcer/sk": {
   "repo": "sonicdcer/sk",
@@ -110853,8 +111078,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "A Link Between Worlds Native",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "The Legend of Zelda: A Link Between Worlds",
+  "summary": "A native Linux port of The Legend of Zelda: A Link Between Worlds for the Nintendo 3DS, built from decompiled code. It requires your own decrypted European ROM and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+A+Link+Between+Worlds+Nintendo+3DS&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
  },
  "spacestate1/namco22-decompile": {
   "repo": "spacestate1/namco22-decompile",
@@ -113053,8 +113286,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Omnispeak",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Commander Keen: Goodbye Galaxy",
+  "summary": "An open-source reimplementation of Commander Keen episodes 4, 5 and 6. It aims for pixel-perfect, bug-for-bug compatibility with the DOS games and requires the original game data files to play.",
+  "buy": "https://www.amazon.com/s?k=Commander+Keen+Goodbye+Galaxy+PC&tag=indkin-20"
  },
  "sulphurs16/ac4-port": {
   "repo": "SulphurS16/AC4-Port",
@@ -116639,8 +116879,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "007: From Russia with Love Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "007: From Russia with Love",
+  "summary": "A static recompilation of the original Xbox version of 007: From Russia with Love, running natively on PC. It adds widescreen, mouse and keyboard support, and requires your own game files.",
+  "buy": "https://www.amazon.com/s?k=007+From+Russia+with+Love+Xbox&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "tgp482/007nightfire-xberecomp": {
   "repo": "TGP482/007Nightfire-XBERecomp",
@@ -116662,8 +116910,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "007: Nightfire Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "James Bond 007: Nightfire",
+  "summary": "A static recompilation of the original Xbox version of James Bond 007: Nightfire, running natively on PC. It adds widescreen, mouse and keyboard support, and requires your own game files.",
+  "buy": "https://www.amazon.com/s?k=James+Bond+007+Nightfire+Xbox&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "tgp482/black-xberecomp": {
   "repo": "TGP482/BLACK-XBERecomp",
@@ -116904,8 +117160,16 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Diddy Kong Racing Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Diddy Kong Racing",
+  "summary": "A static recompilation of Diddy Kong Racing for the Nintendo 64, with custom soundtracks and a modding SDK. It requires your own legally obtained ROM.",
+  "buy": "https://www.amazon.com/s?k=Diddy+Kong+Racing+Nintendo+64&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "thatguymcd/glover-r": {
   "repo": "ThatGuyMcd/Glover-R",
@@ -118764,8 +119028,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sly Cooper Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Sly Cooper and the Thievius Raccoonus",
+  "summary": "A decompilation of Sly Cooper and the Thievius Raccoonus for the PlayStation 2. It reconstructs the game engine in C, builds the NTSC-U executable, and requires your own copy of the game to run.",
+  "buy": "https://www.amazon.com/s?k=Sly+Cooper+and+the+Thievius+Raccoonus+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "thepeacockproject/peacock": {
   "repo": "thepeacockproject/Peacock",
@@ -119790,8 +120061,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Demon's Souls Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Demon's Souls",
+  "summary": "A static recompilation of Demon's Souls for the PlayStation 3, running natively on Windows with a Direct3D 12 renderer. It builds from your own disc image and includes no game files.",
+  "buy": "https://www.amazon.com/s?k=Demon%27s+Souls+PlayStation+3&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "timftw21/burnout2-recompilation": {
   "repo": "timftw21/burnout2-recompilation",
@@ -128464,8 +128743,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PvZ Portable",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Plants vs. Zombies",
+  "summary": "A cross-platform reimplementation of Plants vs. Zombies: Game of the Year Edition. It runs on desktop, mobile, web and consoles, and requires the main.pak and properties files from your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Plants+vs.+Zombies+Game+of+the+Year+Edition+PC&tag=indkin-20"
  },
  "wtfaremyinitials/bloonstowerdefense6": {
   "repo": "wtfaremyinitials/BloonsTowerDefense6",
@@ -132719,8 +133005,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Skyward Sword Decompilation",
+  "type": "decomp",
+  "platform": "Wii",
+  "original": "The Legend of Zelda: Skyward Sword",
+  "summary": "A work-in-progress decompilation of The Legend of Zelda: Skyward Sword for the Wii. It reconstructs the game's code in C++ and requires an existing copy of the game; no game assets or assembly are included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Skyward+Sword+Wii&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "zeldaret/st": {
   "repo": "zeldaret/st",
@@ -133449,8 +133742,15 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Link's Awakening DX Disassembly",
+  "type": "decomp",
+  "platform": "Game Boy Color",
+  "original": "The Legend of Zelda: Link's Awakening DX",
+  "summary": "A disassembly of The Legend of Zelda: Link's Awakening DX for the Game Boy Color. It rebuilds the original Japanese ROM revisions from source and documents the game's code and data for research and porting work.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Link%27s+Awakening+DX+Game+Boy+Color&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Color+console&tag=indkin-20"
  },
  "zlatkok/swos-port": {
   "repo": "zlatkok/swos-port",
