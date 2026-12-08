@@ -25,6 +25,10 @@ export const HOSTS = [
   'Android',
   'Nintendo Switch (homebrew)',
   'PlayStation 5 (jailbroken)',
+  'Nintendo 3DS (homebrew)',
+  'Dreamcast',
+  'iOS',
+  'PlayStation Vita (homebrew)',
 ] as const;
 const HOST_SET = new Set<string>(HOSTS);
 

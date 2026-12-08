@@ -78,7 +78,7 @@ git add data/games.json && git commit -m "review" && git push
 Edit `data/games.json` by hand. Fields that survive sync:
 `title`, `type` (`recomp` | `port` | `decomp` | `remake`), `stage` (`playable` | `builds-rom`), `platform`, `original`, `summary` (our own words), `buy` (game affiliate link), `buyConsole` (console affiliate link), `featured` (true on one entry), `approved`, `rejected`, `notes`.
 
-Entry metadata (also survives sync): `hosts` (array of Windows, Linux, macOS, Steam Deck, Android, Nintendo Switch (homebrew), PlayStation 5 (jailbroken)), `playability` (`finished` | `playable` | `partial` | `demo` | `builds-only`), `requires` (array of disc, dump, keys, update, bios, patch, none), `gameVersion` (free text), and `verifiedAt` (YYYY-MM-DD). `platform` is the original game's platform; `hosts` is where the project runs. The `/on/` pages are generated from `hosts`, and `src/lib/games.ts` fails the build on unknown values.
+Entry metadata (also survives sync): `hosts` (array of Windows, Linux, macOS, Steam Deck, Android, Nintendo Switch (homebrew), PlayStation 5 (jailbroken), Nintendo 3DS (homebrew), Dreamcast, iOS, PlayStation Vita (homebrew)), `playability` (`finished` | `playable` | `partial` | `demo` | `builds-only`), `requires` (array of disc, dump, keys, update, bios, patch, none), `gameVersion` (free text), and `verifiedAt` (YYYY-MM-DD). `platform` is the original game's platform; `hosts` is where the project runs. The `/on/` pages are generated from `hosts`, and `src/lib/games.ts` fails the build on unknown values.
 
 ## News
 

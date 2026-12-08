@@ -1,6 +1,6 @@
 # Plan: extend the host-platform vocabulary
 
-**Status: proposed, awaiting owner approval.** This document changes no code.
+**Status: approved by the owner on 2026-12-08 and implemented.** The four labels were added to `HOSTS`; entries will use them as candidates are verified.
 
 ## Why
 
