@@ -2,6 +2,36 @@
  {
   "at": "2026-12-08",
   "type": "release",
+  "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+  "tag": "v0.6.1"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.3.4"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "power-pudu/egg-of-time",
+  "tag": "v1.7.5"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "mchughalex/skate3recomp",
+  "tag": "v2.1.1"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "dguillot-gh/phantom-tracks",
+  "tag": "ph-v0.5.0"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
   "repo": "Dittobyte/Recompia",
   "tag": "v0.24.1"
  },
