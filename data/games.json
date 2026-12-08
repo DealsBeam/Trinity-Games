@@ -15471,8 +15471,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-04",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed III: Hot Pursuit Native Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed III: Hot Pursuit",
+  "summary": "A native port of Need for Speed III: Hot Pursuit that uses its own static recompiler to translate the 1998 PC game into C and run it on Windows, PlayStation 3 and PlayStation Vita. It supports 4K output and cross-platform LAN races, ships no game data, and needs your own PC disc and Modern Patch.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+III+Hot+Pursuit+PC&tag=indkin-20"
  },
  "buyukcaglar/nfsse": {
   "repo": "Buyukcaglar/NFSSE",
@@ -15710,8 +15717,15 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-27",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Spirited Drive",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "The Need for Speed: Special Edition",
+  "summary": "A from-scratch open-source engine for The Need for Speed: Special Edition (1996). It reimplements the racer in portable C, reads cars, tracks and sounds from your own copy of the game, and adds optional widescreen, weather, night racing and new track layouts.",
+  "buy": "https://www.amazon.com/s?k=The+Need+for+Speed+Special+Edition+PC&tag=indkin-20"
  },
  "bzflag-dev/bzflag": {
   "repo": "BZFlag-Dev/bzflag",
@@ -39101,8 +39115,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty 3",
+  "summary": "A static recompilation of the Xbox 360 version of Call of Duty 3 into a native x86-64 Windows program. It translates the game's PowerPC code, renders through Direct3D 11, and plays all fifteen missions from your own disc image; the repository contains no game data.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+3+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "franklincg/twisted-metal-2012-ps3-native-port": {
   "repo": "franklincg/twisted-metal-2012-ps3-native-port",
@@ -49968,8 +49990,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Astro Bot PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 5",
+  "original": "Astro Bot",
+  "summary": "A native PC port of Astro Bot that relinks the game's original PS5 executable into a Windows build and translates its graphics to Vulkan, adding DLSS, FSR, frame generation and ultrawide support. It contains no game files and requires your own decrypted copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Astro+Bot+PlayStation+5&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+5+console&tag=indkin-20"
  },
  "imrburn/wwe12-pc": {
   "repo": "iMrBurn/wwe12-pc",
@@ -66642,8 +66672,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Donkey Kong Bananza Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Donkey Kong Bananza",
+  "summary": "A static recompilation of Donkey Kong Bananza that translates the Switch 2 game's ARM64 code into a native Windows and Linux build with a Vulkan renderer. It adds handheld presets and a mod manager, ships no game files, and requires your own dump of the game.",
+  "buy": "https://www.amazon.com/s?k=Donkey+Kong+Bananza+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "lucaseddd/victory-plus": {
   "repo": "lucaseddd/Victory-Plus",
@@ -85018,8 +85056,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-28",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenD2K",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Dune 2000",
+  "summary": "An open-source rebuild of Dune 2000 that reimplements the 1998 real-time strategy game's rules in modern C++ and runs natively on desktop and mobile. It can use the original graphics or an optional 3D battlefield, contains no game data, and needs your own copy of Dune 2000.",
+  "buy": "https://www.amazon.com/s?k=Dune+2000+PC&tag=indkin-20"
  },
  "opendeathvalley/opendeathvalley": {
   "repo": "OpenDeathValley/OpenDeathValley",
@@ -90634,8 +90679,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Project ReLink",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "The Legend of Zelda: Ocarina of Time",
+  "summary": "A static recompilation of the Ocarina of Time remake for Nintendo Switch 2 into a native Windows game. It builds the game from your own copy, runs without an emulator, and adds widescreen, DLSS/FSR and frame generation support; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Ocarina+of+Time+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "pizdex/robogx": {
   "repo": "pizdex/robogx",
