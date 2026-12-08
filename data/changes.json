@@ -2,6 +2,18 @@
  {
   "at": "2026-12-08",
   "type": "release",
+  "repo": "nathanialf/ico-pc",
+  "tag": "v0.12.2"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.212"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
   "repo": "BytesNRust/spirited-drive",
   "tag": "v0.16.0"
  },
