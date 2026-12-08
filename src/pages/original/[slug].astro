@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
-import { originals, typeLabel, stageLabel, fmt, type OriginalGroup } from '../../lib/games';
+import { originals, typeLabel, stageLabel, playabilityLabel, fmt, type OriginalGroup } from '../../lib/games';
 import { u } from '../../site';
 
 export function getStaticPaths() {
@@ -67,7 +67,8 @@ const jsonLd = [
               <th scope="col">Project</th>
               <th scope="col">Type</th>
               <th scope="col">Platform</th>
-              <th scope="col">Status</th>
+              <th scope="col">Playability</th>
+              <th scope="col">Runs on</th>
               <th scope="col">Latest release</th>
               <th scope="col" class="num">Stars</th>
               <th scope="col">License</th>
@@ -79,7 +80,8 @@ const jsonLd = [
                 <td><a href={u(`games/${g.slug}/`)}>{g.title}</a></td>
                 <td>{typeLabel(g.type) ?? '—'}</td>
                 <td>{g.platform ?? '—'}</td>
-                <td>{stageLabel(g.stage) ?? '—'}</td>
+                <td>{playabilityLabel(g.playability) ?? stageLabel(g.stage) ?? '—'}</td>
+                <td>{g.hosts?.length ? g.hosts.join(', ') : 'Not recorded'}</td>
                 <td>{g.release ? `${g.release.tag} (${fmt(g.release.date)})` : '—'}</td>
                 <td class="num">{g.stars.toLocaleString('en-US')}</td>
                 <td>{g.license ?? 'None'}</td>

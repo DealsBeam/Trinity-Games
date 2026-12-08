@@ -1,6 +1,6 @@
 # Plan: entry metadata (P1)
 
-**Status: proposed, awaiting owner approval.** This document changes no schema or code.
+**Status: approved by the owner on 2026-12-08 and implemented.** `tier` was deferred.
 
 ## Problem
 
@@ -66,12 +66,12 @@ Meaning of the playability values:
 
 Estimated effort: one to two days of implementation plus the backfill.
 
-## Decisions for the owner
+## Decisions (resolved 2026-12-08)
 
-- Approve the vocabulary and the five playability levels.
-- Should "Steam Deck" always imply "Linux", or only when a project says both?
-- Host pages in the first release, or filters only?
-- Ship `tier` now, or wait until listed entries are actually planned?
+- The vocabulary and the five playability levels were approved.
+- Steam Deck implies Linux: an entry that supports Steam Deck also records Linux.
+- Host pages were included (`/on/` and `/on/<slug>/`).
+- `tier` is deferred until listed entries are actually planned.
 
 ## What does not change
 

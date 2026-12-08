@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
-import { games, typeLabel, stageLabel, initials, color, fmt, gameSlug, type Game } from '../../lib/games';
+import { games, typeLabel, stageLabel, playabilityLabel, requirementLabel, slugify, initials, color, fmt, gameSlug, type Game } from '../../lib/games';
 import { u } from '../../site';
 
 export function getStaticPaths() {
@@ -21,12 +21,16 @@ const rows: [string, string | null][] = [
   ['Original game', g.original ?? null],
   ['Platform', g.platform ?? null],
   ['Project type', typeLabel(g.type)],
-  ['Status', stageLabel(g.stage)],
+  ['Playability', playabilityLabel(g.playability) ?? stageLabel(g.stage)],
+  ['Game version', g.gameVersion ?? null],
   ['Latest release', g.release ? `${g.release.tag} (${fmt(g.release.date)})` : null],
   ['License', g.license],
   ['Last activity', fmt(g.pushedAt)],
+  ['Last verified', g.verifiedAt ? fmt(g.verifiedAt) : null],
 ];
 const text = g.summary ?? g.description ?? '';
+const playLabel = playabilityLabel(g.playability) ?? stageLabel(g.stage);
+const playOk = g.playability ? ['finished', 'playable'].includes(g.playability) : g.stage === 'playable';
 const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
 const jsonLd = [
   {
@@ -57,13 +61,23 @@ const jsonLd = [
       <div class="tags">
         {typeLabel(g.type) && <span class="tag">{typeLabel(g.type)}</span>}
         {g.platform && <span class="tag">{g.platform}</span>}
-        {stageLabel(g.stage) && <span class={g.stage === 'playable' ? 'tag ok' : 'tag'}>{stageLabel(g.stage)}</span>}
+        {playLabel && <span class={playOk ? 'tag ok' : 'tag'}>{playLabel}</span>}
       </div>
       {text && <p class="lead">{text}</p>}
       {g.archived && <p class="notice">This repository is archived, so development has stopped.</p>}
       <div>
         <h2 style="font-size:22px;margin-bottom:8px">Details</h2>
         {rows.filter(([, v]) => v).map(([k, v]) => <div class="row"><b>{k}</b><span>{v}</span></div>)}
+        <div class="row">
+          <b>Runs on</b>
+          <span>
+            {g.hosts?.length
+              ? g.hosts.map((h, i) => (
+                  <span>{i > 0 ? ', ' : ''}<a href={u(`on/${slugify(h)}/`)} style="text-decoration:underline">{h}</a></span>
+                ))
+              : 'Not recorded'}
+          </span>
+        </div>
         {g.original && (
           <div class="row"><b>Browse by game</b><span><a href={u(`original/${gameSlug(g.original)}/`)} style="text-decoration:underline">All projects for {g.original}</a></span></div>
         )}
@@ -73,6 +87,7 @@ const jsonLd = [
         <h2 style="font-size:22px;margin-bottom:8px">What you need</h2>
         <ul class="lead" style="margin:0;padding-left:20px;font-size:15px;line-height:1.8">
           <li>Your own copy of the original game</li>
+          {(g.requires ?? []).map((r) => <li>{requirementLabel(r)}</li>)}
           <li>The project's own instructions: see its page for supported versions and setup</li>
         </ul>
       </div>

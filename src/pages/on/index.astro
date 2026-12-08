@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { hostGroups } from '../../lib/games';
+import { u } from '../../site';
+
+const total = hostGroups.reduce((n, h) => n + h.games.length, 0);
+---
+<Base title="Games by device" description={`Browse ${hostGroups.length} device platforms and the ${total} projects that document support for them.`}>
+  <nav class="small" aria-label="Breadcrumb"><a href={u()}>Browse</a> / By device</nav>
+  <div class="section">
+    <h1 style="font-size:34px">Games by device</h1>
+    <p class="lead">Where projects run, according to their own documentation. A project can support several devices, and this is different from the original game's platform.</p>
+    <p class="notice">{hostGroups.length} devices · {total} project links</p>
+  </div>
+  <div class="cols">
+    {hostGroups.map((h) => (
+      <a class="panel" href={u(`on/${h.slug}/`)}>
+        <h2 style="font-size:19px">{h.name}</h2>
+        <p class="sub" style="margin-top:6px">{h.games.length} project{h.games.length === 1 ? '' : 's'}</p>
+      </a>
+    ))}
+  </div>
+  <p class="small">Missing a device? It is recorded only when a project's documentation states support. <a href={u('glossary/')}>Read the glossary</a>.</p>
+</Base>

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import GameCard from '../components/GameCard.astro';
 import { getCollection } from 'astro:content';
-import { games, platforms, typeLabel, stageLabel, initials, color, fmt, recentChanges } from '../lib/games';
+import { games, platforms, hostGroups, PLAYABILITY, typeLabel, stageLabel, initials, color, fmt, recentChanges } from '../lib/games';
 import { u, SITE } from '../site';
 
 const featured = games.find((g) => g.featured) ?? games[0];
@@ -10,11 +10,10 @@ const types = [...new Set(games.map((g) => g.type).filter(Boolean) as string[])]
 const news = (await getCollection('news')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
 const releases = recentChanges(6);
 const platformOptions = platforms.map((p) => ({ ...p, count: games.filter((g) => g.platform === p.name).length }));
-const stageOptions = [...new Set(games.map((g) => g.stage).filter(Boolean) as string[])].map((s) => ({
-  value: s,
-  label: stageLabel(s) ?? s,
-  count: games.filter((g) => g.stage === s).length,
-}));
+const hostOptions = hostGroups;
+const playOptions = Object.entries(PLAYABILITY)
+  .map(([value, label]) => ({ value, label, count: games.filter((g) => g.playability === value).length }))
+  .filter((p) => p.count > 0);
 const homeUrl = new URL(u(), Astro.site ?? Astro.url).href;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -68,12 +67,21 @@ const jsonLd = {
           </select>
         </div>
       )}
-      {stageOptions.length > 1 && (
+      {hostOptions.length > 1 && (
         <div class="field">
-          <label for="f-stage">Status</label>
-          <select id="f-stage">
-            <option value="">Any status</option>
-            {stageOptions.map((s) => <option value={s.value}>{s.label} ({s.count})</option>)}
+          <label for="f-host">Runs on</label>
+          <select id="f-host">
+            <option value="">Any device</option>
+            {hostOptions.map((h) => <option value={h.slug}>{h.name} ({h.games.length})</option>)}
+          </select>
+        </div>
+      )}
+      {playOptions.length > 1 && (
+        <div class="field">
+          <label for="f-play">Playability</label>
+          <select id="f-play">
+            <option value="">Any playability</option>
+            {playOptions.map((p) => <option value={p.value}>{p.label} ({p.count})</option>)}
           </select>
         </div>
       )}
@@ -130,13 +138,15 @@ const jsonLd = {
   const q = document.querySelector<HTMLInputElement>('input[name=q]')!;
   const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
   const platformSel = document.querySelector<HTMLSelectElement>('#f-platform');
-  const stageSel = document.querySelector<HTMLSelectElement>('#f-stage');
+  const hostSel = document.querySelector<HTMLSelectElement>('#f-host');
+  const playSel = document.querySelector<HTMLSelectElement>('#f-play');
   const sortSel = document.querySelector<HTMLSelectElement>('#f-sort');
   const clearBtn = document.querySelector<HTMLButtonElement>('#clear-filters');
 
   let type = 'all';
   let platform = '';
-  let stage = '';
+  let host = '';
+  let play = '';
   let sortMode = 'stars';
 
   const setChips = () => {
@@ -156,9 +166,13 @@ const jsonLd = {
       platformSel.value = p.get('platform') ?? '';
       platform = platformSel.value;
     }
-    if (stageSel) {
-      stageSel.value = p.get('stage') ?? '';
-      stage = stageSel.value;
+    if (hostSel) {
+      hostSel.value = p.get('host') ?? '';
+      host = hostSel.value;
+    }
+    if (playSel) {
+      playSel.value = p.get('play') ?? '';
+      play = playSel.value;
     }
     if (sortSel) {
       const s = p.get('sort') ?? 'stars';
@@ -174,7 +188,8 @@ const jsonLd = {
     set('q', q.value.trim());
     set('type', type === 'all' ? '' : type);
     set('platform', platform);
-    set('stage', stage);
+    set('host', host);
+    set('play', play);
     set('sort', sortMode === 'stars' ? '' : sortMode);
     history.replaceState(history.state, '', url);
   };
@@ -193,7 +208,8 @@ const jsonLd = {
       return (
         (type === 'all' || card.dataset.type === type) &&
         (!platform || card.dataset.platform === platform) &&
-        (!stage || card.dataset.stage === stage) &&
+        (!host || (card.dataset.hosts ?? '').split(' ').includes(host)) &&
+        (!play || card.dataset.play === play) &&
         (!term || card.dataset.search!.includes(term))
       );
     },
@@ -213,16 +229,19 @@ const jsonLd = {
     });
   }
   platformSel?.addEventListener('change', () => { platform = platformSel.value; apply(); });
-  stageSel?.addEventListener('change', () => { stage = stageSel.value; apply(); });
+  hostSel?.addEventListener('change', () => { host = hostSel.value; apply(); });
+  playSel?.addEventListener('change', () => { play = playSel.value; apply(); });
   sortSel?.addEventListener('change', () => { sortMode = sortSel.value; apply(); });
   clearBtn?.addEventListener('click', () => {
     q.value = '';
     type = 'all';
     platform = '';
-    stage = '';
+    host = '';
+    play = '';
     sortMode = 'stars';
     if (platformSel) platformSel.value = '';
-    if (stageSel) stageSel.value = '';
+    if (hostSel) hostSel.value = '';
+    if (playSel) playSel.value = '';
     if (sortSel) sortSel.value = 'stars';
     setChips();
     apply();

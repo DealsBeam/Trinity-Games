@@ -25,6 +25,6 @@ Consult these guides before working on related tasks:
 
 - Static Astro site on GitHub Pages. Build links with `u()` from `src/site.ts`, never hard-coded `/paths`, because the site lives under `/<repo>/`.
 - Data flow: `scripts/sync.mjs` refreshes `data/games.json` and `data/changes.json` daily. Pages read them through `src/lib/games.ts`. Only entries with `approved: true` and `gone: false` are shown.
-- Manual fields in `data/games.json` survive syncs: `title`, `type` (recomp|port|decomp|remake), `stage` (playable|builds-rom), `platform`, `original`, `summary`, `buy`, `featured`, `approved`, `rejected`.
+- Manual fields in `data/games.json` survive syncs: `title`, `type` (recomp|port|decomp|remake), `stage` (playable|builds-rom), `platform`, `original`, `summary`, `buy`, `hosts`, `playability`, `requires`, `gameVersion`, `verifiedAt`, `featured`, `approved`, `rejected`.
 - Keep it small: no new dependencies unless something cannot be done with the platform or what is already here.
 - Never host or link to game files or downloads. The design brief is the launcher layout in `src/styles/global.css` and `src/layouts/Base.astro`.

@@ -1,0 +1,87 @@
+---
+import Base from '../../layouts/Base.astro';
+import GameCard from '../../components/GameCard.astro';
+import { hostGroups, typeLabel } from '../../lib/games';
+import { u } from '../../site';
+
+export function getStaticPaths() {
+  return hostGroups.map((h) => ({ params: { slug: h.slug }, props: { name: h.name } }));
+}
+const { name } = Astro.props as { name: string };
+const group = hostGroups.find((h) => h.name === name)!;
+const list = group.games;
+const types = [...new Set(list.map((g) => g.type).filter(Boolean) as string[])];
+const others = hostGroups.filter((h) => h.name !== name);
+const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `Runs on ${name}`,
+  url: abs(`on/${group.slug}/`),
+  description: `Projects that run on ${name}: decompilations, recompilations, ports and remakes.`,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: list.length,
+    itemListElement: list.map((g, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: g.title,
+      url: abs(`games/${g.slug}/`),
+    })),
+  },
+};
+---
+<Base title={`Runs on ${name}`} description={`Projects that run on ${name}: decompilations, recompilations, ports and remakes.`} jsonLd={jsonLd}>
+  <nav class="small" aria-label="Breadcrumb">
+    <a href={u()}>Browse</a> / <a href={u('on/')}>By device</a> / {name}
+  </nav>
+  <section class="section" id="catalog">
+    <h1 style="font-size:34px">Runs on {name}</h1>
+    <p class="lead">
+      Projects whose own documentation lists {name} as a supported device, including experimental support. A project
+      can appear on several devices, and this is separate from the original game's platform.
+      <a href={u('glossary/')} style="text-decoration:underline">What does host platform mean?</a>
+    </p>
+    {types.length > 1 && (
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button class="chip on" data-filter="all" aria-pressed="true">All</button>
+        {types.map((t) => <button class="chip" data-filter={t} aria-pressed="false">{typeLabel(t)}</button>)}
+      </div>
+    )}
+    <p class="small" id="result-count" aria-live="polite"></p>
+    <div class="grid">{list.map((g) => <GameCard g={g} />)}</div>
+    <nav class="chips" id="pagination" aria-label="Pagination"></nav>
+  </section>
+  {others.length > 0 && (
+    <section class="section">
+      <h2 style="font-size:24px">Other devices</h2>
+      <div class="chips">
+        {others.map((h) => <a class="chip" href={u(`on/${h.slug}/`)}>{h.name}</a>)}
+      </div>
+    </section>
+  )}
+</Base>
+
+<script>
+  import { initPager } from '../../lib/pager';
+
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  let type = 'all';
+
+  const pager = initPager({
+    filter: (card) => type === 'all' || card.dataset.type === type,
+  });
+
+  for (const b of chips) {
+    b.addEventListener('click', () => {
+      type = b.dataset.filter!;
+      for (const x of chips) {
+        x.classList.toggle('on', x === b);
+        x.setAttribute('aria-pressed', String(x === b));
+      }
+      pager.refresh(true);
+    });
+  }
+
+  pager.refresh(false);
+</script>

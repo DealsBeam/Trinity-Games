@@ -38,7 +38,7 @@ GITHUB_TOKEN=$(gh auth token) npm run sync
 - `data/games.json` is the catalog. Only entries with `"approved": true` and no `aliasOf` appear on the site.
 - `original` is the game title used to group projects on the `/original/` pages. Keep it consistent across projects for the same game.
 - The `site` workflow runs at 04:17 UTC daily and on push to `main`. It syncs data, commits changes as `sync-bot`, builds, and deploys to Pages. Manual run: `gh workflow run site`.
-- The sync preserves owner-maintained fields: `title`, `type`, `stage`, `platform`, `original`, `summary`, `buy`, `buyConsole`, `featured`, `approved`, `rejected`, `aliasOf`, `notes`.
+- The sync preserves owner-maintained fields: `title`, `type`, `stage`, `platform`, `original`, `summary`, `buy`, `buyConsole`, `hosts`, `playability`, `requires`, `gameVersion`, `verifiedAt`, `featured`, `approved`, `rejected`, `aliasOf`, `notes`.
 
 ## Review entries (owner only)
 
@@ -77,6 +77,8 @@ git add data/games.json && git commit -m "review" && git push
 
 Edit `data/games.json` by hand. Fields that survive sync:
 `title`, `type` (`recomp` | `port` | `decomp` | `remake`), `stage` (`playable` | `builds-rom`), `platform`, `original`, `summary` (our own words), `buy` (game affiliate link), `buyConsole` (console affiliate link), `featured` (true on one entry), `approved`, `rejected`, `notes`.
+
+Entry metadata (also survives sync): `hosts` (array of Windows, Linux, macOS, Steam Deck, Android, Nintendo Switch (homebrew), PlayStation 5 (jailbroken)), `playability` (`finished` | `playable` | `partial` | `demo` | `builds-only`), `requires` (array of disc, dump, keys, update, bios, patch, none), `gameVersion` (free text), and `verifiedAt` (YYYY-MM-DD). `platform` is the original game's platform; `hosts` is where the project runs. The `/on/` pages are generated from `hosts`, and `src/lib/games.ts` fails the build on unknown values.
 
 ## News
 
