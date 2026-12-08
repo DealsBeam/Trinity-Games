@@ -2,6 +2,12 @@
  {
   "at": "2026-12-08",
   "type": "release",
+  "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+  "tag": "v0.6.0"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
   "repo": "spacestate1/albw-native",
   "tag": "v0.4.1"
  },
