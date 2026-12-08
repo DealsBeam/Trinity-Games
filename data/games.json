@@ -6752,7 +6752,8 @@
   ],
   "firstSeen": "2026-12-04",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "infinitymp/mkwmp-ps5"
  },
  "ancurio/mkxp": {
   "repo": "Ancurio/mkxp",
@@ -12242,7 +12243,9 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "rejected": true,
+  "notes": "Held: below the gate (8 stars, one source)."
  },
  "benjidotsh/littlebigrecomp": {
   "repo": "benjidotsh/LittleBigRecomp",
@@ -27985,7 +27988,8 @@
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "pushbackgames/cat-in-the-hat-mac-port"
  },
  "decachemistbarrier/ivory-studio-space": {
   "repo": "DecaChemistBarrier/ivory-studio-space",
@@ -29672,7 +29676,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "dguillot-gh/phantom-tracks"
  },
  "dguillot-gh/phantom-tracks": {
   "repo": "dguillot-gh/phantom-tracks",
@@ -51971,7 +51976,8 @@
   ],
   "firstSeen": "2026-12-06",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "idevslop/mass-attack-recomp"
  },
  "idevslop/mass-attack-recomp": {
   "repo": "idevslop/mass-attack-recomp",
@@ -70126,7 +70132,8 @@
   ],
   "firstSeen": "2026-12-07",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "lovinitvernon/oras-decomp"
  },
  "lovinitvernon/oras-decomp": {
   "repo": "lovinitvernon/oras-decomp",
@@ -89720,7 +89727,9 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "rejected": true,
+  "notes": "Held: repository is a fork, which the gate excludes. Its 952 asset-like paths would need a full asset review if it ever becomes a non-fork."
  },
  "opencrystalcaves/opencrystalcaves": {
   "repo": "OpenCrystalCaves/OpenCrystalCaves",
@@ -122589,7 +122598,9 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "rejected": true,
+  "notes": "Held: superseded. The README says it merged into Triforce, which is not on GitHub. Project ReLink covers the current Ocarina of Time Switch 2 recompilation."
  },
  "tangosdev/sm64ds-decomp": {
   "repo": "tangosdev/sm64ds-decomp",
@@ -128798,7 +128809,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "broguece/broguece"
  },
  "tmodloader/tmodloader": {
   "repo": "tModLoader/tModLoader",
@@ -133479,7 +133491,8 @@
   ],
   "firstSeen": "2026-12-05",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "tmzvqs/recomps"
  },
  "vgrichina/battlecity": {
   "repo": "vgrichina/battlecity",
@@ -135054,7 +135067,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "verdite-project/verdite1"
  },
  "voicedrew11/verdite2": {
   "repo": "Voicedrew11/verdite2",
@@ -140228,7 +140242,8 @@
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
-  "gone": false
+  "gone": false,
+  "aliasOf": "ctrh-org/cuttherope-dx"
  },
  "yeoldpress/alttp-dx": {
   "repo": "YeOldPress/alttp-dx",
