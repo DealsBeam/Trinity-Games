@@ -3030,8 +3030,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GLSMAC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Sid Meier's Alpha Centauri",
+  "summary": "An open-source OpenGL and SDL2 reimplementation of Sid Meier's Alpha Centauri and Alien Crossfire, with a new graphics engine and a multiplayer lobby. It loads resources from your own copy of the game and adds no original assets.",
+  "buy": "https://www.amazon.com/s?k=Sid+Meier%27s+Alpha+Centauri+PC&tag=indkin-20"
  },
  "aged99oow/metroid": {
   "repo": "aged99oow/metroid",
@@ -4429,8 +4436,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Forza Motorsport 4 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Forza Motorsport 4",
+  "summary": "An experimental static recompilation of Forza Motorsport 4 for Xbox 360, running natively on Windows. It boots, completes races and saves career progress, and requires files from your own disc; no game data or compiled executables are included.",
+  "buy": "https://www.amazon.com/s?k=Forza+Motorsport+4+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "alexbeav/raptor-reclawed": {
   "repo": "Alexbeav/raptor-reclawed",
@@ -8208,8 +8223,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pinyon Shift",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Forza Horizon",
+  "summary": "A playable preview of a static recompilation of the Xbox 360 release of Forza Horizon, running natively on Windows, Linux, Steam Deck and Apple silicon Macs. It builds from your own disc at internal resolutions up to 4K and ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Forza+Horizon+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "arcanum-project/game": {
   "repo": "arcanum-project/game",
@@ -12097,8 +12120,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "BStone",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Blake Stone: Aliens of Gold",
+  "summary": "An unofficial source port of Blake Stone: Aliens of Gold and Planet Strike, with modern platform support, widescreen rendering and optional external textures. It requires the original game data from your own copy and provides none.",
+  "buy": "https://www.amazon.com/s?k=Blake+Stone+Aliens+of+Gold+PC&tag=indkin-20"
  },
  "bibendovsky/ltjs": {
   "repo": "bibendovsky/ltjs",
@@ -14265,8 +14295,15 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Persona 5 Royal Android",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Persona 5 Royal",
+  "summary": "An Android port that runs your own copy of Persona 5 Royal on arm64 devices. It reimplements Switch system services and NVN with Vulkan, reads your game file directly, and includes no game code, assets or keys; development has stopped.",
+  "buy": "https://www.amazon.com/s?k=Persona+5+Royal+PlayStation+4&tag=indkin-20"
  },
  "brandonrobertz/haunted_house_disassembly": {
   "repo": "brandonrobertz/haunted_house_disassembly",
@@ -24866,8 +24903,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Weeping of the Empire",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Tears of the Kingdom",
+  "summary": "A static recompilation of The Legend of Zelda: Tears of the Kingdom (Switch 1.0.0) for Windows, with Vulkan rendering, DLSS and frame rates up to 240. It builds from your own dump, and no game files are included or shared.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Tears+of+the+Kingdom+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "daniel-mccarthy/spps": {
   "repo": "Daniel-McCarthy/SPPS",
@@ -32973,8 +33018,16 @@
    "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SPR Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Splatoon Raiders",
+  "summary": "An early static recompilation of Splatoon Raiders for Nintendo Switch 2, running natively on Windows and Linux with a Vulkan renderer. The title screen, opening, character creator and first zone are playable, and you must supply your own game dump.",
+  "buy": "https://www.amazon.com/s?k=Splatoon+Raiders+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "elifoot98web/elifoot98web": {
   "repo": "elifoot98web/elifoot98web",
@@ -50112,8 +50165,16 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWE '12 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "WWE '12",
+  "summary": "A static recompilation of WWE '12 from Xbox 360 for Windows and Android. It runs the game natively with Vulkan, DirectX 12 or DirectX 11 rendering, supports mods and added arenas, and requires your own copy; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=WWE+12+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "imrburn/wwe2k15-pc": {
   "repo": "iMrBurn/wwe2k15-pc",
@@ -61881,8 +61942,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "UltraTears",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Tears of the Kingdom",
+  "summary": "A static recompilation of The Legend of Zelda: Tears of the Kingdom (Switch 1.4.3) for Windows, Linux and Steam Deck. It builds locally from your own dumped copy, adds FSR 3.1, mods and keyboard and mouse support, and includes no game files or keys.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Tears+of+the+Kingdom+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "kurausukun/mother3": {
   "repo": "Kurausukun/mother3",
@@ -65208,8 +65277,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metroid Prime 4 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Metroid Prime 4: Beyond",
+  "summary": "A native Linux build of Metroid Prime 4: Beyond, packaged as a single AppImage. It recompiles your own dumped Switch copy ahead of time, translates the GPU work to OpenGL 4.6, and contains no Nintendo files, keys or generated C.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+4+Beyond+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "linuxopt/pla-recomp": {
   "repo": "linuxopt/pla-recomp",
@@ -67553,8 +67630,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Heretic2R",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Heretic II",
+  "summary": "A reverse-engineered source port of Heretic II with widescreen support, rendering decoupled from network packets, OGG music and many bug fixes. It requires the original game's data files, which you supply from your own copy, and ships none of them.",
+  "buy": "https://www.amazon.com/s?k=Heretic+II+PC&tag=indkin-20"
  },
  "m0ester/srzgdecomp": {
   "repo": "KidWizardOfTheWeb/SRZGDecomp",
@@ -68766,8 +68850,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Breath of the Wild Android Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Breath of the Wild",
+  "summary": "An Android port of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 to 1.9.0) built by static recompilation. It reimplements Switch services and NVN on Vulkan, runs on arm64 phones, and requires your own game files; none are included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Breath+of+the+Wild+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "mamcjr/lasrecompandroid": {
   "repo": "mamcjr/LASRecompAndroid",
@@ -73112,8 +73204,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fortune's Weave Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Fire Emblem: Fortune's Weave",
+  "summary": "A Windows port of Fire Emblem: Fortune's Weave for Nintendo Switch 2, made by static recompilation. The game's code is translated to C++ and runs on a Vulkan-based runtime; you need your own dumped copy and no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Fire+Emblem+Fortune%27s+Weave+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "metroidret/m1disasm": {
   "repo": "metroidret/m1disasm",
@@ -75772,8 +75872,16 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Gran Turismo 5 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Gran Turismo 5",
+  "summary": "A static recompilation of Gran Turismo 5 for PlayStation 3, running on Windows and Linux. The game's PowerPC and SPU code is translated to C++, and it plays races, licence tests and events at roughly 45 to 58 fps from your own disc.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+5+PlayStation+3&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "morpheus302/ps5_grapnel": {
   "repo": "morpheus302/PS5_Grapnel",
@@ -86616,8 +86724,15 @@
    "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTDU",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Test Drive Unlimited",
+  "summary": "A feature-complete open-source port of Test Drive Unlimited (2006) for Windows, Linux and macOS, with modern rendering fixes and cross-platform support. It requires a legal copy of the game and provides no game assets.",
+  "buy": "https://www.amazon.com/s?k=Test+Drive+Unlimited+PC&tag=indkin-20"
  },
  "openthievius/sly1-decomp": {
   "repo": "OpenThievius/sly1-decomp",
@@ -92844,8 +92959,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Recharged",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Mario Strikers Charged",
+  "summary": "A native port of Mario Strikers Charged for Wii, reconstructed from decompiled code and running on Windows, Linux, macOS and Switch homebrew. It adds online ranked play and tournaments, and requires your own disc image with no game files included.",
+  "buy": "https://www.amazon.com/s?k=Mario+Strikers+Charged+Wii&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "primetimerer/project-grand-tourer-advanced": {
   "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
@@ -94004,8 +94127,15 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Freeserf.net",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "The Settlers",
+  "summary": "An authentic reimplementation of The Settlers I in C#, using the original graphics and music from the DOS or Amiga data files you supply. It adds cross-platform builds for Windows, Linux, macOS and Android.",
+  "buy": "https://www.amazon.com/s?k=The+Settlers+PC&tag=indkin-20"
  },
  "pyroticinsanity/3dsdod": {
   "repo": "pyroticinsanity/3dsdod",
@@ -96505,8 +96635,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Let's Go Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Pokémon: Let's Go, Eevee!",
+  "summary": "A native Windows port of Pokémon: Let's Go, Eevee! and Let's Go, Pikachu! for Switch, built by static recompilation. It translates the game's ARM64 code to C, renders through Vulkan, needs your own extracted game, and is still in development.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Let%27s+Go+Eevee+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "raulzrrs/swsh-recomp": {
   "repo": "raulzrrs/swsh-recomp",
@@ -98664,8 +98802,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Savage Wind Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Breath of the Wild",
+  "summary": "A work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.9.0) for Windows and Linux. It builds from your own dumped copy, adds a launcher and PC display options, and ships no game files, keys or dumping tools.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Breath+of+the+Wild+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "revolutionary-games/thrive": {
   "repo": "Revolutionary-Games/Thrive",
@@ -105293,8 +105439,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SpaceAnimalsRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Star Fox",
+  "summary": "A static recompilation of Star Fox for Nintendo Switch 2 into a native Windows application. The whole game can be finished at 60 fps with sound, subtitles and saving, and it builds from your own dumped copy without game files or keys.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+Nintendo+Switch+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "serg-norseman/norseworld-ragnarok": {
   "repo": "Serg-Norseman/NorseWorld-Ragnarok",
@@ -107738,8 +107892,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Quest VIII Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Dragon Quest VIII: Journey of the Cursed King",
+  "summary": "An experimental recompilation of Dragon Quest VIII: Journey of the Cursed King from PlayStation 2 to Windows, macOS and Linux. It boots, loads saves and reaches field gameplay, and builds from your own disc image with no game data included.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Quest+VIII+PlayStation+2&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "sindufha/devil-may-cry-3-recomp": {
   "repo": "sindufha/Devil-may-cry-3-recomp",
@@ -115051,8 +115213,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Regaliant",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 5",
+  "original": "Demon's Souls (2020)",
+  "summary": "A Windows port of Demon's Souls (2020), Bluepoint's PlayStation 5 remake. It reimplements the console's system libraries, renders through Vulkan and runs your own copy of the game; no game data, game code or keys are included.",
+  "buy": "https://www.amazon.com/s?k=Demon%27s+Souls+PlayStation+5&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+5+console&tag=indkin-20"
  },
  "sulphurs16/tlg-port": {
   "repo": "SulphurS16/TLG-Port",
@@ -124980,8 +125150,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Project Pyrrhus",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Killzone 2",
+  "summary": "An early static recompilation of Killzone 2 from PlayStation 3 to Windows. The intro, menus and first level are playable, and it builds on your PC from your own disc dump and update; no game code, assets or keys are included.",
+  "buy": "https://www.amazon.com/s?k=Killzone+2+PlayStation+3&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "undecuple/qwarks-awakening": {
   "repo": "undecuple/qwarks-awakening",
@@ -125707,8 +125885,15 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "inFAMOUS First Light Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "inFAMOUS First Light",
+  "summary": "An early native port of inFAMOUS First Light from PlayStation 4 to Windows. It reimplements the console's system libraries, renders through Vulkan and plays through the first missions, and it needs your own dumped copy of the game.",
+  "buy": "https://www.amazon.com/s?k=inFAMOUS+First+Light+PlayStation+4&tag=indkin-20"
  },
  "variantxyz/dragon-warrior-3-gbc": {
   "repo": "VariantXYZ/dragon-warrior-3-gbc",
@@ -129462,8 +129647,16 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Xenoblade Chronicles 2 NS2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Xenoblade Chronicles 2",
+  "summary": "A static recompilation of Xenoblade Chronicles 2's Nintendo Switch 2 Edition for Windows, with a native Vulkan renderer. It runs from your own 3.0.1 game dump, includes a launcher and reports 60 Hz gameplay, and ships no game code, assets or keys.",
+  "buy": "https://www.amazon.com/s?k=Xenoblade+Chronicles+2+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "weimingtom/air-galgame-engine": {
   "repo": "weimingtom/air-galgame-engine",
@@ -130142,8 +130335,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dead Rising 2: Case West Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Dead Rising 2: Case West",
+  "summary": "A native port of Dead Rising 2: Case West from Xbox 360, built with XenonRecomp and a Vulkan renderer. The single-player campaign is playable start to finish and online co-op is supported; it requires your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Dead+Rising+2+Case+West+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "wivi514/dead_rising_2_case_zero_xenon_recomp": {
   "repo": "wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp",
@@ -130166,8 +130367,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dead Rising 2: Case Zero Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Dead Rising 2: Case Zero",
+  "summary": "A finished native port of Dead Rising 2: Case Zero from its Xbox 360 release, with a Vulkan renderer and two-player online co-op. Single-player is playable start to finish, and you must supply your own Xbox 360 game package.",
+  "buy": "https://www.amazon.com/s?k=Dead+Rising+2+Case+Zero+Xbox+360&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "wk0t/pbr-pc-port": {
   "repo": "wk0t/pbr-pc-port",
@@ -133762,8 +133971,16 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metroid Dread Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Metroid Dread",
+  "summary": "A static recompilation of Metroid Dread (Switch 2.1.0) for Windows, Linux and Steam Deck. It translates the game to C, adds resolution scaling with TAA and ambient occlusion, and builds from your own dumped copy with no game files included.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Dread+Nintendo+Switch&tag=indkin-20",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "yquake2/ctf": {
   "repo": "yquake2/ctf",
