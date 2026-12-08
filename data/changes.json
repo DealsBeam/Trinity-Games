@@ -2,6 +2,12 @@
  {
   "at": "2026-12-08",
   "type": "release",
+  "repo": "Dittobyte/Recompia",
+  "tag": "v0.24.1"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
   "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
   "tag": "v0.6.0"
  },
