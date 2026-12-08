@@ -1,5 +1,65 @@
 [
  {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "teclilla18/sonic-riders-recomp",
+  "tag": "v0.13.5"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "spacestate1/albw-native",
+  "tag": "v0.4.0"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.3.3"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "PaulCombal/mw2-recompiled",
+  "tag": "v0.9.6"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "nsmbu-recomp/nsmbu-recomp",
+  "tag": "v0.13.0"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "mstan/SonicTheHedgehog2Recomp",
+  "tag": "v1.2.9"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "mr-finster/vf2-recomp",
+  "tag": "v0.1.26"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "morerokk/MHGURecomp",
+  "tag": "0.21.8"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "gamboozino/ng2recomp",
+  "tag": "v0.9.9"
+ },
+ {
+  "at": "2026-12-08",
+  "type": "release",
+  "repo": "Buyukcaglar/NFS3",
+  "tag": "v1.3.1"
+ },
+ {
   "at": "2026-12-07",
   "type": "release",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
