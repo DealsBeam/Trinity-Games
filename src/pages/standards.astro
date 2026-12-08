@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { u, issueUrl } from '../site';
+---
+<Base title="How we verify projects" description="The gate, evidence and asset checks behind every Trinity Games entry, and what curated and listed mean.">
+  <article class="prose">
+    <h1 style="font-size:34px">How we verify projects</h1>
+    <p>Trinity Games indexes projects that let you play a game you own natively. We link to each project's own repository. We never host games, ROMs, patches or downloads.</p>
+
+    <h2>What we list</h2>
+    <p>Only game projects: decompilations, recompilations, source ports and engine remakes. We leave out tools, emulators, launchers, compatibility layers, mods and original games. A project has to deliver an existing game, not just an engine, a framework or a demo.</p>
+
+    <h2>The gate</h2>
+    <p>A candidate enters review when it has 100 or more GitHub stars, or 25 or more stars with at least two independent sources, and it has been active recently. Stars are only a filter. They are not a quality score, and a popular project can still be unplayable or incomplete.</p>
+
+    <h2>What the owner checks</h2>
+    <ul>
+      <li>The project delivers a real game, and the original title is recorded.</li>
+      <li>The project's README or release notes show that it builds and, where claimed, plays.</li>
+      <li>The repository does not ship game files, extracted assets, keys or leaked material. We scan file paths and read license and notice files, and we inspect anything that looks risky before approving.</li>
+      <li>The license, latest release and activity are recorded as GitHub reports them.</li>
+      <li>The project is not a tool, emulator, launcher, compatibility layer, mod or original game.</li>
+    </ul>
+    <p>We do not run every build ourselves, and we cannot promise a project works on every machine. The project's own documentation is the source for setup and supported versions.</p>
+
+    <h2>Curated and listed</h2>
+    <p>Every published entry is approved by the owner. Today every entry is <b>curated</b>: it received the full check above. As the catalog grows, we may publish <b>listed</b> entries that meet the gate but receive a lighter check. None are published yet. If that changes, listed entries will be marked and the About page will say so. We will not claim that every entry was hand-reviewed once listed entries exist.</p>
+
+    <h2>Freshness</h2>
+    <p>Stars, releases, licenses, last activity and descriptions refresh daily from GitHub. Our titles, types, platforms, original titles and summaries are maintained by the owner and survive the sync. Each published entry was approved from a batch manifest.</p>
+
+    <h2>What we never do</h2>
+    <ul>
+      <li>Host or link game files, ROMs, keys, firmware or downloads.</li>
+      <li>List projects built from leaked material.</li>
+      <li>Add trackers, analytics, cookies or third-party runtime requests.</li>
+    </ul>
+
+    <h2>Corrections and takedowns</h2>
+    <p>Use the GitHub forms to <a href={issueUrl('submit-project')}>submit a project</a>, <a href={issueUrl('wrong-data')}>report wrong data</a>, <a href={issueUrl('asset-concern')}>report an asset concern</a> or <a href={u('takedown/')}>request a takedown</a>. We read every report.</p>
+
+    <h2>Limitations</h2>
+    <ul>
+      <li>Stars measure attention, not quality.</li>
+      <li>A working project can break after a game or tool update.</li>
+      <li>Platform means the original game's platform, not the machine you run the project on.</li>
+      <li>Summaries are our own words and can simplify the project's own claims.</li>
+    </ul>
+    <p>See the <a href={u('glossary/')}>glossary</a> for the terms used here, or <a href={u('about/')}>read about the project</a>.</p>
+  </article>
+</Base>

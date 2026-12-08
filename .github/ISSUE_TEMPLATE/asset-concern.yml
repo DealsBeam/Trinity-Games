@@ -1,0 +1,23 @@
+name: Asset concern
+description: A listed project appears to include game files or copyrighted assets
+labels: [asset-review]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you find?
+      description: File paths, a screenshot or a short description of the game files or assets.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence link (optional)
+      description: A link to the file or commit you are referring to.

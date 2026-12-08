@@ -27,8 +27,28 @@ const rows: [string, string | null][] = [
   ['Last activity', fmt(g.pushedAt)],
 ];
 const text = g.summary ?? g.description ?? '';
+const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareSourceCode',
+    name: g.title,
+    description: text || undefined,
+    url: abs(`games/${g.slug}/`),
+    codeRepository: g.url,
+    about: g.original ? { '@type': 'VideoGame', name: g.original } : undefined,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Browse', item: abs('') },
+      { '@type': 'ListItem', position: 2, name: g.title },
+    ],
+  },
+];
 ---
-<Base title={g.title} description={text || undefined}>
+<Base title={g.title} description={text || undefined} jsonLd={jsonLd}>
   <p class="notice">We link to projects and never host games or downloads. You need your own copy of the original game.</p>
   <nav class="small" aria-label="Breadcrumb"><a href={u()} style="text-decoration:underline">Browse</a> / {g.title}</nav>
   <div class="detail">

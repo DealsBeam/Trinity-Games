@@ -1,6 +1,7 @@
 export type PagerOptions = {
   pageSize?: number;
   filter?: (card: HTMLElement) => boolean;
+  sort?: (a: HTMLElement, b: HTMLElement) => number;
 };
 
 export type Pager = {
@@ -12,7 +13,7 @@ const DEFAULT_PAGE_SIZE = 48;
 
 // Cards stay in the HTML so crawlers and no-JS visitors see the full catalog.
 // This module only decides which cards are visible on the current page.
-export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter }: PagerOptions = {}): Pager {
+export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter, sort }: PagerOptions = {}): Pager {
   const cards = [...document.querySelectorAll<HTMLElement>('.card[data-search]')];
   const pager = document.getElementById('pagination');
   const count = document.getElementById('result-count');
@@ -81,6 +82,11 @@ export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter }: PagerOptions
     const start = (page - 1) * pageSize;
     const end = Math.min(start + pageSize, filtered.length);
 
+    // Keep the DOM in display order so sorting reorders what the reader sees,
+    // not only which cards make it onto the page.
+    const parent = cards[0]?.parentElement;
+    if (parent) for (const card of filtered) parent.appendChild(card);
+
     for (const card of cards) card.hidden = true;
     for (const card of filtered.slice(start, end)) card.hidden = false;
 
@@ -117,6 +123,7 @@ export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter }: PagerOptions
   const refresh = (reset = false) => {
     if (reset) page = 1;
     filtered = cards.filter((card) => !filter || filter(card));
+    if (sort) filtered.sort(sort);
     render();
     writeUrl('replace');
   };

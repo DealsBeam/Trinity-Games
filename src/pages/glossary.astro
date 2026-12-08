@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import { u } from '../site';
+---
+<Base title="Glossary" description="What decompilation, recompilation, source port, remake, original platform and host platform mean on Trinity Games.">
+  <article class="prose">
+    <h1 style="font-size:34px">Glossary</h1>
+    <p>The terms we use across the catalog. For how projects are chosen, see <a href={u('standards/')}>how we verify projects</a>.</p>
+
+    <h2>Decompilation (decomp)</h2>
+    <p>Reconstructing a game's source code from its compiled program, usually so the result can be rebuilt into the original ROM or studied and modified. A decomp is not always playable on its own.</p>
+
+    <h2>Static recompilation (recomp)</h2>
+    <p>Translating a game's original machine code into native code ahead of time, so the game runs directly on your CPU instead of being interpreted by an emulator. The project usually provides a runtime for the console's services and graphics API.</p>
+
+    <h2>Source port</h2>
+    <p>A native version of a game that loads data from your copy of the original. Some are rebuilt from decompiled code, and some reimplement the engine from scratch.</p>
+
+    <h2>Engine remake</h2>
+    <p>A new implementation of a game's engine, often with modern rendering, controls and platform support. It may reuse the original data or replace parts of it.</p>
+
+    <h2>Original platform</h2>
+    <p>The console or computer the original game shipped on. This is what the Platform field and the platform pages show.</p>
+
+    <h2>Host platform</h2>
+    <p>The machine you run a project on, such as Windows, Linux, Steam Deck, macOS or Android. It is different from the original platform, and each project's own documentation lists what it supports.</p>
+
+    <h2>Stage</h2>
+    <p><b>Playable</b> means the project produces a game you can play, even if it is early or incomplete. <b>Builds a ROM</b> means it produces a ROM but is not presented as a native playable build.</p>
+
+    <h2>Bring your own game</h2>
+    <p>The project ships no game data. You need your own copy of the original game, and sometimes a dump of it, to build or run the project. We never provide game files, keys or dumping tools.</p>
+
+    <h2>Dump and ROM</h2>
+    <p>A dump is a copy of data taken from a game you own; a ROM is a game image file. Trinity Games links to projects, not to dumps or ROMs, and we do not explain how to obtain them.</p>
+
+    <h2>Canonical repository and alias</h2>
+    <p>When the same project appears under more than one repository, we keep one canonical entry and mark the others as aliases. Aliases do not get their own pages.</p>
+
+    <h2>Asset check</h2>
+    <p>Our review of a repository for bundled game files, extracted textures, audio or other copyrighted assets. A project that ships them is not listed.</p>
+
+    <h2>Affiliate link</h2>
+    <p>A link to a store that pays us a small commission if you buy something, at no extra cost to you. Buy links are marked as sponsored and never change which projects we list.</p>
+  </article>
+</Base>

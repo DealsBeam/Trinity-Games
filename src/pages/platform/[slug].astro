@@ -1,7 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
-import { games, platforms, typeLabel } from '../../lib/games';
+import { games, platforms, typeLabel, slugify } from '../../lib/games';
+import { u } from '../../site';
 
 export function getStaticPaths() {
   return platforms.map((p) => ({ params: { slug: p.slug }, props: { name: p.name } }));
@@ -9,8 +10,26 @@ export function getStaticPaths() {
 const { name } = Astro.props as { name: string };
 const list = games.filter((g) => g.platform === name);
 const types = [...new Set(list.map((g) => g.type).filter(Boolean) as string[])];
+const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: `${name} projects`,
+  url: abs(`platform/${slugify(name)}/`),
+  description: `Decompilations, recompilations and ports for ${name}.`,
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: list.length,
+    itemListElement: list.map((g, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: g.title,
+      url: abs(`games/${g.slug}/`),
+    })),
+  },
+};
 ---
-<Base title={name} description={`Decompilations, recompilations and ports for ${name}.`}>
+<Base title={name} description={`Decompilations, recompilations and ports for ${name}.`} jsonLd={jsonLd}>
   <section class="section" id="catalog">
     <h1 style="font-size:34px">{name}</h1>
     {types.length > 1 && (

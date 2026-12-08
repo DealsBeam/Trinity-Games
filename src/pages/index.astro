@@ -2,15 +2,34 @@
 import Base from '../layouts/Base.astro';
 import GameCard from '../components/GameCard.astro';
 import { getCollection } from 'astro:content';
-import { games, typeLabel, stageLabel, initials, color, fmt, recentChanges } from '../lib/games';
-import { u } from '../site';
+import { games, platforms, typeLabel, stageLabel, initials, color, fmt, recentChanges } from '../lib/games';
+import { u, SITE } from '../site';
 
 const featured = games.find((g) => g.featured) ?? games[0];
 const types = [...new Set(games.map((g) => g.type).filter(Boolean) as string[])];
 const news = (await getCollection('news')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0, 3);
 const releases = recentChanges(6);
+const platformOptions = platforms.map((p) => ({ ...p, count: games.filter((g) => g.platform === p.name).length }));
+const stageOptions = [...new Set(games.map((g) => g.stage).filter(Boolean) as string[])].map((s) => ({
+  value: s,
+  label: stageLabel(s) ?? s,
+  count: games.filter((g) => g.stage === s).length,
+}));
+const homeUrl = new URL(u(), Astro.site ?? Astro.url).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE.name,
+  url: homeUrl,
+  description: SITE.description,
+  potentialAction: {
+    '@type': 'SearchAction',
+    target: { '@type': 'EntryPoint', urlTemplate: `${homeUrl}?q={search_term_string}` },
+    'query-input': 'required name=search_term_string',
+  },
+};
 ---
-<Base>
+<Base jsonLd={jsonLd}>
   <p class="notice">We link to projects and never host games or downloads. You need your own copy of any original game.</p>
 
   {featured && (
@@ -39,6 +58,35 @@ const releases = recentChanges(6);
         {types.map((t) => <button class="chip" data-filter={t} aria-pressed="false">{typeLabel(t)}</button>)}
       </div>
     )}
+    <div class="filters" role="group" aria-label="Filter projects">
+      {platformOptions.length > 1 && (
+        <div class="field">
+          <label for="f-platform">Original platform</label>
+          <select id="f-platform">
+            <option value="">All platforms</option>
+            {platformOptions.map((p) => <option value={p.slug}>{p.name} ({p.count})</option>)}
+          </select>
+        </div>
+      )}
+      {stageOptions.length > 1 && (
+        <div class="field">
+          <label for="f-stage">Status</label>
+          <select id="f-stage">
+            <option value="">Any status</option>
+            {stageOptions.map((s) => <option value={s.value}>{s.label} ({s.count})</option>)}
+          </select>
+        </div>
+      )}
+      <div class="field">
+        <label for="f-sort">Sort</label>
+        <select id="f-sort">
+          <option value="stars">Most stars</option>
+          <option value="updated">Recently updated</option>
+          <option value="title">A–Z</option>
+        </select>
+      </div>
+      <button class="chip" type="button" id="clear-filters">Clear filters</button>
+    </div>
     <p class="small" id="result-count" aria-live="polite"></p>
     {games.length === 0 && <p class="notice">The catalog is being built. Check back soon.</p>}
     <div class="grid">{games.map((g) => <GameCard g={g} />)}</div>
@@ -81,33 +129,112 @@ const releases = recentChanges(6);
 
   const q = document.querySelector<HTMLInputElement>('input[name=q]')!;
   const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
+  const platformSel = document.querySelector<HTMLSelectElement>('#f-platform');
+  const stageSel = document.querySelector<HTMLSelectElement>('#f-stage');
+  const sortSel = document.querySelector<HTMLSelectElement>('#f-sort');
+  const clearBtn = document.querySelector<HTMLButtonElement>('#clear-filters');
+
   let type = 'all';
+  let platform = '';
+  let stage = '';
+  let sortMode = 'stars';
+
+  const setChips = () => {
+    for (const b of chips) {
+      const on = b.dataset.filter === type;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-pressed', String(on));
+    }
+  };
+
+  const readUi = () => {
+    const p = new URLSearchParams(location.search);
+    q.value = p.get('q') ?? '';
+    const t = p.get('type') ?? 'all';
+    type = chips.some((c) => c.dataset.filter === t) ? t : 'all';
+    if (platformSel) {
+      platformSel.value = p.get('platform') ?? '';
+      platform = platformSel.value;
+    }
+    if (stageSel) {
+      stageSel.value = p.get('stage') ?? '';
+      stage = stageSel.value;
+    }
+    if (sortSel) {
+      const s = p.get('sort') ?? 'stars';
+      sortMode = ['stars', 'updated', 'title'].includes(s) ? s : 'stars';
+      sortSel.value = sortMode;
+    }
+    setChips();
+  };
+
+  const syncUrl = () => {
+    const url = new URL(location.href);
+    const set = (k: string, v: string) => (v ? url.searchParams.set(k, v) : url.searchParams.delete(k));
+    set('q', q.value.trim());
+    set('type', type === 'all' ? '' : type);
+    set('platform', platform);
+    set('stage', stage);
+    set('sort', sortMode === 'stars' ? '' : sortMode);
+    history.replaceState(history.state, '', url);
+  };
+
+  const bySort = (a: HTMLElement, b: HTMLElement) => {
+    if (sortMode === 'updated') {
+      return (b.dataset.updated ?? '').localeCompare(a.dataset.updated ?? '') || Number(b.dataset.stars) - Number(a.dataset.stars);
+    }
+    if (sortMode === 'title') return (a.dataset.title ?? '').localeCompare(b.dataset.title ?? '');
+    return Number(b.dataset.stars) - Number(a.dataset.stars);
+  };
 
   const pager = initPager({
     filter: (card) => {
       const term = q.value.trim().toLowerCase();
       return (
         (type === 'all' || card.dataset.type === type) &&
+        (!platform || card.dataset.platform === platform) &&
+        (!stage || card.dataset.stage === stage) &&
         (!term || card.dataset.search!.includes(term))
       );
     },
+    sort: bySort,
   });
 
-  const apply = (reset = false) => pager.refresh(reset);
+  const apply = (reset = true) => {
+    syncUrl();
+    pager.refresh(reset);
+  };
 
   for (const b of chips) {
     b.addEventListener('click', () => {
       type = b.dataset.filter!;
-      for (const x of chips) {
-        x.classList.toggle('on', x === b);
-        x.setAttribute('aria-pressed', String(x === b));
-      }
-      apply(true);
+      setChips();
+      apply();
     });
   }
+  platformSel?.addEventListener('change', () => { platform = platformSel.value; apply(); });
+  stageSel?.addEventListener('change', () => { stage = stageSel.value; apply(); });
+  sortSel?.addEventListener('change', () => { sortMode = sortSel.value; apply(); });
+  clearBtn?.addEventListener('click', () => {
+    q.value = '';
+    type = 'all';
+    platform = '';
+    stage = '';
+    sortMode = 'stars';
+    if (platformSel) platformSel.value = '';
+    if (stageSel) stageSel.value = '';
+    if (sortSel) sortSel.value = 'stars';
+    setChips();
+    apply();
+  });
+  q.addEventListener('input', () => apply());
+  q.form?.addEventListener('submit', (e) => { e.preventDefault(); apply(); });
 
-  q.addEventListener('input', () => apply(true));
-  q.form?.addEventListener('submit', (e) => { e.preventDefault(); apply(true); });
-  q.value = new URLSearchParams(location.search).get('q') ?? '';
-  apply(false);
+  addEventListener('popstate', () => {
+    readUi();
+    pager.refresh(false);
+  });
+
+  readUi();
+  pager.refresh(false);
 </script>

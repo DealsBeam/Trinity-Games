@@ -3,11 +3,12 @@ import '../styles/global.css';
 import { SITE, u, issueUrl } from '../site';
 import { platforms } from '../lib/games';
 
-interface Props { title?: string; description?: string; }
-const { title, description = SITE.description } = Astro.props;
+interface Props { title?: string; description?: string; jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>; }
+const { title, description = SITE.description, jsonLd } = Astro.props;
 const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
+const ld = jsonLd ?? { '@context': 'https://schema.org', '@type': 'WebPage', name: full, description, url: canonical };
 const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 'page' : undefined;
 ---
 <!doctype html>
@@ -26,6 +27,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
     <meta name="generator" content={Astro.generator} />
+    <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
   </head>
   <body>
     <div class="shell">
@@ -47,6 +49,8 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
           <span class="lbl">Community</span>
           <a href={issueUrl('submit-project')} target="_blank" rel="noopener">Submit a project</a>
           <a href={u('about/')} aria-current={here('about/')}>About</a>
+          <a href={u('standards/')} aria-current={here('standards/')}>How we verify</a>
+          <a href={u('glossary/')} aria-current={here('glossary/')}>Glossary</a>
           <a href={u('takedown/')} aria-current={here('takedown/')}>Takedown requests</a>
           <a href={u('rss.xml')}>RSS feed</a>
         </nav>
@@ -64,6 +68,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
           <footer class="foot">
             We link to projects and never host games, ROMs or downloads. You need your own copy of any original game.
             Some links to buy original games may be affiliate links. <a href={u('about/')}>About</a> ·
+            <a href={u('standards/')}>How we verify</a> · <a href={u('glossary/')}>Glossary</a> ·
             <a href={u('privacy/')}>Privacy</a> · <a href={u('takedown/')}>Takedown requests</a>
           </footer>
         </div>
