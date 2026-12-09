@@ -2,6 +2,12 @@
  {
   "at": "2026-12-09",
   "type": "release",
+  "repo": "mattkuhnQAAI/sfiii-native",
+  "tag": "v0.9.3"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
   "repo": "AjncSystem/ShadowOfTheColossus-PC",
   "tag": "v0.80"
  },
