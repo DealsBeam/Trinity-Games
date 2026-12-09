@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../site';
+---
+<Base title="Data API" description="The Trinity Games catalog as a static JSON export: endpoint, fields and limits.">
+  <article class="prose">
+    <h1 style="font-size:34px">Data API</h1>
+    <p>The published catalog is available as a static JSON file. It is generated with the site, so it refreshes whenever the site deploys.</p>
+
+    <h2>Endpoint</h2>
+    <p><a href={u('api/v1/games.json')}><code>GET /api/v1/games.json</code></a></p>
+    <p>The response has <code>version</code>, <code>site</code>, <code>count</code> and a <code>games</code> array sorted by title. There is no key, no account and no rate limit.</p>
+
+    <h2>Fields</h2>
+    <ul>
+      <li><code>repo</code>, <code>url</code>: the project's GitHub repository and link.</li>
+      <li><code>title</code>, <code>type</code>, <code>stage</code>: the entry's name and project type.</li>
+      <li><code>platform</code>: the original game's platform. <code>hosts</code>: devices the project runs on.</li>
+      <li><code>original</code>: the game the project covers, used for grouping.</li>
+      <li><code>summary</code>: our own words about the project.</li>
+      <li><code>playability</code>, <code>requires</code>, <code>gameVersion</code>, <code>verifiedAt</code>: the decision metadata.</li>
+      <li><code>stars</code>, <code>license</code>, <code>release</code>, <code>pushedAt</code>: GitHub facts, refreshed daily.</li>
+      <li><code>page</code>, <code>originalPage</code>: the catalog pages for the project and its game.</li>
+    </ul>
+
+    <h2>What is not included</h2>
+    <p>No game files, ROMs, keys, downloads or buy links. No unapproved repositories, rejected entries or internal review notes.</p>
+
+    <h2>Corrections and reuse</h2>
+    <p>If an entry is wrong, use the GitHub forms from the <a href={u('about/')}>About page</a>. For reuse terms, open an issue in the repository. To request removal, use the <a href={u('takedown/')}>takedown page</a>.</p>
+  </article>
+</Base>
