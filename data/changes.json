@@ -1,5 +1,23 @@
 [
  {
+  "at": "2026-12-09",
+  "type": "release",
+  "repo": "wszqkzqk/PvZ-Portable",
+  "tag": "0.3.1"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
+  "repo": "playopenz/OpenZ",
+  "tag": "v1.6"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
+  "repo": "eliasm4r/AgeOfCalamityRecomp",
+  "tag": "v0.5.11-alpha"
+ },
+ {
   "at": "2026-12-08",
   "type": "release",
   "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
