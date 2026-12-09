@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
+import { getCollection, render } from 'astro:content';
 import { originals, typeLabel, stageLabel, playabilityLabel, fmt, type OriginalGroup } from '../../lib/games';
 import { u } from '../../site';
 
@@ -8,6 +9,8 @@ export function getStaticPaths() {
   return originals.map((o) => ({ params: { slug: o.slug }, props: { o } }));
 }
 const { o } = Astro.props as { o: OriginalGroup };
+const guide = (await getCollection('guides')).find((g) => g.id === o.slug);
+const Guide = guide ? (await render(guide)).Content : null;
 const platforms = [...new Set(o.games.map((g) => g.platform).filter(Boolean) as string[])];
 const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
 const buySource = [...o.games].sort((a, b) => b.stars - a.stars).find((g) => g.buy);
@@ -57,6 +60,14 @@ const jsonLd = [
       {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
     </div>
   </div>
+  {Guide && (
+    <section class="section">
+      <article class="prose" style="max-width:none">
+        <Guide />
+        {guide?.data.updated && <p class="small">Guide updated {fmt(guide.data.updated.toISOString())}.</p>}
+      </article>
+    </section>
+  )}
   {buySource && (
     <div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between">
       <div>

@@ -7,4 +7,9 @@ const news = defineCollection({
   schema: z.object({ title: z.string(), date: z.coerce.date(), summary: z.string() }),
 });
 
-export const collections = { news };
+const guides = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/guides' }),
+  schema: z.object({ updated: z.coerce.date().optional() }),
+});
+
+export const collections = { news, guides };
