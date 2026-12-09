@@ -2,6 +2,24 @@
  {
   "at": "2026-12-09",
   "type": "release",
+  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+  "tag": "v0.5.8"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
+  "repo": "kvse/dsr-native",
+  "tag": "v0.7.0"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
+  "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
+  "tag": "v0.8.4"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
   "repo": "mattkuhnQAAI/sfiii-native",
   "tag": "v0.9.3"
  },
