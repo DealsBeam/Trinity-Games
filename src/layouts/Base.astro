@@ -16,6 +16,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0E1116" />
     <title>{full}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -30,6 +31,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
     <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="shell">
       <aside class="side">
         <a class="logo" href={u()}><i></i><b>{SITE.name}</b></a>
@@ -56,7 +58,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
           <a href={u('rss.xml')}>RSS feed</a>
         </nav>
       </aside>
-      <main class="main">
+      <main class="main" id="main-content" tabindex="-1">
         <div class="wrap">
           <div class="topbar">
             <form class="search" role="search" action={u()} method="get">

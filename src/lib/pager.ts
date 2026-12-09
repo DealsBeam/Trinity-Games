@@ -55,7 +55,8 @@ export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter, sort }: PagerO
     page = target;
     render();
     writeUrl('push');
-    catalog?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const reduceMotion = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    catalog?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
   };
 
   const addButton = (
