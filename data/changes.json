@@ -2,6 +2,12 @@
  {
   "at": "2026-12-09",
   "type": "release",
+  "repo": "BytesNRust/spirited-drive",
+  "tag": "v0.16.1"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
   "repo": "YuutaTsubasa/Free-Riders-Recompiled",
   "tag": "v0.10.79"
  },
