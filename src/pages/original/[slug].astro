@@ -60,25 +60,6 @@ const jsonLd = [
       {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
     </div>
   </div>
-  {Guide && (
-    <section class="section">
-      <article class="prose" style="max-width:none">
-        <Guide />
-        {guide?.data.updated && <p class="small">Guide updated {fmt(guide.data.updated.toISOString())}.</p>}
-      </article>
-    </section>
-  )}
-  {buySource && (
-    <div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between">
-      <div>
-        <h2 style="font-size:18px">Need the original?</h2>
-        <p class="small" style="margin-top:4px">
-          Buy {o.name}{buySource.platform ? ` for ${buySource.platform}` : ''}. Affiliate link: we may earn a commission at no cost to you.
-        </p>
-      </div>
-      <a class="btn" href={buySource.buy} target="_blank" rel="sponsored nofollow noopener">Buy the original game ↗</a>
-    </div>
-  )}
   {o.games.length > 1 && (
     <section class="section">
       <h2 style="font-size:24px">Compare projects</h2>
@@ -114,6 +95,25 @@ const jsonLd = [
         </table>
       </div>
     </section>
+  )}
+  {Guide && (
+    <section class="section">
+      <article class="prose" style="max-width:none">
+        <Guide />
+        {guide?.data.updated && <p class="small">Guide updated {fmt(guide.data.updated.toISOString())}.</p>}
+      </article>
+    </section>
+  )}
+  {buySource && (
+    <div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+      <div>
+        <h2 style="font-size:18px">Need the original?</h2>
+        <p class="small" style="margin-top:4px">
+          Buy {o.name}{buySource.platform ? ` for ${buySource.platform}` : ''}. Affiliate link: we may earn a commission at no cost to you.
+        </p>
+      </div>
+      <a class="btn" href={buySource.buy} target="_blank" rel="sponsored nofollow noopener">Buy the original game ↗</a>
+    </div>
   )}
   <div class="grid">{o.games.map((g) => <GameCard g={g} />)}</div>
   <p class="small"><a href={u('original/')}>← All games</a></p>
