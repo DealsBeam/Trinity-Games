@@ -2,6 +2,12 @@
  {
   "at": "2026-12-09",
   "type": "release",
+  "repo": "mstan/SuperMarioWorldRecomp",
+  "tag": "v0.15.15"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
   "repo": "wszqkzqk/PvZ-Portable",
   "tag": "0.3.1"
  },
