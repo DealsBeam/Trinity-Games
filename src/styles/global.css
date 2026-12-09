@@ -83,7 +83,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;bac
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text2);font-size:11px;font-weight:500;padding:2px 8px}
 .tag.ok{background:transparent;border-color:var(--line2);color:var(--text2)}
-.card-meta{font-size:13px;color:var(--text2);margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-meta{font-size:13px;color:var(--text2);margin-top:8px}
 .card-meta-title{color:var(--muted)}
 .meta-label{color:var(--muted)}
 
@@ -122,9 +122,9 @@ a.panel:hover{border-color:var(--line2)}
 @media (max-width:860px){
   .shell{flex-direction:column}
   .side{width:auto;border-right:0;border-bottom:1px solid var(--line);padding:16px;gap:12px}
-  .side .nav{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
-  .side .nav::-webkit-scrollbar{display:none}
-  .side .nav a,.side .lbl{flex:none}
+  .side .nav-main{flex-direction:row;flex-wrap:wrap;overflow:visible}
+  .nav-platforms,.nav-community{display:none}
+  .search{flex-basis:100%}
   .main{padding:20px}
   .hero{padding:20px}
   .hero h1,.detail h1{font-size:28px}

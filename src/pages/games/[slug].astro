@@ -68,34 +68,32 @@ const jsonLd = [
       <div>
         <h2 style="font-size:22px;margin-bottom:8px">Details</h2>
         {rows.filter(([, v]) => v).map(([k, v]) => <div class="row"><b>{k}</b><span>{v}</span></div>)}
-        <div class="row">
-          <b>Runs on</b>
-          <span>
-            {g.hosts?.length
-              ? g.hosts.map((h, i) => (
-                  <span>{i > 0 ? ', ' : ''}<a href={u(`on/${slugify(h)}/`)} style="text-decoration:underline">{h}</a></span>
-                ))
-              : 'Not recorded'}
-          </span>
-        </div>
         {g.original && (
           <div class="row"><b>Browse by game</b><span><a href={u(`original/${gameSlug(g.original)}/`)} style="text-decoration:underline">All projects for {g.original}</a></span></div>
         )}
         <div class="row"><b>Source</b><span><a href={g.url} target="_blank" rel="noopener" style="text-decoration:underline">{g.repo}</a></span></div>
-      </div>
-      <div>
-        <h2 style="font-size:22px;margin-bottom:8px">What you need</h2>
-        <ul class="lead" style="margin:0;padding-left:20px;font-size:15px;line-height:1.8">
-          <li>Your own copy of the original game</li>
-          {(g.requires ?? []).map((r) => <li>{requirementLabel(r)}</li>)}
-          <li>The project's own instructions: see its page for supported versions and setup</li>
-        </ul>
       </div>
     </section>
     <aside class="right">
       <div class="panel mark-panel"><span class="mark mark-lg" aria-hidden="true">{initials(g.title)}</span><span class="small">{g.repo}</span></div>
       <a class="btn primary" href={g.url} target="_blank" rel="noopener">View project on GitHub ↗</a>
       <span class="small">Opens the project's own page. Nothing is hosted here.</span>
+      <div class="panel" style="display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-size:17px">Runs on</h3>
+        <p style="font-size:14px;color:var(--text2)">
+          {g.hosts?.length
+            ? g.hosts.map((h, i) => (
+                <span>{i > 0 ? ', ' : ''}<a href={u(`on/${slugify(h)}/`)} style="text-decoration:underline">{h}</a></span>
+              ))
+            : 'Not recorded'}
+        </p>
+        <h3 style="font-size:17px;margin-top:6px">What you need</h3>
+        <ul class="lead" style="margin:0;padding-left:20px;font-size:14px;line-height:1.7">
+          <li>Your own copy of the original game</li>
+          {(g.requires ?? []).map((r) => <li>{requirementLabel(r)}</li>)}
+          <li>The project's own instructions: see its page for supported versions and setup</li>
+        </ul>
+      </div>
       {(g.buy || g.buyConsole) && (
         <div class="panel" style="display:flex;flex-direction:column;gap:10px">
           <h3 style="font-size:17px">Need the original?</h3>

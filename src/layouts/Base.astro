@@ -35,7 +35,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
     <div class="shell">
       <aside class="side">
         <a class="logo" href={u()}><i></i><b>{SITE.name}</b></a>
-        <nav class="nav" aria-label="Browse">
+        <nav class="nav nav-main" aria-label="Browse">
           <a href={u()} aria-current={here('')}>Browse all</a>
           <a href={u('original/')} aria-current={here('original/')}>By game</a>
           <a href={u('on/')} aria-current={here('on/')}>By device</a>
@@ -43,12 +43,12 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
           <a href={u('news/')} aria-current={here('news/')}>News</a>
         </nav>
         {platforms.length > 0 && (
-          <nav class="nav" aria-label="Platforms">
+          <nav class="nav nav-platforms" aria-label="Platforms">
             <span class="lbl">Platforms</span>
             {platforms.map((p) => <a href={u(`platform/${p.slug}/`)} aria-current={here(`platform/${p.slug}/`)}>{p.name}</a>)}
           </nav>
         )}
-        <nav class="nav" aria-label="Community">
+        <nav class="nav nav-community" aria-label="Community">
           <span class="lbl">Community</span>
           <a href={issueUrl('submit-project')} target="_blank" rel="noopener">Submit a project</a>
           <a href={u('about/')} aria-current={here('about/')}>About</a>
