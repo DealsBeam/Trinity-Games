@@ -52,9 +52,14 @@ export function initPager({ pageSize = DEFAULT_PAGE_SIZE, filter, sort }: PagerO
 
   const go = (target: number) => {
     if (target < 1 || target > totalPages || target === page) return;
+    const forward = target > page;
     page = target;
     render();
     writeUrl('push');
+    // Pagination buttons are recreated on render; restoring focus keeps
+    // keyboard users from being dropped back to the top of the document.
+    const buttons = pager ? [...pager.querySelectorAll<HTMLButtonElement>('button:not([disabled])')] : [];
+    (forward ? buttons[buttons.length - 1] : buttons[0])?.focus({ preventScroll: true });
     const reduceMotion = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
     catalog?.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
   };
