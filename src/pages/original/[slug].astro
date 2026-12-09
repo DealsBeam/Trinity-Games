@@ -10,6 +10,7 @@ export function getStaticPaths() {
 const { o } = Astro.props as { o: OriginalGroup };
 const platforms = [...new Set(o.games.map((g) => g.platform).filter(Boolean) as string[])];
 const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
+const buySource = [...o.games].sort((a, b) => b.stars - a.stars).find((g) => g.buy);
 const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
 const pageUrl = abs(`original/${o.slug}/`);
 const jsonLd = [
@@ -56,6 +57,17 @@ const jsonLd = [
       {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
     </div>
   </div>
+  {buySource && (
+    <div class="panel" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+      <div>
+        <h2 style="font-size:18px">Need the original?</h2>
+        <p class="small" style="margin-top:4px">
+          Buy {o.name}{buySource.platform ? ` for ${buySource.platform}` : ''}. Affiliate link: we may earn a commission at no cost to you.
+        </p>
+      </div>
+      <a class="btn" href={buySource.buy} target="_blank" rel="sponsored nofollow noopener">Buy the original game ↗</a>
+    </div>
+  )}
   {o.games.length > 1 && (
     <section class="section">
       <h2 style="font-size:24px">Compare projects</h2>
