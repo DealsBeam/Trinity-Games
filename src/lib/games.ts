@@ -52,8 +52,6 @@ export const REQUIREMENTS: Record<string, string> = {
 };
 export const requirementLabel = (r: string) => REQUIREMENTS[r] ?? r;
 
-const PALETTE = ['#A7F3D0', '#7DD3FC', '#FDA4AF', '#FDE68A', '#93C5FD', '#C4B5FD', '#F9A8D4', '#FFB547'];
-export const color = (s: string) => PALETTE[[...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % PALETTE.length];
 export const initials = (t: string) => t.split(/\s+/).filter(Boolean).map((w) => w[0]).join('').slice(0, 3).toUpperCase();
 export const fmt = (s?: string) => (s ? new Date(s).toISOString().slice(0, 10) : '');
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

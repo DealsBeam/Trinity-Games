@@ -1,21 +1,23 @@
 ---
 import { u } from '../site';
-import { typeLabel, stageLabel, initials, color, slugify, type Game } from '../lib/games';
+import { typeLabel, stageLabel, playabilityLabel, initials, slugify, type Game } from '../lib/games';
 
 interface Props { g: Game }
 const { g } = Astro.props;
 const search = [g.title, g.repo, g.description, g.summary, g.platform, g.original, typeLabel(g.type)]
   .filter(Boolean).join(' ').toLowerCase();
+const statusLabel = playabilityLabel(g.playability) ?? stageLabel(g.stage);
+const statusOk = g.playability ? ['finished', 'playable'].includes(g.playability) : g.stage === 'playable';
 ---
 <a class="card" href={u(`games/${g.slug}/`)} data-type={g.type ?? ''} data-platform={g.platform ? slugify(g.platform) : ''} data-stage={g.stage ?? 'none'} data-hosts={(g.hosts ?? []).map((h) => slugify(h)).join(' ') || 'none'} data-play={g.playability ?? 'none'} data-stars={g.stars} data-updated={g.pushedAt ?? ''} data-title={g.title.toLowerCase()} data-search={search}>
-  <div class="art" style={`background:${color(g.repo)}`}>{initials(g.title)}</div>
-  <div class="body">
-    <h2>{g.title}</h2>
+  <div class="card-head">
+    <span class="mark" aria-hidden="true">{initials(g.title)}</span>
     {g.platform && <span class="sub">{g.platform}</span>}
-    <div class="tags">
-      {typeLabel(g.type) && <span class="tag">{typeLabel(g.type)}</span>}
-      {stageLabel(g.stage) && <span class={g.stage === 'playable' ? 'tag ok' : 'tag'}>{stageLabel(g.stage)}</span>}
-      {g.archived && <span class="tag">Archived</span>}
-    </div>
+  </div>
+  <h2>{g.title}</h2>
+  <div class="tags">
+    {typeLabel(g.type) && <span class="tag">{typeLabel(g.type)}</span>}
+    {statusLabel && <span class={statusOk ? 'tag ok' : 'tag'}>{statusLabel}</span>}
+    {g.archived && <span class="tag">Archived</span>}
   </div>
 </a>

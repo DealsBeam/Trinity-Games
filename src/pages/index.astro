@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import GameCard from '../components/GameCard.astro';
 import { getCollection } from 'astro:content';
-import { games, platforms, hostGroups, PLAYABILITY, typeLabel, stageLabel, initials, color, fmt, recentChanges } from '../lib/games';
+import { games, platforms, hostGroups, PLAYABILITY, typeLabel, stageLabel, fmt, recentChanges } from '../lib/games';
 import { u, SITE } from '../site';
 
 const featured = games.find((g) => g.featured) ?? games[0];
@@ -34,7 +34,7 @@ const jsonLd = {
   {featured && (
     <section class="hero">
       <div class="txt">
-        <span class="tag ok" style="align-self:flex-start">Featured</span>
+        <span class="tag" style="align-self:flex-start">Featured</span>
         <h1>{featured.title}</h1>
         <p>{featured.summary ?? featured.description}</p>
         <div class="tags">
@@ -46,7 +46,6 @@ const jsonLd = {
           <a class="btn" href={u(`games/${featured.slug}/`)}>Details</a>
         </div>
       </div>
-      <div class="art" style={`background:${color(featured.repo)}`}>{initials(featured.title)}</div>
     </section>
   )}
 

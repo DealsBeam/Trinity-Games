@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import GameCard from '../../components/GameCard.astro';
-import { games, typeLabel, stageLabel, playabilityLabel, requirementLabel, slugify, initials, color, fmt, gameSlug, type Game } from '../../lib/games';
+import { games, typeLabel, stageLabel, playabilityLabel, requirementLabel, slugify, initials, fmt, gameSlug, type Game } from '../../lib/games';
 import { u } from '../../site';
 
 export function getStaticPaths() {
@@ -93,7 +93,7 @@ const jsonLd = [
       </div>
     </section>
     <aside class="right">
-      <div class="art" style={`background:${color(g.repo)}`}>{initials(g.title)}</div>
+      <div class="panel mark-panel"><span class="mark mark-lg" aria-hidden="true">{initials(g.title)}</span><span class="small">{g.repo}</span></div>
       <a class="btn primary" href={g.url} target="_blank" rel="noopener">View project on GitHub ↗</a>
       <span class="small">Opens the project's own page. Nothing is hosted here.</span>
       {(g.buy || g.buyConsole) && (
