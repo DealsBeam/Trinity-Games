@@ -20,4 +20,6 @@ const statusOk = g.playability ? ['finished', 'playable'].includes(g.playability
     {statusLabel && <span class={statusOk ? 'tag ok' : 'tag'}>{statusLabel}</span>}
     {g.archived && <span class="tag">Archived</span>}
   </div>
+  {g.original && <p class="card-meta card-meta-title">{g.original}</p>}
+  {g.hosts?.length ? <p class="card-meta"><span class="meta-label">Runs on</span> {g.hosts.join(', ')}</p> : null}
 </a>

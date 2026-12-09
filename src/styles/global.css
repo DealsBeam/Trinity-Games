@@ -3,7 +3,7 @@
 
 /* Design tokens: zinc-neutral dark system, one amber accent.
    Radius scale (stated rule): 6 badges/code, 8 actions/inputs, 12 cards/panels. */
-:root{--bg:#0a0a0c;--surface:#131316;--surface2:#1b1b20;--side:#0d0d10;--line:rgb(255 255 255/.08);--line2:rgb(255 255 255/.15);--text:#f4f4f5;--text2:#d4d4d8;--muted:#a1a1aa;--accent:#fbbf24;--accent-ink:#1a1207;--primary:#fafafa;--primary-ink:#09090b;--ok:#86efac;--ok-bg:rgb(74 222 128/.12);--ok-line:rgb(74 222 128/.28);color-scheme:dark}
+:root{--bg:#0a0a0b;--surface:#131314;--surface2:#1b1b1d;--side:#0d0d0f;--line:rgb(255 255 255/.08);--line2:rgb(255 255 255/.15);--text:#f5f5f5;--text2:#d4d4d4;--muted:#a3a3a3;--accent:#fbbf24;--accent-ink:#1a1207;--primary:#fafafa;--primary-ink:#09090b;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Inter Variable',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.5;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 h1,h2,h3{font-family:'Space Grotesk Variable','Inter Variable',system-ui,sans-serif;margin:0;line-height:1.2;letter-spacing:-.01em}
@@ -82,7 +82,10 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.92em;bac
 .sub{font-size:13px;color:var(--muted)}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tag{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:6px;background:transparent;color:var(--text2);font-size:11px;font-weight:500;padding:2px 8px}
-.tag.ok{background:var(--ok-bg);border-color:var(--ok-line);color:var(--ok)}
+.tag.ok{background:transparent;border-color:var(--line2);color:var(--text2)}
+.card-meta{font-size:13px;color:var(--text2);margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card-meta-title{color:var(--muted)}
+.meta-label{color:var(--muted)}
 
 .section{display:flex;flex-direction:column;gap:16px}
 .section h2{font-size:22px;font-weight:600;letter-spacing:-.01em}
