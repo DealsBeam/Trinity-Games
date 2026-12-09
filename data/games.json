@@ -3312,7 +3312,10 @@
    "Windows"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "aghostinbloom/otogi2-recomp": {
   "repo": "Aghostinbloom/otogi2-recomp",
