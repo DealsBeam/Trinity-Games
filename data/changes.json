@@ -2,6 +2,12 @@
  {
   "at": "2026-12-09",
   "type": "release",
+  "repo": "AjncSystem/ShadowOfTheColossus-PC",
+  "tag": "v0.80"
+ },
+ {
+  "at": "2026-12-09",
+  "type": "release",
   "repo": "BytesNRust/spirited-drive",
   "tag": "v0.16.1"
  },
