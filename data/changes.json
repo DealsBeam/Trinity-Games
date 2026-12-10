@@ -2,6 +2,144 @@
  {
   "at": "2026-12-10",
   "type": "release",
+  "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
+  "tag": "v0.6.2"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "wszqkzqk/PvZ-Portable",
+  "tag": "0.3.2"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "undecuple/project-pyrrhus",
+  "tag": "v0.1.15"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "ttom795/Oblivion_Android",
+  "tag": "0.2.7"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "teclilla18/sonic-riders-recomp",
+  "tag": "v0.13.7"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "previouslevelgames/recharged",
+  "tag": "v1.2.8"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "power-pudu/egg-of-time",
+  "tag": "v1.7.6"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.220"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "morerokk/MHGURecomp",
+  "tag": "0.22.1"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "kanapitsas/source-recomp",
+  "tag": "v0.5.0"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "jakobkhansen/SilksongAndroid",
+  "tag": "v2.3.0"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+  "tag": "v0.9.1"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "hachi23/unicorn_overlord_pc",
+  "tag": "v1.7.0"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "gminustwo/3dnew-world",
+  "tag": "v1.3.3"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "gamboozino/ngbrecomp",
+  "tag": "v1.1.5"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
+  "tag": "v0.2.6"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "eliasm4r/AgeOfCalamityRecomp",
+  "tag": "v0.5.13-alpha"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "Dimi-Sama/OrbitalsPCRecomp",
+  "tag": "v0.1.7.4"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "dguillot-gh/phantom-tracks",
+  "tag": "ph-v0.5.1"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+  "tag": "v1.5.5"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "Angle-Brackets/UprisingRecompiled",
+  "tag": "v0.4.0"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "aggc01/phantasy-star-nova-recomp",
+  "tag": "v0.1.0-beta.4"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
+  "repo": "adriadam10/mkw-recomp",
+  "tag": "v0.1.25"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
   "repo": "elforeign/nfs-most-wanted-mac",
   "tag": "v4.14.0"
  },
