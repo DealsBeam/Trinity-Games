@@ -2,6 +2,12 @@
  {
   "at": "2026-12-10",
   "type": "release",
+  "repo": "elforeign/nfs-most-wanted-mac",
+  "tag": "v4.14.0"
+ },
+ {
+  "at": "2026-12-10",
+  "type": "release",
   "repo": "vfjoo888/Super3D",
   "tag": "v0.7.0"
  },
