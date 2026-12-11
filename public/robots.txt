@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dealsbeam.github.io/Trinity-Games/sitemap-index.xml

@@ -9,6 +9,8 @@ const full = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site).href;
 const ld = jsonLd ?? { '@context': 'https://schema.org', '@type': 'WebPage', name: full, description, url: canonical };
+// Search snippets truncate around 160 characters; cap the meta description at a word boundary.
+const metaDescription = description.length > 160 ? description.slice(0, 160).replace(/\s+\S*$/, '').trim() : description;
 const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 'page' : undefined;
 ---
 <!doctype html>
@@ -18,7 +20,7 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0E1116" />
     <title>{full}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" type="image/svg+xml" href={u('favicon.svg')} />
     <link rel="alternate" type="application/rss+xml" title={SITE.name} href={u('rss.xml')} />
