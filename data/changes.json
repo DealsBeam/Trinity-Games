@@ -2,6 +2,102 @@
  {
   "at": "2026-12-11",
   "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.3.5"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "PaulCombal/mw2-recompiled",
+  "tag": "v0.9.8"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+  "tag": "v0.5.9"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.227"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "jakobkhansen/SilksongAndroid",
+  "tag": "v2.4.0"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+  "tag": "v0.9.3"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "enrique363/voldorium",
+  "tag": "v1.2.5"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "Elie-0066/SPR-Recomp-Project",
+  "tag": "v0.3.0"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "eliasm4r/AgeOfCalamityRecomp",
+  "tag": "v0.5.15-alpha"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "elforeign/nfs-most-wanted-mac",
+  "tag": "v4.14.2"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "Dimi-Sama/OrbitalsPCRecomp",
+  "tag": "v0.1.7.5"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "Desm0nt/doom-port",
+  "tag": "v0.5.9"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "chrissotraidis/sunpad",
+  "tag": "v0.4.1"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "BytesNRust/spirited-drive",
+  "tag": "v0.16.2"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "Buyukcaglar/NFS3",
+  "tag": "v1.3.2"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
+  "repo": "bc160201983/GoW-Ascension-Recomp",
+  "tag": "v0.2.2"
+ },
+ {
+  "at": "2026-12-11",
+  "type": "release",
   "repo": "weile10000/xc2-ns2-recomp",
   "tag": "v0.4.0"
  },
