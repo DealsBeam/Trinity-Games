@@ -2,6 +2,12 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
+  "tag": "v0.15.1"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "Silentwarior112/GT3-PC-ENHANCED",
   "tag": "1.0.4"
  },
