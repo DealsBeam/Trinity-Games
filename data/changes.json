@@ -2,6 +2,36 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "Silentwarior112/GT3-PC-ENHANCED",
+  "tag": "1.0.4"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "khorne-hub/gu-native",
+  "tag": "v1.1"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "khorne-hub/4u-native",
+  "tag": "v1.1"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "dguillot-gh/phantom-tracks",
+  "tag": "st-v0.6.2"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "cheviman/simpsons-port",
+  "tag": "v1.0.6"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "vita-recomps/ss-delta",
   "tag": "v0.8.0"
  },
