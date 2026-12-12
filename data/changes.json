@@ -2,6 +2,18 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.4.2"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "BytesNRust/spirited-drive",
+  "tag": "v0.16.3"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
   "tag": "v0.15.1"
  },
