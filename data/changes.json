@@ -2,6 +2,12 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.231"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
   "tag": "v0.2.8"
  },
