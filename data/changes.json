@@ -2,6 +2,12 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "roz1077/true-crime-new-york-city-recomp",
+  "tag": "v1.0.1"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "pakompom/SpaceRangersHD_FPC",
   "tag": "build-20261212-155340-0d4b3fa2ed0b"
  },
