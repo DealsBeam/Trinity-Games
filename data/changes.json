@@ -2,6 +2,12 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "vita-recomps/ss-delta",
+  "tag": "v0.8.0"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "roz1077/true-crime-new-york-city-recomp",
   "tag": "v1.0.1"
  },
