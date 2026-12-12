@@ -2,6 +2,18 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
+  "tag": "v0.15.0"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
+  "repo": "OpenGP-dev/OpenGP",
+  "tag": "v1.1.1"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "teclilla18/sonic-riders-recomp",
   "tag": "v0.14.4"
  },
