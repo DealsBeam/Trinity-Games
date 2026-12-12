@@ -10,4 +10,4 @@ Two recompilations cover Need for Speed: Underground 2, from different releases.
 
 ## What you need
 
-Your own copy of the matching release — PC files for the PC recompilation, an Xbox dump for the Switch port. No game data is included.
+Your own copy of the matching release: PC files for the PC recompilation, an Xbox dump for the Switch port. No game data is included.

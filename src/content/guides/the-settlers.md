@@ -2,7 +2,7 @@
 updated: 2026-12-09
 ---
 
-Two ports cover The Settlers (1993), written very differently.
+Two ports cover The Settlers (1993), built by unrelated projects.
 
 ## Start here
 

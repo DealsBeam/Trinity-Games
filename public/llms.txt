@@ -1,0 +1,24 @@
+# Trinity Games
+
+> A hand-reviewed catalog of game decompilations, recompilations, ports and remakes. We link to projects and never host games, ROMs or downloads; you need your own copy of the original game to play any of them.
+
+## Browse
+
+- [All projects](https://dealsbeam.github.io/Trinity-Games/): the full catalog, with filters for project type, original game, host device and playability
+- [By game](https://dealsbeam.github.io/Trinity-Games/original/): every original title with its projects compared in one table
+- [By device](https://dealsbeam.github.io/Trinity-Games/on/): projects by where they run (Windows, Linux, macOS, Steam Deck, Android, homebrew consoles)
+- [By original platform](https://dealsbeam.github.io/Trinity-Games/platform/): projects grouped by the platform the original game shipped on
+- [New and updated](https://dealsbeam.github.io/Trinity-Games/updates/): recent additions and changes
+
+## Learn
+
+- [How we verify](https://dealsbeam.github.io/Trinity-Games/standards/): inclusion standards, evidence rules and what we exclude
+- [Glossary](https://dealsbeam.github.io/Trinity-Games/glossary/): decompilation, recompilation, port and remake, explained
+- Selected original-game pages carry a short guide (which project to start with, and what you need), reachable from the By game index
+
+## Data
+
+- [JSON API documentation](https://dealsbeam.github.io/Trinity-Games/api/)
+- [games.json](https://dealsbeam.github.io/Trinity-Games/api/v1/games.json): the full machine-readable catalog
+- [RSS feed](https://dealsbeam.github.io/Trinity-Games/rss.xml)
+- [Sitemap](https://dealsbeam.github.io/Trinity-Games/sitemap-index.xml)

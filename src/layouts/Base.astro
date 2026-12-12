@@ -29,6 +29,9 @@ const here = (p: string) => (p === '' ? path === u() : path.startsWith(u(p))) ? 
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={full} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="generator" content={Astro.generator} />
     <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
   </head>

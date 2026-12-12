@@ -29,6 +29,10 @@ const rows: [string, string | null][] = [
   ['Last verified', g.verifiedAt ? fmt(g.verifiedAt) : null],
 ];
 const text = g.summary ?? g.description ?? '';
+// Some projects are titled exactly like the game itself; suffix those page titles so they do not collide with the original-game page.
+const pageTitle = g.original && g.title.trim().toLowerCase() === g.original.trim().toLowerCase()
+  ? `${g.title} (${typeLabel(g.type) ?? 'project'})`
+  : g.title;
 const playLabel = playabilityLabel(g.playability) ?? stageLabel(g.stage);
 const playOk = g.playability ? ['finished', 'playable'].includes(g.playability) : g.stage === 'playable';
 const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
@@ -52,7 +56,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={g.title} description={text || undefined} jsonLd={jsonLd}>
+<Base title={pageTitle} description={text || undefined} jsonLd={jsonLd}>
   <p class="notice">We link to projects and never host games or downloads. You need your own copy of the original game.</p>
   <nav class="small" aria-label="Breadcrumb"><a href={u()} style="text-decoration:underline">Browse</a> / {g.title}</nav>
   <div class="detail">
