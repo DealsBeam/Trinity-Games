@@ -11,5 +11,8 @@
   { "name": "thegamingemporium-decomps", "url": "https://thegamingemporium.com/categories/decompilations-recompilations/" },
   { "name": "osgameclones", "url": "https://osgameclones.com/" },
   { "name": "awesome-game-remakes", "url": "https://raw.githubusercontent.com/radek-sprta/awesome-game-remakes/main/README.md" },
-  { "name": "awesome-unofficial-pc-ports", "url": "https://raw.githubusercontent.com/Sebastrion/awesome-unofficial-pc-ports/main/README.md" }
+  { "name": "awesome-unofficial-pc-ports", "url": "https://raw.githubusercontent.com/Sebastrion/awesome-unofficial-pc-ports/main/README.md" },
+  { "name": "unbaked", "url": "https://unbaked.games/api/additions.json" },
+  { "name": "recomphaven", "url": "https://raw.githubusercontent.com/rikuwru/recomphaven/main/data/recomps.js" },
+  { "name": "porthub", "url": "https://raw.githubusercontent.com/PepePondo/PortHub/main/app/src/main/assets/extra_ports.json" }
 ]
