@@ -2,6 +2,12 @@
  {
   "at": "2026-12-12",
   "type": "release",
+  "repo": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
+  "tag": "v0.2.8"
+ },
+ {
+  "at": "2026-12-12",
+  "type": "release",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
   "tag": "v1.4.2"
  },
