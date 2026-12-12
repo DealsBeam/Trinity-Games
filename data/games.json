@@ -6279,8 +6279,24 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-12-06",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Grand Theft Auto 2 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Grand Theft Auto 2",
+  "summary": "Grand Theft Auto 2 (1999) as a native game for Windows and Linux, statically recompiling the PC version's x86 code with a Vulkan renderer and no original DLLs. It needs the 2004 Rockstar freeware release (GTA2.exe) from your own copy.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "almost-drowned-rat/grand-theft-auto-2-recompiled-android": {
   "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled-Android",
@@ -13093,8 +13109,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Most Wanted iOS",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Need for Speed: Most Wanted",
+  "summary": "Need for Speed: Most Wanted (Xbox 360) running natively on iPhone and iPad (iOS/iPadOS 18+) through ahead-of-time recompilation with a native Metal renderer. The app contains no game files; it reads them from your own ISO.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Most+Wanted+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "berio23/fightingnx": {
   "repo": "berio23/FightingNX",
@@ -13627,8 +13659,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWE SmackDown! Here Comes the Pain Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "WWE SmackDown! Here Comes the Pain",
+  "summary": "A static recompilation of WWE SmackDown! Here Comes the Pain (PS2) for Windows from your own USA disc (SLUS-20787), with no game code or files included. Releases are beta test builds, so expect bugs and missing features for now.",
+  "buy": "https://www.amazon.com/s?k=WWE+SmackDown+Here+Comes+the+Pain+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "biggestsonicfan/stfdecomp": {
   "repo": "biggestsonicfan/stfdecomp",
@@ -13705,8 +13753,24 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GalaxyQuest",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Super Mario Galaxy",
+  "summary": "GalaxyQuest plays Super Mario Galaxy in virtual reality natively on Meta Quest headsets, built on the Petari decompilation with a new platform layer and OpenXR rendering. It is a native port, not an emulator, and needs your own files.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Galaxy+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "bigredreport/bigredreport": {
   "repo": "BigRedReport/bigredreport",
@@ -25606,8 +25670,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Finest Hour Remastered",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Call of Duty: Finest Hour",
+  "summary": "A native PC port of Call of Duty: Finest Hour (original Xbox, 2004) with a remastered renderer, statically recompiling the x86 code and reimplementing Direct3D 8 and the Xbox kernel for Windows and Linux. Runs your own copy.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Finest+Hour+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "crazyriddler/xbased": {
   "repo": "crazyriddler/xbased",
@@ -28298,8 +28380,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rock Band 3 Decompilation",
+  "type": "decomp",
+  "platform": "Wii",
+  "original": "Rock Band 3",
+  "summary": "A decompilation of Rock Band 3 (Wii) reconstructing the rhythm game's code from scratch for study and matching builds. The repository contains no game assets or assembly, and an existing copy of the game is required to build.",
+  "buy": "https://www.amazon.com/s?k=Rock+Band+3+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "darkuni/afterburner-climax-recomp": {
   "repo": "darkuni/afterburner-climax-recomp",
@@ -32509,8 +32607,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Red Alert Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Command & Conquer: Red Alert",
+  "summary": "A native source port of Command & Conquer: Red Alert (1996) for macOS, Linux, Android and iOS, running as native executables and debug apps through SDL2. Source only with no game data included, so bring your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Command+and+Conquer+Red+Alert+PC&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "dkfans/keeperfx": {
   "repo": "dkfans/keeperfx",
@@ -35642,8 +35758,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ECWolf",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Wolfenstein 3D",
+  "summary": "ECWolf is a source port of the Wolfenstein 3D engine for Windows, Linux and macOS, combining the original engine with ZDoom-style modding support, high-resolution modes and modern controls. It runs your own original game data.",
+  "buy": "https://www.amazon.com/s?k=Wolfenstein+3D+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "ed1z19/valkyrierecomp": {
   "repo": "Ed1z19/ValkyrieRecomp",
@@ -49511,8 +49644,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shadows of the Empire Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Star Wars: Shadows of the Empire",
+  "summary": "A playable static recompilation of Star Wars: Shadows of the Empire (N64) using N64Recomp, running natively on Windows and Linux. It is built from your own copy of the cartridge, and contains no game files or replacement artwork.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Shadows+of+the+Empire+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "gtteancum/spideyps1recomp": {
   "repo": "GTTeancum/SpideyPS1recomp",
@@ -55027,8 +55177,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-26",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Age of Decomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Hyrule Warriors: Age of Imprisonment",
+  "summary": "Age of Decomp recompiles Hyrule Warriors: Age of Imprisonment (Switch 2) into a native Windows and Linux game from your own copy, with step-by-step setup and native controller support. Testing on Linux and handhelds is still being collected, and no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Hyrule+Warriors+Age+of+Imprisonment+Nintendo+Switch+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "icosisenpai/grand-theft-decomp-vi": {
   "repo": "iCosiSenpai/grand-theft-decomp-vi",
@@ -63496,8 +63663,28 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "New Super Paper Bros.",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Super Paper Mario",
+  "summary": "A native port of Super Paper Mario (Wii, 2007) made by statically recompiling the PowerPC code to C++, running on Windows, Linux, macOS and Android. A launcher installs the game from your own disc image; no assets are included.",
+  "buy": "https://www.amazon.com/s?k=Super+Paper+Mario+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "josiahg2502-glitch/scooby-doo-refrightened": {
   "repo": "josiahg2502-glitch/Scooby-Doo-Refrightened",
@@ -65955,8 +66142,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Transformers Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Transformers",
+  "summary": "Transformers (PlayStation 2, 2004) recompiled into a native Windows game from your own USA disc image (SLUS-20668), with a Direct3D 12 renderer at up to 4K, 240 fps and ultrawide. The setup contains no game and builds it locally.",
+  "buy": "https://www.amazon.com/s?k=Transformers+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "kazuyette/rr-decomp": {
   "repo": "kazuyette/rr-decomp",
@@ -70564,8 +70767,24 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dark Souls II: Scholar of the First Sin Android",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Dark Souls II: Scholar of the First Sin",
+  "summary": "An unofficial native Android (ARM64) port of Dark Souls II: Scholar of the First Sin from Xbox 360, made by static recompilation, with the HUD able to live on a dual-screen handheld's second display. Bring your own copy to play.",
+  "buy": "https://www.amazon.com/s?k=Dark+Souls+II+Scholar+of+the+First+Sin+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "lazaer-yzy/ds3-recomp": {
   "repo": "Lazaer-YZY/ds3-recomp",
@@ -78121,8 +78340,24 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ultimate Mortal Kombat 3 iOS Decompilation",
+  "type": "port",
+  "stage": "playable",
+  "platform": "iOS",
+  "original": "Ultimate Mortal Kombat 3",
+  "summary": "A clean-room decompilation of the 2011 iOS release of Ultimate Mortal Kombat 3 with a playable native PC port for Windows and Linux, featuring DirectX, Vulkan and OpenGL renderers, widescreen and multiplayer. It needs your own iOS copy.",
+  "buy": "https://www.amazon.com/s?k=Ultimate+Mortal+Kombat+3+iOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "masaru-star/js.hakoniwa-island": {
   "repo": "masaru-star/hako",
@@ -99315,8 +99550,27 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Monster Hunter Freedom Unite Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Monster Hunter Freedom Unite",
+  "summary": "Monster Hunter Freedom Unite (PSP) recompiled ahead of time from MIPS to C as a native program for Windows, Linux, Steam Deck and Android, adding online rooms, 60 FPS and widescreen. No game data is included; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Freedom+Unite+PlayStation+Portable&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "patm4nzzz/opentyrian-enhanced": {
   "repo": "Patm4nzzz/opentyrian-enhanced",
@@ -102761,8 +103015,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "TerrariaOGC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Terraria",
+  "summary": "TerrariaOGC decompiles the old-gen console releases of Terraria (Xbox 360 and PS3, 2013) and ports them to PC with enhancements, preserving their exclusive content. You provide assets from the official console releases to run it.",
+  "buy": "https://www.amazon.com/s?k=Terraria+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ppy/osu": {
   "repo": "ppy/osu",
@@ -109363,8 +109633,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic Adventure 2 Decompilation",
+  "type": "decomp",
+  "platform": "Dreamcast",
+  "original": "Sonic Adventure 2",
+  "summary": "A complete matching decompilation of Sonic Adventure 2 (Dreamcast v1.008) for the Japanese, US and European releases, with 100% of the code building from source byte for byte. Enhanced ports build from the same sources with GCC.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Adventure+2+Dreamcast&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Sega+Dreamcast+console&tag=indkin-20"
  },
  "residualvm/residualvm": {
   "repo": "residualvm/residualvm",
@@ -110587,8 +110874,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Stardew Valley Enhanced Vita",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Stardew Valley",
+  "summary": "An unofficial PS Vita port of Stardew Valley 1.6, built on your own PC from your own Steam or GOG copy: the builder decompiles your copy, applies the port's changes and builds the Vita package. No game code, art or audio is distributed.",
+  "buy": "https://www.amazon.com/s?k=Stardew+Valley+PC&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "rimidalv333/longshot-oberon": {
   "repo": "rimidalv333/longshot-oberon",
@@ -111389,8 +111691,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kirby's Epic Yarn Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Kirby's Epic Yarn",
+  "summary": "A native recompilation of Kirby's Epic Yarn (Wii, USA RK5E01) for Windows and Linux built with WiiCompiled, with stable gameplay, configurable graphics and a dedicated launcher for settings and saves. Requires your own game dump.",
+  "buy": "https://www.amazon.com/s?k=Kirbys+Epic+Yarn+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "rjkiv/dc3-decomp": {
   "repo": "rjkiv/dc3-decomp",
@@ -122007,8 +122326,21 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Persona 3 FES Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Shin Megami Tensei: Persona 3 FES",
+  "summary": "A work-in-progress matching decompilation of Shin Megami Tensei: Persona 3 FES (USA) for PlayStation 2, aiming to fully decompile the game into editable source. It is listed as builds-only while the project continues.",
+  "buy": "https://www.amazon.com/s?k=Shin+Megami+Tensei+Persona+3+FES+PlayStation+2&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "snatcherleo/orreport": {
   "repo": "snatcherLeo/OrrePort",
@@ -127262,8 +127594,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PoN PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "i-appli",
+  "original": "Rockman EXE Phantom of Network",
+  "summary": "PoN PC is a native Windows port of Rockman EXE Phantom of Network, the previously mobile-exclusive entry, playable with no emulator required. It adds render scaling, remappable keys and support for the fan translation and leaderboards.",
+  "buy": "https://www.amazon.com/s?k=Rockman+EXE+Phantom+of+Network&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12"
  },
  "strager/supermetroid": {
   "repo": "strager/supermetroid",
@@ -148128,8 +148475,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Noah",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Xenogears",
+  "summary": "Noah is a from-scratch reimplementation of Xenogears (PS1, US release) in modern C++, with all game code decompiled and only the PSX sound chip emulated. Parts are playable but missing features can block progression; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Xenogears+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "yekcim/warmux": {
   "repo": "yeKcim/warmux",
