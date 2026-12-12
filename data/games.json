@@ -1743,8 +1743,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -1825,7 +1824,7 @@
   "repo": "AbdelmoumenDeghbouche/wipeout_pc",
   "url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc",
   "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
-  "stars": 448,
+  "stars": 449,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-07T15:07:28Z",
@@ -2830,7 +2829,7 @@
   "repo": "adriadam10/mkw-recomp",
   "url": "https://github.com/adriadam10/mkw-recomp",
   "description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
-  "stars": 2188,
+  "stars": 2189,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T14:07:34Z",
@@ -3823,7 +3822,7 @@
   "repo": "AIshihzong/awesome-reverse-engineer-anything",
   "url": "https://github.com/AIshihzong/awesome-reverse-engineer-anything",
   "description": "Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app, and which ones really used REA. Unofficial, bilingual, every case checked.",
-  "stars": 1243,
+  "stars": 1244,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T13:49:07Z",
@@ -5940,7 +5939,7 @@
   "repo": "alexgaoth/awesome-reverse-engineered",
   "url": "https://github.com/alexgaoth/awesome-reverse-engineered",
   "description": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, devices, protocols, file formats, games and AI tools. Search site + agent skill + MCP server, refreshed nightly.",
-  "stars": 1846,
+  "stars": 1847,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T23:46:54Z",
@@ -7781,7 +7780,7 @@
   "repo": "AngelAuraMC/Amethyst-Android",
   "url": "https://github.com/AngelAuraMC/Amethyst-Android",
   "description": "A Minecraft: Java Edition Launcher for Android and iOS based on PojavLauncher. This repository contains source code for Android platform.",
-  "stars": 2510,
+  "stars": 2511,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-08T17:50:52Z",
@@ -11618,7 +11617,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:14:35Z",
+  "pushedAt": "2026-12-12T17:31:42Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -11638,7 +11637,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:14:35Z",
+  "pushedAt": "2026-12-12T17:31:42Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -12479,8 +12478,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:static-recompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -15693,7 +15691,7 @@
   "stars": 26,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:28:17Z",
+  "pushedAt": "2026-12-12T17:29:49Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -15772,7 +15770,7 @@
   "stars": 63901,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:21:01Z",
+  "pushedAt": "2026-12-12T17:28:03Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v0.1.6",
@@ -16933,7 +16931,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:45:00Z",
+  "pushedAt": "2026-12-12T17:33:25Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.0",
@@ -17545,7 +17543,7 @@
   "stars": 79,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:26:21Z",
+  "pushedAt": "2026-12-12T17:30:28Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.2",
@@ -18205,7 +18203,7 @@
   "repo": "Caliko06/f1-championship-edition-browser",
   "url": "https://github.com/Caliko06/f1-championship-edition-browser",
   "description": "Formula 1 Championship Edition (PS3, BCES-00005) statically recompiled to WebAssembly + WebGL2 RSX in the browser, with HTTP Range/OPFS streaming and Cloudflare Durable Objects multiplayer.",
-  "stars": 6,
+  "stars": 7,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-08T17:04:32Z",
@@ -18342,8 +18340,7 @@
   },
   "sources": [
    "topic:decompilation",
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-06",
   "approved": false,
@@ -18878,7 +18875,7 @@
   "stars": 2983,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:17:35Z",
+  "pushedAt": "2026-12-12T17:32:42Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "forge-2.0.16",
@@ -19965,7 +19962,7 @@
   "repo": "cemu-project/Cemu",
   "url": "https://github.com/cemu-project/Cemu",
   "description": "Cemu - Wii U emulator",
-  "stars": 10310,
+  "stars": 10311,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T12:05:12Z",
@@ -23721,7 +23718,7 @@
   "repo": "codenamecpp/carnage3d",
   "url": "https://github.com/codenamecpp/carnage3d",
   "description": "Reimplementation of Grand Theft Auto 1 [GTA1]",
-  "stars": 596,
+  "stars": 597,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T11:59:06Z",
@@ -28804,7 +28801,7 @@
   "stars": 78,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:13:16Z",
+  "pushedAt": "2026-12-12T17:28:47Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -31388,7 +31385,7 @@
   "stars": 163,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-11T21:48:37Z",
+  "pushedAt": "2026-12-12T17:30:36Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.1",
@@ -31411,7 +31408,7 @@
   "stars": 163,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-11T21:48:37Z",
+  "pushedAt": "2026-12-12T17:30:36Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.1",
@@ -31974,7 +31971,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-10T17:57:02Z",
+  "pushedAt": "2026-12-12T17:31:27Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.2",
@@ -32184,7 +32181,6 @@
    "awesome-decomp-games-zh",
    "awesome-switch-recomp",
    "gamingnews5-decomps",
-   "topic:recompilation",
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
@@ -37216,8 +37212,7 @@
   },
   "sources": [
    "gamingnews5-decomps",
-   "topic:decompilation",
-   "topic:recompilation"
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -41702,8 +41697,8 @@
   "pushedAt": "2026-12-12T17:18:00Z",
   "license": "MIT",
   "release": {
-   "tag": "v0.4.15",
-   "date": "2026-12-12T16:51:51Z"
+   "tag": "v0.4.16",
+   "date": "2026-12-12T17:30:09Z"
   },
   "sources": [
    "gamingnews5-decomps"
@@ -41836,7 +41831,7 @@
   "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
   "url": "https://github.com/FH1-ReImagined/ForzaHorizon1-ReImagined",
   "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
-  "stars": 580,
+  "stars": 581,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T05:57:07Z",
@@ -42402,7 +42397,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:25:12Z",
+  "pushedAt": "2026-12-12T17:32:29Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2.3.0",
@@ -53878,7 +53873,7 @@
   "stars": 12096,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:27:25Z",
+  "pushedAt": "2026-12-12T17:32:46Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -54024,7 +54019,7 @@
   "repo": "hrydgard/ppsspp",
   "url": "https://github.com/hrydgard/ppsspp",
   "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-  "stars": 15197,
+  "stars": 15198,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T17:00:55Z",
@@ -55162,7 +55157,7 @@
   "repo": "iCosiSenpai/age-of-decomp",
   "url": "https://github.com/iCosiSenpai/age-of-decomp",
   "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
-  "stars": 88,
+  "stars": 89,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T22:54:56Z",
@@ -55722,7 +55717,7 @@
   "repo": "iHaiDeeZ/SMW",
   "url": "https://github.com/iHaiDeeZ/SMW",
   "description": "SMW: Super Mario Bros. Wonder Recomp on jailbroken PS4 (GoldHEN). Native static recomp, RADV Vulkan, FSR 1, L3+R3 quick menu, 4 players. Bring your own dump.",
-  "stars": 115,
+  "stars": 116,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-19T15:11:36Z",
@@ -58525,7 +58520,7 @@
   "stars": 29,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T10:15:05Z",
+  "pushedAt": "2026-12-12T17:26:36Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.0-dev.77-setup-display",
@@ -61258,7 +61253,7 @@
   "stars": 4925,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:23:41Z",
+  "pushedAt": "2026-12-12T17:31:27Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.7.4",
@@ -61839,7 +61834,7 @@
   "stars": 450,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T15:27:05Z",
+  "pushedAt": "2026-12-12T17:27:07Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.23",
@@ -64476,7 +64471,7 @@
   "stars": 52,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:24:08Z",
+  "pushedAt": "2026-12-12T17:27:39Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -67086,7 +67081,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:24:32Z",
+  "pushedAt": "2026-12-12T17:32:10Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -67306,7 +67301,7 @@
   "repo": "khorne-hub/4u-native",
   "url": "https://github.com/khorne-hub/4u-native",
   "description": "Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game.",
-  "stars": 187,
+  "stars": 188,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T02:34:18Z",
@@ -67973,7 +67968,7 @@
   "stars": 181,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:55:01Z",
+  "pushedAt": "2026-12-12T17:28:45Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -68331,7 +68326,7 @@
   "stars": 161,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:59:57Z",
+  "pushedAt": "2026-12-12T17:29:14Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -70542,10 +70537,10 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-  "stars": 16399,
+  "stars": 16401,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:24:59Z",
+  "pushedAt": "2026-12-12T17:29:20Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -71738,8 +71733,7 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
@@ -73585,7 +73579,7 @@
   "stars": 9800,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:36:35Z",
+  "pushedAt": "2026-12-12T17:33:51Z",
   "license": "MIT",
   "release": {
    "tag": "v1.5.4",
@@ -73899,7 +73893,7 @@
   "stars": 423,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:24:55Z",
+  "pushedAt": "2026-12-12T17:32:00Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -79952,7 +79946,7 @@
   "repo": "Maxilure/MindOver-Recomp",
   "url": "https://github.com/Maxilure/MindOver-Recomp",
   "description": "An unofficial port of Crash Mind Over Mutant (Xbox 360) into a Native PC Game",
-  "stars": 58,
+  "stars": 59,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T08:59:32Z",
@@ -83935,7 +83929,7 @@
   "repo": "moesuito/gt4-staticrecomp",
   "url": "https://github.com/moesuito/gt4-staticrecomp",
   "description": null,
-  "stars": 720,
+  "stars": 721,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-17T23:55:39Z",
@@ -84603,7 +84597,6 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "topic:recompilation",
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
@@ -85536,7 +85529,9 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "native-ports"
+   "native-ports",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-12-03",
   "approved": false,
@@ -87197,7 +87192,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:26:01Z",
+  "pushedAt": "2026-12-12T17:30:05Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -87354,7 +87349,7 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T14:28:16Z",
+  "pushedAt": "2026-12-12T17:27:38Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -88046,7 +88041,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:02:49Z",
+  "pushedAt": "2026-12-12T17:33:14Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -88410,7 +88405,7 @@
   "stars": 38,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T09:07:58Z",
+  "pushedAt": "2026-12-12T17:32:13Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.2.82",
@@ -96787,7 +96782,7 @@
   "stars": 128,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:08:32Z",
+  "pushedAt": "2026-12-12T17:31:01Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "release-2026-12-12-2f4d0ffe6",
@@ -100556,7 +100551,7 @@
   "stars": 15,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:23:01Z",
+  "pushedAt": "2026-12-12T17:32:48Z",
   "license": "MIT",
   "release": {
    "tag": "v0.7",
@@ -103970,8 +103965,7 @@
    "date": "2026-12-08T14:40:58Z"
   },
   "sources": [
-   "topic:decompilation",
-   "topic:recompilation"
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-27",
   "approved": false,
@@ -105439,7 +105433,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:09Z",
+  "pushedAt": "2026-12-12T17:32:36Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.26.0",
@@ -105460,14 +105454,15 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:11Z",
+  "pushedAt": "2026-12-12T17:32:35Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.19.0",
    "date": "2026-12-10T14:20:57Z"
   },
   "sources": [
-   "topic:recompilation"
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-26",
   "approved": false,
@@ -105480,7 +105475,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:24Z",
+  "pushedAt": "2026-12-12T17:32:38Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.4.0",
@@ -105501,14 +105496,15 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:07Z",
+  "pushedAt": "2026-12-12T17:32:54Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.52.0",
    "date": "2026-12-10T14:25:56Z"
   },
   "sources": [
-   "topic:recompilation"
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -105521,14 +105517,16 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:14Z",
+  "pushedAt": "2026-12-12T17:32:49Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.7.0",
    "date": "2026-12-10T15:24:20Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-12-05",
   "approved": false,
@@ -105541,7 +105539,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:18Z",
+  "pushedAt": "2026-12-12T17:32:52Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.13.0",
@@ -105563,7 +105561,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:04Z",
+  "pushedAt": "2026-12-12T17:33:05Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.25.0",
@@ -105584,7 +105582,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T15:35:30Z",
+  "pushedAt": "2026-12-12T17:33:30Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.21.0",
@@ -105605,14 +105603,16 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:16Z",
+  "pushedAt": "2026-12-12T17:33:05Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.16.1",
    "date": "2026-12-10T14:46:56Z"
   },
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-26",
   "approved": false,
@@ -105625,7 +105625,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:23Z",
+  "pushedAt": "2026-12-12T17:33:43Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.6.0",
@@ -105646,7 +105646,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:26:05Z",
+  "pushedAt": "2026-12-12T17:33:19Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "toyracer-v0.11.0",
@@ -107822,7 +107822,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:23:51Z",
+  "pushedAt": "2026-12-12T17:34:24Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -111763,8 +111763,7 @@
   "license": "GPL-3.0",
   "release": null,
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-12",
   "approved": false,
@@ -113218,8 +113217,8 @@
   "pushedAt": "2026-12-12T17:18:00Z",
   "license": "MIT",
   "release": {
-   "tag": "v0.4.15",
-   "date": "2026-12-12T16:51:51Z"
+   "tag": "v0.4.16",
+   "date": "2026-12-12T17:30:09Z"
   },
   "sources": [
    "gamingnews5-decomps"
@@ -115833,7 +115832,7 @@
   "stars": 34,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T07:39:24Z",
+  "pushedAt": "2026-12-12T17:30:37Z",
   "license": "MIT",
   "release": {
    "tag": "v1.1",
@@ -116203,7 +116202,7 @@
  "scarletnx/xspe": {
   "repo": "scarletnx/xspe",
   "url": "https://github.com/scarletnx/xspe",
-  "description": "Meta-recompiler in CLISP",
+  "description": "Universal meta-recompiler entirely in Common Lisp",
   "stars": 8,
   "archived": false,
   "fork": false,
@@ -117258,7 +117257,7 @@
   "repo": "seedds/nxnative",
   "url": "https://github.com/seedds/nxnative",
   "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-  "stars": 17604,
+  "stars": 17605,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T17:24:19Z",
@@ -119252,7 +119251,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:23:31Z",
+  "pushedAt": "2026-12-12T17:30:59Z",
   "license": null,
   "release": {
    "tag": "v0.0.7",
@@ -119472,7 +119471,6 @@
    "gamingnews5-decomps",
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
@@ -125511,7 +125509,7 @@
   "repo": "space-wizards/space-station-14",
   "url": "https://github.com/space-wizards/space-station-14",
   "description": "A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.",
-  "stars": 3928,
+  "stars": 3929,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T17:23:40Z",
@@ -126181,7 +126179,7 @@
   "stars": 29,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:55:21Z",
+  "pushedAt": "2026-12-12T17:30:43Z",
   "license": null,
   "release": {
    "tag": "v0.9.5",
@@ -131250,7 +131248,6 @@
    "gamingnews5-decomps",
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
@@ -132545,7 +132542,8 @@
   "license": "NOASSERTION",
   "release": null,
   "sources": [
-   "native-ports"
+   "native-ports",
+   "topic:decompilation"
   ],
   "firstSeen": "2026-12-01",
   "approved": false,
@@ -136890,7 +136888,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T16:53:25Z",
+  "pushedAt": "2026-12-12T17:30:09Z",
   "license": null,
   "release": {
    "tag": "v0.6.3",
@@ -138203,7 +138201,7 @@
   "stars": 157,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-11T22:56:33Z",
+  "pushedAt": "2026-12-12T17:29:50Z",
   "license": null,
   "release": {
    "tag": "0.99",
@@ -140648,8 +140646,7 @@
   "license": "GPL-3.0",
   "release": null,
   "sources": [
-   "topic:decompilation",
-   "topic:static-recompilation"
+   "topic:decompilation"
   ],
   "firstSeen": "2026-12-12",
   "approved": false,
@@ -141449,7 +141446,7 @@
   "stars": 53,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T01:48:13Z",
+  "pushedAt": "2026-12-12T17:26:43Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.2",
@@ -144214,7 +144211,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T17:19:28Z",
+  "pushedAt": "2026-12-12T17:34:30Z",
   "license": "MIT",
   "release": null,
   "sources": [
