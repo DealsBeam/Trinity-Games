@@ -22017,7 +22017,7 @@
   "type": "recomp",
   "stage": "playable",
   "platform": "Xbox 360",
-  "original": "Need for Speed: Most Wanted",
+  "original": "Need for Speed: Most Wanted (2005)",
   "summary": "Need for Speed: Most Wanted (Xbox 360) running natively on iPhone and iPad (iOS/iPadOS 18+) through ahead-of-time recompilation with a native Metal renderer. The app contains no game files; it reads them from your own ISO.",
   "buy": "https://www.amazon.com/s?k=Need+for+Speed+Most+Wanted+Xbox+360&tag=indkin-20",
   "hosts": [
@@ -71621,7 +71621,7 @@
   "type": "port",
   "stage": "playable",
   "platform": "PlayStation 2",
-  "original": "Need for Speed: Most Wanted",
+  "original": "Need for Speed: Most Wanted (2005)",
   "summary": "An unofficial port of Need for Speed: Most Wanted (PS2 Black Edition, SLUS-21351) to PlayStation Vita. It includes no game data: the setup reads your own legal disc or ISO copy and prepares the files for the Vita.",
   "buy": "https://www.amazon.com/s?k=Need+for+Speed+Most+Wanted+PlayStation+2&tag=indkin-20",
   "hosts": [
