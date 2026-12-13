@@ -2,6 +2,12 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "Pyrdacor/freeserf.net",
+  "tag": "v2.2.12"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "khorne-hub/gu-native",
   "tag": "v1.2"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "sonicnext-dev/MarathonRecomp",
   "tag": "v1.0.1"
- },
- {
-  "at": "2026-12-03",
-  "type": "release",
-  "repo": "morerokk/MHGURecomp",
-  "tag": "0.21.2"
  }
 ]
