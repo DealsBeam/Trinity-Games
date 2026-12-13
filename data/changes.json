@@ -2,6 +2,18 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+  "tag": "v0.9.7"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "gamboozino/ngbrecomp",
+  "tag": "v1.1.7"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "zolaware/reblue",
   "tag": "v1.5.0"
  },
@@ -1186,17 +1198,5 @@
   "type": "release",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
   "tag": "v1.3.3"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "PaulCombal/mw2-recompiled",
-  "tag": "v0.9.6"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "nsmbu-recomp/nsmbu-recomp",
-  "tag": "v0.13.0"
  }
 ]
