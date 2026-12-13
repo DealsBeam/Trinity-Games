@@ -13109,6 +13109,83 @@
   "approved": false,
   "gone": false
  },
+ "antoxa2584x/nfsc-sw": {
+  "repo": "antoxa2584x/nfsc-sw",
+  "url": "https://github.com/antoxa2584x/nfsc-sw",
+  "description": "Need For Speed Carbon Xbox Original port for Nintendo Switch",
+  "stars": 77,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-10-18T14:50:36Z",
+  "license": null,
+  "release": {
+   "tag": "v0.2.4",
+   "date": "2026-10-18T14:50:37Z"
+  },
+  "sources": [
+   "recompstore",
+   "switchdaily"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Carbon Switch",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Need for Speed: Carbon",
+  "summary": "A static recompilation of the original Xbox (NTSC-U) release of Need for Speed: Carbon, lifted instruction by instruction to C and running natively on Nintendo Switch homebrew and Linux, with no emulator. No game data is included; you need your own copy of the Xbox disc.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Carbon+Xbox&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
+ },
+ "antoxa2584x/nfsu1-sw": {
+  "repo": "antoxa2584x/nfsu1-sw",
+  "url": "https://github.com/antoxa2584x/nfsu1-sw",
+  "description": "Need For Speed Underground Xbox Original port for Nintendo Switch",
+  "stars": 82,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-10-15T18:26:20Z",
+  "license": null,
+  "release": {
+   "tag": "v0.4.0",
+   "date": "2026-10-15T18:26:21Z"
+  },
+  "sources": [
+   "allrecomps",
+   "recompstore",
+   "switchdaily"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Underground Switch",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Need for Speed: Underground",
+  "summary": "A static recompilation of the original Xbox (NTSC-U) release of Need for Speed: Underground, lifted instruction by instruction to C and running natively on Nintendo Switch homebrew and Linux, with no emulator. No game data is included; you need your own copy of the Xbox disc.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Underground+Xbox&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
+ },
  "antoxa2584x/nfsu2-sw": {
   "repo": "antoxa2584x/nfsu2-sw",
   "url": "https://github.com/antoxa2584x/nfsu2-sw",
@@ -22247,6 +22324,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T07:49:51Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22269,28 +22368,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T07:49:51Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -50125,6 +50202,48 @@
   "approved": false,
   "gone": false
  },
+ "digdat0/mkdd-nx": {
+  "repo": "digdat0/mkdd-nx",
+  "url": "https://github.com/digdat0/mkdd-nx",
+  "description": "mkdd-nx",
+  "stars": 63,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T02:58:05Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v2.1.0",
+   "date": "2026-12-11T02:38:12Z"
+  },
+  "sources": [
+   "allrecomps",
+   "recomp.fyi",
+   "recompstore",
+   "switchdaily"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart: Double Dash!! NX",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Mario Kart: Double Dash!!",
+  "summary": "MKDD-NX statically recompiles Mario Kart: Double Dash!! (USA, GM4E01) for Nintendo Switch, Windows and Linux, with an in-game updater. No game code or data is in the repository: bring your own legally dumped disc image.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+Double+Dash+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)",
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
+ },
  "digiholic/universalsmashsystem": {
   "repo": "digiholic/universalSmashSystem",
   "url": "https://github.com/digiholic/universalSmashSystem",
@@ -71509,26 +71628,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -71569,6 +71668,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -78958,6 +79077,40 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "hderick/bo2-requiem-nx": {
+  "repo": "HDErick/BO2-Requiem-NX",
+  "url": "https://github.com/HDErick/BO2-Requiem-NX",
+  "description": "Nintendo Switch port of COD Black Ops 2 (Steam) #Requiem Project",
+  "stars": 190,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-02T14:43:46Z",
+  "license": null,
+  "release": {
+   "tag": "0.4.3",
+   "date": "2026-11-30T22:15:09Z"
+  },
+  "sources": [
+   "allrecomps",
+   "recompstore",
+   "switchdaily"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "BO2 Requiem NX",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Call of Duty: Black Ops II",
+  "summary": "BO2-Requiem-NX ports the Ghidra decompilation of Black Ops II's PC executables to Nintendo Switch homebrew, rendering through Deko3D (Drako3D on Switch 2). It is currently limited to Zombies and Multiplayer, with the campaign still to be decompiled, and crossplay with other Requiem builds.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Black+Ops+II+PC&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-12"
  },
  "headshot2017/3dpinball-dc": {
   "repo": "headshot2017/3dpinball-dc",
@@ -216859,26 +217012,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 4,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -216891,6 +217024,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 4,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
