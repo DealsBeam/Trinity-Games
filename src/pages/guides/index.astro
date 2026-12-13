@@ -11,9 +11,12 @@ const entries = guides
   .filter((e) => e.original)
   .sort((a, b) => a.original!.name.localeCompare(b.original!.name));
 const projectCount = entries.reduce((n, e) => n + e.original!.games.length, 0);
+const guideDates = entries.map((e) => e.guide.data.updated).filter(Boolean).sort((a, b) => a.valueOf() - b.valueOf());
+const latestGuideDate = guideDates.length ? fmt(guideDates[guideDates.length - 1].toISOString()) : undefined;
 ---
 <Base
   title="Guides"
+  dateModified={latestGuideDate}
   description={`Browse ${entries.length} written guides to the decompilations, recompilations, ports and remakes catalogued at Trinity Games.`}
 >
   <nav class="small" aria-label="Breadcrumb"><a href={u()}>Browse</a> / Guides</nav>

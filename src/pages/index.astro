@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import GameCard from '../components/GameCard.astro';
 import { getCollection } from 'astro:content';
-import { games, platforms, hostGroups, PLAYABILITY, typeLabel, stageLabel, fmt, recentChanges } from '../lib/games';
+import { games, originals, platforms, hostGroups, PLAYABILITY, typeLabel, stageLabel, fmt, recentChanges } from '../lib/games';
 import { u, SITE } from '../site';
 
 const featured = games.find((g) => g.featured) ?? games[0];
@@ -29,6 +29,10 @@ const jsonLd = {
 };
 ---
 <Base jsonLd={jsonLd}>
+  <section class="section">
+    <h1 style="font-size:34px">{SITE.name}</h1>
+    <p class="lead">A hand-reviewed catalog of {games.length} game decompilations, recompilations, ports and remakes across {originals.length} original games. Every project links to its own repository — we never host games, ROMs or downloads, and you need your own copy of the original game to play.</p>
+  </section>
   <section class="section" id="catalog">
     {types.length > 0 && (
       <div class="chips" role="group" aria-label="Filter by type">
@@ -85,7 +89,7 @@ const jsonLd = {
     <section class="hero">
       <div class="txt">
         <span class="tag" style="align-self:flex-start">Featured</span>
-        <h1>{featured.title}</h1>
+        <h2>{featured.title}</h2>
         <p>{featured.summary ?? featured.description}</p>
         <div class="tags">
           {typeLabel(featured.type) && <span class="tag">{typeLabel(featured.type)}</span>}

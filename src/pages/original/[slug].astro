@@ -14,6 +14,9 @@ const Guide = guide ? (await render(guide)).Content : null;
 const platforms = [...new Set(o.games.map((g) => g.platform).filter(Boolean) as string[])];
 const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
 const buySource = [...o.games].sort((a, b) => b.stars - a.stars).find((g) => g.buy);
+const topGame = [...o.games].sort((a, b) => b.stars - a.stars)[0];
+const metaDescription = `${o.games.length} decompilation, recompilation, port and remake project${o.games.length === 1 ? '' : 's'} for ${o.name}${platforms.length ? ` (${platforms.join(', ')})` : ''}. Start with ${topGame.title} (${topGame.stars.toLocaleString('en-US')} stars).`;
+const guideUpdated = guide?.data.updated ? fmt(guide.data.updated.toISOString()) : undefined;
 const abs = (p: string) => new URL(u(p), Astro.site ?? Astro.url).href;
 const pageUrl = abs(`original/${o.slug}/`);
 const jsonLd = [
@@ -22,7 +25,8 @@ const jsonLd = [
     '@type': 'CollectionPage',
     name: `${o.name} projects`,
     url: pageUrl,
-    description: `Decompilations, recompilations, ports and remakes for ${o.name}.`,
+    description: metaDescription,
+    ...(guideUpdated ? { dateModified: guideUpdated } : {}),
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: o.games.length,
@@ -45,7 +49,7 @@ const jsonLd = [
   },
 ];
 ---
-<Base title={o.name} description={`Decompilations, recompilations, ports and remakes for ${o.name}.`} jsonLd={jsonLd}>
+<Base title={o.name} description={metaDescription} dateModified={guideUpdated} jsonLd={jsonLd}>
   <nav class="small" aria-label="Breadcrumb">
     <a href={u()}>Browse</a> / <a href={u('original/')}>By game</a> / {o.name}
   </nav>
