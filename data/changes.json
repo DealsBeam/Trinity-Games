@@ -2,6 +2,60 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "zolaware/reblue",
+  "tag": "v1.5.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "vfjoo888/Super3D",
+  "tag": "v0.8.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.4.5"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "opentestdriveunlimited/OpenTestDriveUnlimited",
+  "tag": "v0.2"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "nsmbu-recomp/nsmbu-recomp",
+  "tag": "v0.14.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "mathewdouglas/Project-Tourline-5",
+  "tag": "v0.6.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "koenhendriks/SSX3-recomp",
+  "tag": "v1.0.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "khorne-hub/gu-native",
+  "tag": "v1.2.1"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "khorne-hub/4u-native",
+  "tag": "v1.2.1"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "gamboozino/ng2recomp",
   "tag": "v0.9.11"
  },
@@ -1144,59 +1198,5 @@
   "type": "release",
   "repo": "nsmbu-recomp/nsmbu-recomp",
   "tag": "v0.13.0"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "mstan/SonicTheHedgehog2Recomp",
-  "tag": "v1.2.9"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "mr-finster/vf2-recomp",
-  "tag": "v0.1.26"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "morerokk/MHGURecomp",
-  "tag": "0.21.8"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "gamboozino/ng2recomp",
-  "tag": "v0.9.9"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "Buyukcaglar/NFS3",
-  "tag": "v1.3.1"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-  "tag": "v1.3.2"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "mstan/SuperMetroidRecomp",
-  "tag": "v0.4.17"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "gamboozino/ngbrecomp",
-  "tag": "v1.1.4"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "gamboozino/ng2recomp",
-  "tag": "v0.9.8"
  }
 ]
