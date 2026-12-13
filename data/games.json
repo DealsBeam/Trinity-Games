@@ -3008,7 +3008,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:08:56Z",
+  "pushedAt": "2026-12-13T12:17:20Z",
   "license": null,
   "release": null,
   "sources": [
@@ -5126,11 +5126,11 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:58:55Z",
+  "pushedAt": "2026-12-13T12:21:25Z",
   "license": "MIT",
   "release": {
-   "tag": "v1.9.6",
-   "date": "2026-12-13T11:15:45Z"
+   "tag": "v1.9.7",
+   "date": "2026-12-13T12:21:12Z"
   },
   "sources": [
    "topic:decompilation"
@@ -17640,11 +17640,11 @@
   "stars": 326,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:02:45Z",
+  "pushedAt": "2026-12-13T12:15:10Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.6.0",
-   "date": "2026-12-06T16:01:45Z"
+   "tag": "v0.7.0",
+   "date": "2026-12-13T12:15:08Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -17664,11 +17664,11 @@
   "stars": 53,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T16:07:33Z",
+  "pushedAt": "2026-12-13T12:16:48Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.3.0",
-   "date": "2026-12-06T16:05:07Z"
+   "tag": "v0.4.0",
+   "date": "2026-12-13T12:15:30Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -19909,7 +19909,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:51:31Z",
+  "pushedAt": "2026-12-13T12:09:17Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -25991,7 +25991,7 @@
   "stars": 63913,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:01:20Z",
+  "pushedAt": "2026-12-13T12:16:50Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v0.1.6",
@@ -29637,7 +29637,7 @@
   "repo": "CameronStorer/MKDSrust",
   "url": "https://github.com/CameronStorer/MKDSrust",
   "description": "Mario Kart DS native PC and Android port: a static recompilation and decompilation in Rust, with widescreen and mods. Bring your own ROM.",
-  "stars": 24,
+  "stars": 25,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T21:41:57Z",
@@ -30037,7 +30037,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T10:37:42Z",
+  "pushedAt": "2026-12-13T12:14:32Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -33456,7 +33456,7 @@
   "stars": 250,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:29:41Z",
+  "pushedAt": "2026-12-13T12:11:28Z",
   "license": "MIT",
   "release": {
    "tag": "v0.7.1",
@@ -37067,7 +37067,7 @@
   "stars": 28,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:43:34Z",
+  "pushedAt": "2026-12-13T12:13:54Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v2.1.0",
@@ -40667,7 +40667,6 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-27",
@@ -40989,7 +40988,7 @@
   "repo": "crspytopgn/openmcm2",
   "url": "https://github.com/crspytopgn/openmcm2",
   "description": "Open-source engine for Motocross Madness 2, rewritten from scratch in Rust. Native on macOS, Windows and Linux. Bring your own copy of the game.",
-  "stars": 53,
+  "stars": 54,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T23:39:18Z",
@@ -44462,7 +44461,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:44:11Z",
+  "pushedAt": "2026-12-13T12:20:16Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.2",
@@ -56015,11 +56014,11 @@
   "stars": 1587,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:05:23Z",
+  "pushedAt": "2026-12-13T12:11:18Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "latest",
-   "date": "2026-12-13T02:29:59Z"
+   "date": "2026-12-13T12:11:19Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -56667,7 +56666,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:59:34Z",
+  "pushedAt": "2026-12-13T12:18:16Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -64169,7 +64168,7 @@
   "repo": "fearkov/3dsrecomp",
   "url": "https://github.com/fearkov/3dsrecomp",
   "description": "Static recompiler for Nintendo 3DS games, from ARM to C",
-  "stars": 118,
+  "stars": 119,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-24T20:24:10Z",
@@ -82266,10 +82265,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12154,
+  "stars": 12155,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:04:45Z",
+  "pushedAt": "2026-12-13T12:17:49Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -83274,7 +83273,7 @@
   "stars": 174,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:24:26Z",
+  "pushedAt": "2026-12-13T12:09:27Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "4.3.0-55",
@@ -90933,7 +90932,7 @@
   "stars": 107,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:56:06Z",
+  "pushedAt": "2026-12-13T12:11:46Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -94265,11 +94264,11 @@
   "stars": 4963,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:51:56Z",
+  "pushedAt": "2026-12-13T12:15:39Z",
   "license": "Apache-2.0",
   "release": {
-   "tag": "v0.8.0",
-   "date": "2026-12-13T08:54:23Z"
+   "tag": "v0.8.1",
+   "date": "2026-12-13T12:15:39Z"
   },
   "sources": [
    "awesome-switch-recomp",
@@ -101405,7 +101404,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:47:53Z",
+  "pushedAt": "2026-12-13T12:15:47Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.5.1",
@@ -102450,7 +102449,7 @@
   "stars": 183,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T09:49:12Z",
+  "pushedAt": "2026-12-13T12:13:24Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -103230,7 +103229,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:07:17Z",
+  "pushedAt": "2026-12-13T12:10:36Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -103534,7 +103533,7 @@
   "stars": 360,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T18:11:27Z",
+  "pushedAt": "2026-12-13T12:16:45Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.1",
@@ -105521,7 +105520,7 @@
   "stars": 161,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:08:29Z",
+  "pushedAt": "2026-12-13T12:16:18Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -108587,10 +108586,10 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16593,
+  "stars": 16594,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:05:09Z",
+  "pushedAt": "2026-12-13T12:15:20Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -110902,7 +110901,7 @@
   "repo": "LiamTrader43/Raven-Claw",
   "url": "https://github.com/LiamTrader43/Raven-Claw",
   "description": "A native Windows port of the Linux arcade build of Halo: Fireteam Raven (Raw Thrills, v3.11).",
-  "stars": 0,
+  "stars": 1,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T18:30:34Z",
@@ -112850,7 +112849,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 9962,
+  "stars": 9963,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T01:13:11Z",
@@ -113459,7 +113458,7 @@
   "stars": 428,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:42:43Z",
+  "pushedAt": "2026-12-13T12:13:09Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -119815,7 +119814,7 @@
   "stars": 85,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:49:48Z",
+  "pushedAt": "2026-12-13T12:09:35Z",
   "license": null,
   "release": null,
   "sources": [
@@ -122393,7 +122392,7 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-06T22:16:58Z",
+  "pushedAt": "2026-12-13T12:17:12Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0",
@@ -124704,7 +124703,7 @@
   "repo": "metalwatch-vi/metalwatch-vi.github.io",
   "url": "https://github.com/metalwatch-vi/metalwatch-vi.github.io",
   "description": "Independent Apple Silicon (M1–M6) & PS5 compatibility tracker for VI / Leonida console builds — Native Metal, ARM64 AOT, CrossOver/D3DMetal & audited Mac benchmarks.",
-  "stars": 24,
+  "stars": 25,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T10:19:16Z",
@@ -130325,7 +130324,7 @@
   "repo": "MrJackSpade/SuperMetroidDecomp",
   "url": "https://github.com/MrJackSpade/SuperMetroidDecomp",
   "description": null,
-  "stars": 90,
+  "stars": 91,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T07:37:10Z",
@@ -133741,7 +133740,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:34:20Z",
+  "pushedAt": "2026-12-13T12:14:31Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -133762,7 +133761,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:36:07Z",
+  "pushedAt": "2026-12-13T12:14:35Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -133780,7 +133779,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:34:52Z",
+  "pushedAt": "2026-12-13T12:15:00Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -133834,7 +133833,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:34:42Z",
+  "pushedAt": "2026-12-13T12:14:50Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -133852,7 +133851,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:36:12Z",
+  "pushedAt": "2026-12-13T12:14:47Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -133870,7 +133869,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:34:34Z",
+  "pushedAt": "2026-12-13T12:14:43Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -135318,7 +135317,7 @@
   "repo": "nathanialf/tlg",
   "url": "https://github.com/nathanialf/tlg",
   "description": "Decompilation of The Last Guardian (PS4)",
-  "stars": 8,
+  "stars": 9,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T10:49:01Z",
@@ -135414,7 +135413,7 @@
   "repo": "NationalSecurityAgency/ghidra",
   "url": "https://github.com/NationalSecurityAgency/ghidra",
   "description": "Ghidra is a software reverse engineering (SRE) framework",
-  "stars": 102932,
+  "stars": 102933,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T20:07:01Z",
@@ -137152,7 +137151,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:09:14Z",
+  "pushedAt": "2026-12-13T12:19:16Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -137481,7 +137480,7 @@
   "repo": "NicoWayne95/lcs-ps2-recomp",
   "url": "https://github.com/NicoWayne95/lcs-ps2-recomp",
   "description": "Experimental PS2-to-Windows recompilation project focused on compatibility, graphics rendering and performance.",
-  "stars": 169,
+  "stars": 170,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T12:20:09Z",
@@ -139083,7 +139082,7 @@
   "stars": 1156,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:59:20Z",
+  "pushedAt": "2026-12-13T12:13:58Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1019",
@@ -139671,6 +139670,7 @@
    "date": "2026-12-13T11:33:15Z"
   },
   "sources": [
+   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
@@ -144463,7 +144463,7 @@
   "stars": 120,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:51:50Z",
+  "pushedAt": "2026-12-13T12:17:08Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.9.7",
@@ -147123,7 +147123,7 @@
   "repo": "OpenTTD/OpenTTD",
   "url": "https://github.com/OpenTTD/OpenTTD",
   "description": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
-  "stars": 8585,
+  "stars": 8586,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T22:06:41Z",
@@ -150640,8 +150640,8 @@
   "pushedAt": "2026-12-13T11:52:27Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.9.8",
-   "date": "2026-12-12T02:11:39Z"
+   "tag": "v0.9.9",
+   "date": "2026-12-13T12:12:04Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -155859,7 +155859,7 @@
   "stars": 13,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:59:21Z",
+  "pushedAt": "2026-12-13T12:11:06Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.1.0",
@@ -156853,7 +156853,7 @@
   "repo": "pret/pokefirered",
   "url": "https://github.com/pret/pokefirered",
   "description": "Decompilation of Pokémon FireRed/LeafGreen",
-  "stars": 1745,
+  "stars": 1746,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-20T04:42:37Z",
@@ -162374,7 +162374,7 @@
   "repo": "ran-j/PS2Recomp",
   "url": "https://github.com/ran-j/PS2Recomp",
   "description": "Playstation 2 Static Recompiler & Runtime Tool to make native PC ports",
-  "stars": 3974,
+  "stars": 3975,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T04:37:51Z",
@@ -173994,7 +173994,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:08:39Z",
+  "pushedAt": "2026-12-13T12:14:40Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.0",
@@ -174934,7 +174934,7 @@
   "stars": 40,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:01:21Z",
+  "pushedAt": "2026-12-13T12:11:11Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -176487,7 +176487,7 @@
   "stars": 17642,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:01:17Z",
+  "pushedAt": "2026-12-13T12:15:27Z",
   "license": "MIT",
   "release": {
    "tag": "gui-v1.0.202612131141",
@@ -193363,7 +193363,7 @@
   "repo": "Swordfish90/Lemuroid",
   "url": "https://github.com/Swordfish90/Lemuroid",
   "description": "All in one emulator on Android!",
-  "stars": 4610,
+  "stars": 4611,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-24T22:35:31Z",
@@ -196829,7 +196829,7 @@
   "stars": 73,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:01:13Z",
+  "pushedAt": "2026-12-13T12:16:40Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -199289,7 +199289,7 @@
   "repo": "theflippedbit/opentyrian-nx",
   "url": "https://github.com/theflippedbit/opentyrian-nx",
   "description": "Port of OpenTryian to the Nintendo Switch",
-  "stars": 14,
+  "stars": 15,
   "archived": false,
   "fork": false,
   "pushedAt": "2021-02-14T01:58:54Z",
@@ -202952,7 +202952,7 @@
   "repo": "tmcleroy/soulcalibur2-recomp",
   "url": "https://github.com/tmcleroy/soulcalibur2-recomp",
   "description": "Soulcalibur II (Xbox) as a native port for macOS, Linux/Steam Deck and Windows, with Link and Heihachi from your own discs",
-  "stars": 198,
+  "stars": 199,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T06:17:09Z",
@@ -203671,7 +203671,7 @@
   "stars": 355,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T11:46:39Z",
+  "pushedAt": "2026-12-13T12:15:13Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -215640,7 +215640,7 @@
   "stars": 24,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:02:37Z",
+  "pushedAt": "2026-12-13T12:11:34Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -215726,7 +215726,7 @@
   "repo": "whovian64/pocket-native",
   "url": "https://github.com/whovian64/pocket-native",
   "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
-  "stars": 411,
+  "stars": 412,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-03T22:53:00Z",
@@ -220726,7 +220726,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:12:48Z",
+  "pushedAt": "2026-12-13T12:15:28Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -222519,7 +222519,7 @@
   "stars": 1248,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:08:29Z",
+  "pushedAt": "2026-12-13T12:19:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.9",
@@ -222676,7 +222676,7 @@
   "stars": 1248,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:07:54Z",
+  "pushedAt": "2026-12-13T12:16:36Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.9",
@@ -222735,7 +222735,7 @@
   "repo": "YuutaTsubasa/ChaotixRecompiled",
   "url": "https://github.com/YuutaTsubasa/ChaotixRecompiled",
   "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
-  "stars": 84,
+  "stars": 85,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T08:37:22Z",
