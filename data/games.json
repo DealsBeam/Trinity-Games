@@ -7080,6 +7080,43 @@
   "approved": false,
   "gone": false
  },
+ "alex61194/twin-embers": {
+  "repo": "alex61194/twin-embers",
+  "url": "https://github.com/alex61194/twin-embers",
+  "description": "Native Nintendo 3DS port of Pokémon FireRed. Source only; build it with your own ROM.",
+  "stars": 69,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-30T13:50:03Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.7.0",
+   "date": "2026-11-26T03:47:13Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Twin Embers",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Pokémon FireRed",
+  "summary": "A native Nintendo 3DS port of Pokémon FireRed, rebuilt to use both screens of the handheld with day-and-night presentation. It is source only: build it with your own ROM, and no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+FireRed+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
+ },
  "alex842023/ridgeracer6-recompilation": {
   "repo": "Alex842023/RidgeRacer6-Recompilation",
   "url": "https://github.com/Alex842023/RidgeRacer6-Recompilation",
@@ -8952,6 +8989,40 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "alexgg1014/the-legend-of-zelda-the-minish-cap-alek-s-ultimate-nx-edition": {
+  "repo": "Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+  "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
+  "description": "Nintendo Switch-focused Minish Cap port with DUAL/FLIP layouts, touchscreen second-screen UI, RetroAchievements and QoL improvements. Unofficial fan project; no ROM included.",
+  "stars": 68,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-27T17:47:44Z",
+  "license": null,
+  "release": {
+   "tag": "v2.0.2",
+   "date": "2026-11-27T17:47:44Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Alek's Minish Cap NX Edition",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "The Legend of Zelda: The Minish Cap",
+  "summary": "A Nintendo Switch homebrew edition of the native Minish Cap port, built on the open-source decompilation, with DUAL/FLIP dual-screen layouts, a touchscreen second-screen UI, RetroAchievements and quality-of-life improvements. It is an unofficial fan project and includes no ROM.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+The+Minish+Cap+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "alexishida/libtrpak": {
   "repo": "alexishida/libtrpak",
@@ -22327,6 +22398,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T07:49:51Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22349,28 +22442,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T07:49:51Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -38879,6 +38950,44 @@
   "approved": false,
   "gone": false
  },
+ "coockie1173/janus-project": {
+  "repo": "Coockie1173/Janus-Project",
+  "url": "https://github.com/Coockie1173/Janus-Project",
+  "description": "PC Port for GoldenEye Wii",
+  "stars": 51,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T21:58:03Z",
+  "license": "MPL-2.0",
+  "release": {
+   "tag": "latest",
+   "date": "2026-12-11T21:58:03Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "GoldenEye Wii Janus Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "GoldenEye 007 (Wii)",
+  "summary": "A native PC port of GoldenEye 007 (Wii, Eurocom 2010, NTSC-U SJBE52) by static recompilation, built on the wiikit toolkit with native mouse and keyboard support, quality-of-life fixes, cheats and speedrun timers. It holds no copyrighted data; you need your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Wii&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "NTSC-U SJBE52",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
+ },
  "cookgreen/corrinoengine": {
   "repo": "cookgreen/CorrinoEngine",
   "url": "https://github.com/cookgreen/CorrinoEngine",
@@ -51461,6 +51570,38 @@
   "approved": false,
   "gone": false
  },
+ "dk8827/cnc-port": {
+  "repo": "dk8827/cnc-port",
+  "url": "https://github.com/dk8827/cnc-port",
+  "description": "Unofficial working port of Command & Conquer: Tiberian Dawn running natively on iOS, Android and macOS.",
+  "stars": 75,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-07-12T08:03:08Z",
+  "license": "NOASSERTION",
+  "release": null,
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Command & Conquer Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Command & Conquer: Tiberian Dawn",
+  "summary": "A native source port of Command & Conquer (1995) for macOS, Android and iOS, based on Electronic Arts' released Tiberian Dawn source and running through SDL2. The macOS Apple Silicon build runs today; the mobile builds are debug builds for development. Source only, no game data.",
+  "buy": "https://www.amazon.com/s?k=Command+and+Conquer+Tiberian+Dawn+PC&tag=indkin-20",
+  "hosts": [
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
+ },
  "dk8827/ra-port": {
   "repo": "dk8827/ra-port",
   "url": "https://github.com/dk8827/ra-port",
@@ -61368,6 +61509,43 @@
   "approved": false,
   "gone": false
  },
+ "ethanseagull/mariokartwiids": {
+  "repo": "ethanseagull/MarioKartWiiDS",
+  "url": "https://github.com/ethanseagull/MarioKartWiiDS",
+  "description": "A native Nintendo 3DS port of Mario Kart Wii",
+  "stars": 84,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-27T21:20:04Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v1.3.0",
+   "date": "2026-11-27T21:20:05Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart WiiDS",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Mario Kart Wii",
+  "summary": "A native Nintendo 3DS port of Mario Kart Wii, built on Epic0522's Redux port and adding Old 3DS support, ghosts, graphics settings and general optimization. All 32 courses, Grand Prix, VS and time trials are in, converted from your own disc; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+Wii+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
+ },
  "etheraura/xenogears": {
   "repo": "EtherAura/xenogears",
   "url": "https://github.com/EtherAura/xenogears",
@@ -68935,6 +69113,44 @@
   "approved": false,
   "gone": false
  },
+ "fwha/lost-paradise": {
+  "repo": "Fwha/Lost-Paradise",
+  "url": "https://github.com/Fwha/Lost-Paradise",
+  "description": "Native Linux and Windows host for the PS4 game Fist of the North Star: Lost Paradise, loading your own dump.",
+  "stars": 55,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-12T19:04:54Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.9.2",
+   "date": "2026-12-12T19:06:36Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Lost Paradise Native",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Fist of the North Star: Lost Paradise",
+  "summary": "A native Linux and Windows host for Fist of the North Star: Lost Paradise (PS4, CUSA12776 or CUSA12781): a C++ program loads the game's original x86-64 code, answers its PS4 system calls itself and recompiles its GPU shaders to Vulkan. No game code or data is included; bring your own dump.",
+  "buy": "https://www.amazon.com/s?k=Fist+of+the+North+Star+Lost+Paradise+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA12776 / CUSA12781",
+  "verifiedAt": "2026-12-12"
+ },
  "fxdf-iv/black-enchanced": {
   "repo": "Fxdf-IV/Black-Enchanced",
   "url": "https://github.com/Fxdf-IV/Black-Enchanced",
@@ -71775,26 +71991,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -71837,6 +72033,64 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
+  "approved": false,
+  "gone": false
+ },
+ "ggmartinez/castlevanialoi-pc": {
+  "repo": "ggMartinez/CastlevaniaLOI-PC",
+  "url": "https://github.com/ggMartinez/CastlevaniaLOI-PC",
+  "description": "Castlevania: Lament of Innocence ported to PC",
+  "stars": 58,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-16T03:52:26Z",
+  "license": null,
+  "release": {
+   "tag": "0.5.0",
+   "date": "2026-11-08T19:54:59Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Castlevania: Lament of Innocence PC",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Castlevania: Lament of Innocence",
+  "summary": "A native Windows port of Castlevania: Lament of Innocence by static recompilation, translating the PS2 MIPS code to C++ so no instruction emulation is used. It is early work in progress: it boots and plays the intro but crashes when the intro text ends, so it is not yet playable.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Lament+of+Innocence+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SLUS-20733 v1.01 (US)",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "gh0stblade/kain2": {
   "repo": "Gh0stBlade/KAIN2",
@@ -79256,6 +79510,40 @@
    "Nintendo Switch (homebrew)"
   ],
   "playability": "partial",
+  "verifiedAt": "2026-12-12"
+ },
+ "hderick/openblops-nx": {
+  "repo": "HDErick/OpenBLOPS-NX",
+  "url": "https://github.com/HDErick/OpenBLOPS-NX",
+  "description": "OpenBLOPS - Switch Port",
+  "stars": 57,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T14:20:18Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "1.1.1",
+   "date": "2026-11-30T22:31:36Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "OpenBLOPS NX",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Call of Duty: Black Ops",
+  "summary": "A source reconstruction of Call of Duty: Black Ops for Windows PC and Nintendo Switch, with Campaign, Multiplayer and Zombies playable, including base-game and DLC Zombies maps. Multiplayer and Zombies use direct-connect builds; local split-screen is experimental.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Black+Ops+PC&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)",
+   "Windows"
+  ],
+  "playability": "playable",
   "verifiedAt": "2026-12-12"
  },
  "headshot2017/3dpinball-dc": {
@@ -119881,6 +120169,44 @@
   "approved": false,
   "gone": false
  },
+ "mathewdouglas/project-tourline-5": {
+  "repo": "mathewdouglas/Project-Tourline-5",
+  "url": "https://github.com/mathewdouglas/Project-Tourline-5",
+  "description": "Gran Turismo 5: unofficial PC port (static recompilation), split from the GT5P repo gt5 branch",
+  "stars": 84,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-12T21:17:13Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v0.5.1",
+   "date": "2026-12-12T02:26:01Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Project Tourline 5",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Gran Turismo 5",
+  "summary": "An unofficial static recompilation of Gran Turismo 5 (US disc BCUS98114) for Windows x64, translating the game's PowerPC code ahead of time and rendering with Direct3D 12, with no emulator at runtime. Releases mark it playable: solo races and menus run at a locked 60 fps.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+5+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "01.04 / 02.11",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
+ },
  "mathewdouglas/tourline-prologue": {
   "repo": "mathewdouglas/Tourline-Prologue",
   "url": "https://github.com/mathewdouglas/Tourline-Prologue",
@@ -158955,6 +159281,43 @@
   "approved": false,
   "gone": false
  },
+ "qnfn/driveclub-port": {
+  "repo": "qnfn/Driveclub-Port",
+  "url": "https://github.com/qnfn/Driveclub-Port",
+  "description": "Driveclub PS4 PC Port",
+  "stars": 59,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-18T20:20:56Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "windows-v0.6.4",
+   "date": "2026-11-18T20:21:26Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "DriveClub Native",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "DriveClub",
+  "summary": "The Windows backend of Driveclub Native: DRIVECLUB (PS4, CUSA00003 v1.28) running natively on Windows, with the game's own x86-64 code executing directly on the PC and graphics translated to Vulkan, plus FSR upscaling, an unlocked frame rate and save-profile management.",
+  "buy": "https://www.amazon.com/s?k=DriveClub+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA00003 v1.28",
+  "verifiedAt": "2026-12-12"
+ },
  "qnfn/grport": {
   "repo": "qnfn/GRport",
   "url": "https://github.com/qnfn/GRport",
@@ -163219,6 +163582,45 @@
   "approved": false,
   "gone": false
  },
+ "recompsmith/dragon-quest-ix-modern": {
+  "repo": "recompsmith/Dragon-Quest-IX-Modern",
+  "url": "https://github.com/recompsmith/Dragon-Quest-IX-Modern",
+  "description": "Native PC recompilation of Dragon Quest IX from your own cartridge dump; a draft test bed for an upcoming remake.",
+  "stars": 58,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T04:19:39Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "v4.9",
+   "date": "2026-12-05T14:51:45Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Quest IX Modern",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo DS",
+  "original": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "summary": "A draft recompilation project turning your own Dragon Quest IX cartridge (European or USA) into a native PC program, recompiling the ARM code to C with an SDL3/OpenGL runtime rebuilding the DS hardware. It is a fork of dqix-enhanced and a test bed for an upcoming remake; no game data.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Quest+IX+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
+ },
  "recompteam/disruptorrecomp": {
   "repo": "RecompTeam/DisruptorRecomp",
   "url": "https://github.com/RecompTeam/DisruptorRecomp",
@@ -166843,6 +167245,36 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "rinnegatamante/ldhewm3-rearmed": {
+  "repo": "Rinnegatamante/ldhewm3-rearmed",
+  "url": "https://github.com/Rinnegatamante/ldhewm3-rearmed",
+  "description": "Port of Doom 3 for PSVITA formerly named Potatoom 3. (Based on https://github.com/emileb/d3es-multithread )",
+  "stars": 58,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-09-13T23:41:26Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "LDhewm3 ReARMed",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Doom 3",
+  "summary": "A low-end fork of dhewm3 focused on running Doom 3 well on modest hardware, with a dedicated PlayStation Vita build using vitaGL. It trades graphical fidelity for performance, and some moving entities can stick until you save and reload.",
+  "buy": "https://www.amazon.com/s?k=Doom+3+PC&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
  },
  "rinnegatamante/raider-vita": {
   "repo": "Rinnegatamante/raider-vita",
@@ -208077,6 +208509,47 @@
   "approved": false,
   "gone": false
  },
+ "vancevcs/vcspc": {
+  "repo": "vancevcs/VCSPC",
+  "url": "https://github.com/vancevcs/VCSPC",
+  "description": "PC port of the PSP game Grand Theft Auto: Vice City Stories, built from your own USA UMD dump.",
+  "stars": 56,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-01T18:44:40Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v2026.10.15",
+   "date": "2026-10-15T14:55:37Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "GTA Vice City Stories PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Grand Theft Auto: Vice City Stories",
+  "summary": "A PC port of the PSP game Grand Theft Auto: Vice City Stories, made to play like a PC GTA: mouse look and aiming, WASD controls, an HD texture pack, real-time shadows and a GTA-style menu. It runs on Windows, macOS, Android and iOS from your own USA UMD dump (ULUS10160).",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+Vice+City+Stories+PlayStation+Portable&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "ULUS10160 (US UMD)",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
+ },
  "vandalsempire/lain-psx-decompiled-android": {
   "repo": "VandalsEmpire/lain-psx-decompiled-android",
   "url": "https://github.com/VandalsEmpire/lain-psx-decompiled-android",
@@ -217532,26 +218005,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 4,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -217564,6 +218017,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 4,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
