@@ -2,6 +2,12 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "zer0ducksgiven/PGR4-ReGPU",
+  "tag": "v0.5.5"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "spacestate1/albw-native",
   "tag": "v0.6.1"
  },
