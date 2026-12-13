@@ -2,6 +2,18 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "khorne-hub/gu-native",
+  "tag": "v1.2"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "khorne-hub/4u-native",
+  "tag": "v1.2"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "vita-recomps/ss-delta",
   "tag": "v0.8.1"
  },
@@ -1186,17 +1198,5 @@
   "type": "release",
   "repo": "morerokk/MHGURecomp",
   "tag": "0.21.2"
- },
- {
-  "at": "2026-12-03",
-  "type": "release",
-  "repo": "Dittobyte/Recompia",
-  "tag": "v0.22.5"
- },
- {
-  "at": "2026-12-01",
-  "type": "release",
-  "repo": "morerokk/MHGURecomp",
-  "tag": "0.21.1"
  }
 ]
