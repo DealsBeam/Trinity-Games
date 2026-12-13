@@ -1,0 +1,43 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { originals, typeLabel, fmt } from '../../lib/games';
+import { u } from '../../site';
+
+const bySlug = new Map(originals.map((o) => [o.slug, o]));
+const guides = await getCollection('guides');
+const entries = guides
+  .map((g) => ({ guide: g, original: bySlug.get(g.id) }))
+  .filter((e) => e.original)
+  .sort((a, b) => a.original!.name.localeCompare(b.original!.name));
+const projectCount = entries.reduce((n, e) => n + e.original!.games.length, 0);
+---
+<Base
+  title="Guides"
+  description={`Browse ${entries.length} written guides to the decompilations, recompilations, ports and remakes catalogued at Trinity Games.`}
+>
+  <nav class="small" aria-label="Breadcrumb"><a href={u()}>Browse</a> / Guides</nav>
+  <div class="section">
+    <h1 style="font-size:34px">Guides</h1>
+    <p class="lead">Every guide sits at the top of its game's page: which project to start with, what it runs on, and what you need from your own copy of the original game. Pick a game to read its guide.</p>
+    <p class="notice">{entries.length} guides · {projectCount} projects covered</p>
+  </div>
+  <div class="cols">
+    {entries.map((e) => {
+      const o = e.original!;
+      const types = [...new Set(o.games.map((g) => g.type).filter(Boolean) as string[])];
+      return (
+        <a class="panel" href={u(`original/${o.slug}/`)}>
+          <h2 style="font-size:19px">{o.name}</h2>
+          <p class="sub" style="margin-top:6px">
+            {o.games.length} project{o.games.length === 1 ? '' : 's'}
+            {e.guide.data.updated && ` · Guide updated ${fmt(e.guide.data.updated.toISOString())}`}
+          </p>
+          <div class="tags" style="margin-top:10px">
+            {types.map((t) => <span class="tag">{typeLabel(t)}</span>)}
+          </div>
+        </a>
+      );
+    })}
+  </div>
+</Base>
