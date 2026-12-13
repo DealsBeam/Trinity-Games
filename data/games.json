@@ -22327,6 +22327,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T07:49:51Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22349,28 +22371,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T07:49:51Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -48545,6 +48545,46 @@
   "verifiedAt": "2026-12-08",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
+ "desm0nt/torchlight2-port": {
+  "repo": "Desm0nt/torchlight2-port",
+  "url": "https://github.com/Desm0nt/torchlight2-port",
+  "description": "Torchlight II (Nintendo Switch) running natively on Android: full touch control, widescreen, PC mods",
+  "stars": 40,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-27T18:19:28Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v0.1.17",
+   "date": "2026-11-27T17:56:54Z"
+  },
+  "sources": [
+   "heldgames",
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Torchlight II Android",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Torchlight II",
+  "summary": "A native Android port of the Nintendo Switch version of Torchlight II: the game's own AArch64 program runs directly on the phone CPU while a small host provides Switch services and replays NVN on Vulkan. Dump your own game, update v327680 and prod.keys; no content or keys included.",
+  "buy": "https://www.amazon.com/s?k=Torchlight+II+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update",
+   "keys"
+  ],
+  "gameVersion": "v327680",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
+ },
  "desmou/mm7recomp": {
   "repo": "desmou/MM7Recomp",
   "url": "https://github.com/desmou/MM7Recomp",
@@ -52361,6 +52401,39 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "dorakyuraduang/whitealbum2-android": {
+  "repo": "dorakyuraduang/whitealbum2-Android",
+  "url": "https://github.com/dorakyuraduang/whitealbum2-Android",
+  "description": "WHITE ALBUM2 本体 / Special Contents 静态重编译；Android ARM64 / Windows x64 共用 AOT。SC 支持中文、日文、English；Godot 移植版见 godot 分支。",
+  "stars": 277,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-08T11:09:16Z",
+  "license": "MIT",
+  "release": {
+   "tag": "r0.2.129",
+   "date": "2026-12-08T11:11:08Z"
+  },
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "WHITE ALBUM2 Android",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "WHITE ALBUM2",
+  "summary": "A static recompilation of the visual novel WHITE ALBUM2 and its Special Contents for Android ARM64 and Windows x64, sharing one AOT logic core. It reads your own original PAK resources directly, with no bulk unpacking needed, and Special Contents supports Chinese, Japanese and English.",
+  "buy": "https://www.amazon.com/s?k=WHITE+ALBUM2+PC&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "Windows"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
  },
  "dorgengoa/rgdecomp": {
   "repo": "Dorgengoa/RGDecomp",
@@ -71525,6 +71598,42 @@
   "approved": false,
   "gone": false
  },
+ "germanalvarez15/nfsmw-vita": {
+  "repo": "germanalvarez15/nfsmw-vita",
+  "url": "https://github.com/germanalvarez15/nfsmw-vita",
+  "description": "Need for Speed: Most Wanted (PS2) port to PS Vita",
+  "stars": 159,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-09T22:47:12Z",
+  "license": null,
+  "release": {
+   "tag": "1.7.0",
+   "date": "2026-12-07T15:20:27Z"
+  },
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Most Wanted PS Vita",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Need for Speed: Most Wanted",
+  "summary": "An unofficial port of Need for Speed: Most Wanted (PS2 Black Edition, SLUS-21351) to PlayStation Vita. It includes no game data: the setup reads your own legal disc or ISO copy and prepares the files for the Vita.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Most+Wanted+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
  "geroroy/nova-3-recomp": {
   "repo": "Geroroy/Nova-3-recomp",
   "url": "https://github.com/Geroroy/Nova-3-recomp",
@@ -71633,26 +71742,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -71693,6 +71782,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -83982,6 +84091,41 @@
   "firstSeen": "2026-12-07",
   "approved": false,
   "gone": false
+ },
+ "ichris4/metroidprimeportvr": {
+  "repo": "iChris4/MetroidPrimePortVR",
+  "url": "https://github.com/iChris4/MetroidPrimePortVR",
+  "description": "Native VR port of Metroid Prime (GameCube) for Windows and Meta Quest, built from the PrimeDecomp decompilation. No emulator, no game assets included: bring your own disc image.",
+  "stars": 44,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-12T23:39:13Z",
+  "license": "CC0-1.0",
+  "release": null,
+  "sources": [
+   "heldgames",
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Metroid Prime VR Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Metroid Prime",
+  "summary": "A native VR port of Metroid Prime for Windows PC VR (standalone Quest builds also exist), built from the PrimeDecomp decompilation with the Aurora renderer. No game assets are included: it reads your own disc image, with USA GM8E01 revisions 0-2 supported.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "GM8E01 rev 0-2",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "icosisenpai/aethernx": {
   "repo": "iCosiSenpai/AetherNX",
@@ -110179,6 +110323,40 @@
   "approved": false,
   "gone": false
  },
+ "lightvelox/sotc-vibe-pc": {
+  "repo": "LightVelox/sotc-vibe-pc",
+  "url": "https://github.com/LightVelox/sotc-vibe-pc",
+  "description": null,
+  "stars": 106,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-10-20T18:21:55Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Shadow of the Colossus PS2Recomp Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Shadow of the Colossus",
+  "summary": "A native Windows port of Shadow of the Colossus built by statically recompiling the PS2 code to C++ with PS2Recomp. All 16 colossus fights pass its automated harness. It accepts only the exact PAL SCES-53326 v1.00 disc image, hash-checked, and includes no game data.",
+  "buy": "https://www.amazon.com/s?k=Shadow+of+the+Colossus+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SCES-53326 v1.00 (PAL)",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
  "liinkpk/dissidia012-pc": {
   "repo": "LiinkPK/Dissidia012-PC",
   "url": "https://github.com/LiinkPK/Dissidia012-PC",
@@ -133318,6 +133496,45 @@
   "approved": false,
   "gone": false
  },
+ "n900x4/hauntingground-recomp-project": {
+  "repo": "N900x4/HauntingGround-Recomp-Project",
+  "url": "https://github.com/N900x4/HauntingGround-Recomp-Project",
+  "description": "This project aims to create a Natively running Windows & Linux port of Haunting Ground (PS2) by static recompilation: it will support up to 4K resolution with HD textures i upscaled myself and 60 fps . Requires an US ISO of Haunting Ground",
+  "stars": 69,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-10-31T23:18:56Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "v0.2",
+   "date": "2026-10-31T23:51:18Z"
+  },
+  "sources": [
+   "heldgames",
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Haunting Ground Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Haunting Ground",
+  "summary": "A native Windows and Linux port of Haunting Ground (US release, SLUS-21075) built by static recompilation from your own disc, with up to 4K, 60 fps through frame interpolation and upscaled HD textures. Version 0.2 is an early test release covering the opening areas.",
+  "buy": "https://www.amazon.com/s?k=Haunting+Ground+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SLUS-21075 (US)",
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
  "nabiscan58/wwhd-recomp-ps4-port": {
   "repo": "Nabiscan58/WWHD-Recomp-PS4-Port",
   "url": "https://github.com/Nabiscan58/WWHD-Recomp-PS4-Port",
@@ -136306,6 +136523,42 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "nicowayne95/lcs-ps2-recomp": {
+  "repo": "NicoWayne95/lcs-ps2-recomp",
+  "url": "https://github.com/NicoWayne95/lcs-ps2-recomp",
+  "description": "Experimental PS2-to-Windows recompilation project focused on compatibility, graphics rendering and performance.",
+  "stars": 165,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-03T12:20:09Z",
+  "license": null,
+  "release": {
+   "tag": "v0.3.0",
+   "date": "2026-11-24T20:21:31Z"
+  },
+  "sources": [
+   "heldgames"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "LCS PS2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Grand Theft Auto: Liberty City Stories",
+  "summary": "An experimental native Windows recompilation of the PlayStation 2 version of Grand Theft Auto: Liberty City Stories, using static recompilation, a custom runtime and a DirectX 11 renderer. It is in public beta and requires your own supported PS2 ISO; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+Liberty+City+Stories+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "nicupavel/openpanzer": {
   "repo": "nicupavel/openpanzer",
@@ -149491,6 +149744,38 @@
   "approved": false,
   "gone": false
  },
+ "patnosdd/hollow-knight-psvita": {
+  "repo": "PatnosDD/Hollow-Knight-PsVita",
+  "url": "https://github.com/PatnosDD/Hollow-Knight-PsVita",
+  "description": "Hollow Knight Port for PS VITA",
+  "stars": 230,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-02T19:07:47Z",
+  "license": null,
+  "release": {
+   "tag": "V1.0",
+   "date": "2026-11-02T19:07:48Z"
+  },
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "Hollow Knight PS Vita",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Hollow Knight",
+  "summary": "A fan port of Hollow Knight for PlayStation Vita, built by patching your own Steam or GOG copy into Vita-ready files. Textures are downsized and the frame rate is capped at 30 fps, with occasional audio glitches and longer loading times than on PC.",
+  "buy": "https://www.amazon.com/s?k=Hollow+Knight+PC&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
+ },
  "patodois/osp-fo4-play": {
   "repo": "patodois/osp-fo4-play",
   "url": "https://github.com/patodois/osp-fo4-play",
@@ -150804,6 +151089,38 @@
   ],
   "verifiedAt": "2026-12-08",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
+ },
+ "pelya/openttd-android": {
+  "repo": "pelya/openttd-android",
+  "url": "https://github.com/pelya/openttd-android",
+  "description": "OpenTTD for Android",
+  "stars": 136,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2025-04-23T11:00:42Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "1.9.1.77",
+   "date": "2019-04-26T20:39:42Z"
+  },
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "OpenTTD Android",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Transport Tycoon Deluxe",
+  "summary": "An Android port of OpenTTD, the open-source transport simulation based on Transport Tycoon Deluxe. It brings the PC, Linux and macOS game's rail, road, shipping and aviation tycoon play to Android phones and tablets, expanding the original with many added features.",
+  "buy": "https://www.amazon.com/s?k=Transport+Tycoon+Deluxe+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
  },
  "pencea-flavius/minecraft-pe-psp": {
   "repo": "Pencea-Flavius/Minecraft-PE-PSP",
@@ -166574,6 +166891,35 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "rinnegatamante/vitaquake": {
+  "repo": "Rinnegatamante/vitaQuake",
+  "url": "https://github.com/Rinnegatamante/vitaQuake",
+  "description": "Port of Quake for Playstation Vita",
+  "stars": 145,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-05-01T15:39:29Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "openports"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": true,
+  "gone": false,
+  "title": "vitaQuake",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Quake",
+  "summary": "A Quake engine source port for PlayStation Vita with GPU-accelerated rendering at native resolution, MSAA, gyroscope and touchscreen camera support, LAN and AdHoc multiplayer, and mod support. It runs your own Quake data, including official mission packs.",
+  "buy": "https://www.amazon.com/s?k=Quake+PC&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-12"
  },
  "rinnegatamante/vitartcw": {
   "repo": "Rinnegatamante/vitaRTCW",
@@ -217055,26 +217401,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 4,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -217087,6 +217413,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 4,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
