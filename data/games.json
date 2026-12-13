@@ -22497,29 +22497,6 @@
   "approved": false,
   "gone": false
  },
- "beveltipdrip/medievil_2019_pc_port": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T16:17:43Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false,
-  "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
  "beveltipdrip/medievil-dans-revival": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22543,6 +22520,29 @@
   "firstSeen": "2026-11-30",
   "approved": false,
   "gone": false
+ },
+ "beveltipdrip/medievil_2019_pc_port": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T16:17:43Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-25",
+  "approved": false,
+  "gone": false,
+  "aliasOf": "beveltipdrip/medievil-dans-revival"
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -72305,26 +72305,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72365,6 +72345,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -94726,15 +94726,29 @@
    "date": "2026-12-07T14:51:16Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-switch-recomp",
-   "gamingnews5-decomps",
-   "unbaked"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Diablo II: Resurrected Mobile",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Diablo II: Resurrected",
+  "summary": "An open-source compatibility layer that runs your own Nintendo Switch copy of Diablo II: Resurrected (with the Reign of the Warlock expansion) natively on iPhone, iPad, Mac and Android: the original game code executes natively with rebuilt touch controls at 60 fps.",
+  "buy": "https://www.amazon.com/s?k=Diablo+II+Resurrected+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "iOS",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "jhaizhou-ops/s2arm": {
   "repo": "jhaizhou-ops/S2Arm",
@@ -189418,15 +189432,25 @@
    "date": "2026-07-28T02:33:58Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Space Station 14",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Space Station 13",
+  "summary": "Space Station 14 is a remake of the cult-classic Space Station 13 running on Robust Toolbox, a homegrown C# engine, for Windows, Linux and macOS. Its content pack ships project-created assets under CC-BY-SA, with the game code under MIT.",
+  "buy": "https://www.amazon.com/s?k=Space+Station+13+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "spaced1127/aggressive-inline-static-recomp": {
   "repo": "Spaced1127/Aggressive-Inline-Static-Recomp",
@@ -198230,16 +198254,26 @@
    "date": "2026-04-21T16:17:38Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "VVVVVV",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "VVVVVV",
+  "summary": "Terry Cavanagh's own open-sourced SDL2 source port of his 2010 indie game VVVVVV, for Windows, Linux, macOS and Android. You are free to compile the game for your own personal use; the source ships no art or music, and the game remains commercially available.",
+  "buy": "https://www.amazon.com/s?k=VVVVVV+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "teruk/movbizz": {
   "repo": "teruk/movbizz",
@@ -220050,26 +220084,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220082,6 +220096,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
