@@ -2,6 +2,24 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "Supermedo/gowc-pc",
+  "tag": "v0.1.5"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "roz1077/true-crime-new-york-city-recomp",
+  "tag": "v1.0.2"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
+  "repo": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
+  "tag": "v2.0.0"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "yozander2009-stack/Metroid-Dread-Recomp",
   "tag": "v0.7.0"
  },
@@ -1180,23 +1198,5 @@
   "type": "release",
   "repo": "teclilla18/sonic-riders-recomp",
   "tag": "v0.13.0"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "nathanialf/ico-pc",
-  "tag": "v0.12.1"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "gamboozino/ngbrecomp",
-  "tag": "v1.1.2"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "florinp93/hells-gate-recomp",
-  "tag": "v0.8.8-beta"
  }
 ]
