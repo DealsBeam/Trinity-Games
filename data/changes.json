@@ -2,6 +2,12 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "spacestate1/albw-native",
+  "tag": "v0.6.1"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
   "tag": "v1.4.4"
  },
