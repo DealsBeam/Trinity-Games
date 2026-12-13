@@ -22390,6 +22390,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T07:53:22Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22412,28 +22434,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T07:53:22Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -72005,26 +72005,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72065,6 +72045,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -106520,6 +106520,44 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "krisztsa/oceantrirecomp": {
+  "repo": "krisztsa/OceanTriRecomp",
+  "url": "https://github.com/krisztsa/OceanTriRecomp",
+  "description": "Native Windows x64 port of Monster Hunter Tri (Wii) by ahead-of-time static recompilation.",
+  "stars": 61,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-10-24T22:58:16Z",
+  "license": null,
+  "release": {
+   "tag": "v1.9.5",
+   "date": "2026-10-24T17:56:25Z"
+  },
+  "sources": [
+   "pcgw",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OceanTriRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Monster Hunter Tri",
+  "summary": "A native Windows x64 port of Monster Hunter Tri developed by ahead-of-time static recompilation, unlike traditional dynamic emulation. It needs a legally obtained disc image of the game (European PAL RMHP08 recommended, in .iso or .rvz form) and modern Windows 10 or 11.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Tri+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "RMHP08 (PAL)",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "krixsan/basara-4-sumeragi-native-pc": {
   "repo": "krixsan/Basara-4-Sumeragi-Native-PC",
@@ -161187,6 +161225,43 @@
   "approved": false,
   "gone": false
  },
+ "radiatortwo/future_rust_cop": {
+  "repo": "RadiatorTwo/future_rust_cop",
+  "url": "https://github.com/RadiatorTwo/future_rust_cop",
+  "description": "Future Cop: L.A.P.D. (1998) recompiled at startup into native Rust code for Windows, Linux and macOS.",
+  "stars": 46,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-08T23:23:00Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.18.0",
+   "date": "2026-12-08T23:42:30Z"
+  },
+  "sources": [
+   "pcgw",
+   "recomp.fyi",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Future Cop: LAPD Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Future Cop: L.A.P.D.",
+  "summary": "Future Cop: L.A.P.D. (1998) running natively on Windows, Linux and macOS in Rust: it recompiles the original program into native code at startup and rebuilds graphics, sound, video and network play with OpenGL. The Android version is an early test; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Future+Cop+LAPD+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
+ },
  "radiuscrocmatch/gta6-gtavi-pc-port-clear-desk-e913": {
   "repo": "radiuscrocmatch/GTA6-GTAVI-PC-PORT-clear-desk-e913",
   "url": "https://github.com/radiuscrocmatch/GTA6-GTAVI-PC-PORT-clear-desk-e913",
@@ -215675,6 +215750,45 @@
   "approved": false,
   "gone": false
  },
+ "whompay/godfatherreborn": {
+  "repo": "whompay/GodfatherReborn",
+  "url": "https://github.com/whompay/GodfatherReborn",
+  "description": "Native Windows port of The Godfather: The Don’s Edition (PS3) by static recompilation with ps3recomp.",
+  "stars": 92,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-16T14:02:01Z",
+  "license": "Apache-2.0",
+  "release": {
+   "tag": "1.0",
+   "date": "2026-11-14T13:12:08Z"
+  },
+  "sources": [
+   "pcgw",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Godfather Reborn",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "The Godfather: The Don's Edition",
+  "summary": "An unofficial native Windows port of The Godfather: The Don's Edition (PS3, European release BLES00043), statically recompiling the Cell PowerPC and SPU code to x86-64 with ps3recomp so it runs as a normal Windows program. Marked playable, and built on your PC from your own disc.",
+  "buy": "https://www.amazon.com/s?k=The+Godfather+The+Dons+Edition+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "dump"
+  ],
+  "gameVersion": "BLES00043 (EU)",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
+ },
  "whompay/infamousreborn": {
   "repo": "whompay/inFAMOUSreborn",
   "url": "https://github.com/whompay/inFAMOUSreborn",
@@ -218707,26 +218821,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -218739,6 +218833,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
