@@ -21565,6 +21565,39 @@
   "approved": false,
   "gone": false
  },
+ "belmantegu/celesteandroid": {
+  "repo": "BelmanteGu/CelesteAndroid",
+  "url": "https://github.com/BelmanteGu/CelesteAndroid",
+  "description": "Native Android port of Celeste (2018) running your own PC copy: .NET + FNA + SDL3, Vulkan, FMOD, launcher with game import.",
+  "stars": 60,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-15T03:57:05Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v1.1.0",
+   "date": "2026-11-15T03:06:48Z"
+  },
+  "sources": [
+   "fangamesdb",
+   "openports"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Celeste Android",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Celeste",
+  "summary": "Celeste (2018) running natively on Android from your own PC copy: .NET on ARM64 with FNA, SDL3 and Vulkan, FMOD audio, touch controls and a widescreen mode, through a launcher that imports your game files once. No emulation and no browser are involved.",
+  "buy": "https://www.amazon.com/s?k=Celeste+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
+ },
  "belmantegu/shovelknight-pc": {
   "repo": "BelmanteGu/ShovelKnight-PC",
   "url": "https://github.com/BelmanteGu/ShovelKnight-PC",
@@ -22390,6 +22423,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T07:53:22Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22412,28 +22467,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T07:53:22Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -26519,6 +26552,45 @@
   "firstSeen": "2026-12-07",
   "approved": false,
   "gone": true
+ },
+ "brendonbusker/monado-ii": {
+  "repo": "brendonbusker/Monado-II",
+  "url": "https://github.com/brendonbusker/Monado-II",
+  "description": "Monado II: a Monado fork for Linux. Requires your own legally dumped Xenoblade Chronicles: Definitive Edition 2.0.0 files.",
+  "stars": 78,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-19T02:11:55Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.1.30",
+   "date": "2026-11-19T02:11:55Z"
+  },
+  "sources": [
+   "openports",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Monado II",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Xenoblade Chronicles: Definitive Edition",
+  "summary": "Monado II is a community fork of Monado, built on Peiikai's LASRecomp, recompiling Xenoblade Chronicles: Definitive Edition for PC with a native Linux port. Linux 0.1.29 is available; the Windows build is experimental with known flickering and incomplete qualification.",
+  "buy": "https://www.amazon.com/s?k=Xenoblade+Chronicles+Definitive+Edition+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "2.0.0",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "brendongl/pho-anh-hai-switch": {
   "repo": "brendongl/pho-anh-hai-switch",
@@ -72005,26 +72077,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72065,6 +72117,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -73820,6 +73892,46 @@
   "approved": false,
   "gone": false
  },
+ "gminustwo/albs": {
+  "repo": "gminustwo/albs",
+  "url": "https://github.com/gminustwo/albs",
+  "description": "A Link Between Screens: A Link Between Worlds as a native single-screen PC port. Bring your own copy of the game.",
+  "stars": 121,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T08:59:21Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v0.0.5",
+   "date": "2026-12-13T06:48:20Z"
+  },
+  "sources": [
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "A Link Between Screens",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "The Legend of Zelda: A Link Between Worlds",
+  "summary": "A Link Between Worlds recompiled from your own decrypted dump into a native single-screen program for Windows, Linux, macOS, Android and Steam Deck: the top screen fills your display and touch menus are drawn over the game when they open. Early status: it plays from the title screen to Lorule Castle at up to 144 fps.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+A+Link+Between+Worlds+Nintendo+3DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
+ },
  "gminustwo/bros35": {
   "repo": "gminustwo/bros35",
   "url": "https://github.com/gminustwo/bros35",
@@ -75351,13 +75463,31 @@
    "date": "2026-12-09T23:06:39Z"
   },
   "sources": [
-   "gamingnews5-decomps",
-   "porthub",
-   "unbaked"
+   "openports",
+   "emporium"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Grandia III: Open Skies",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Grandia III",
+  "summary": "Grandia III (PS2, 2005) as a real PC game: a native PC and Android port (also Steam Deck) with the program translated ahead of time, widescreen, 60 fps, savestates, subtitles, German and French translations and an optional undub. No game data is included.",
+  "buy": "https://www.amazon.com/s?k=Grandia+III+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "USA",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "granimated/hagi": {
   "repo": "GRAnimated/Hagi",
@@ -76540,6 +76670,40 @@
   ],
   "verifiedAt": "2026-12-12",
   "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
+ },
+ "gtteancum/openxml1xbox": {
+  "repo": "GTTeancum/OpenXML1xbox",
+  "url": "https://github.com/GTTeancum/OpenXML1xbox",
+  "description": "X-Men Legends original Xbox to Windows recompilation feasibility project targeting Direct3D 8",
+  "stars": 75,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-26T00:26:59Z",
+  "license": null,
+  "release": {
+   "tag": "1.0.2",
+   "date": "2026-11-15T01:01:58Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenXML1 (X-Men Legends)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "X-Men Legends",
+  "summary": "A Windows recompilation of the original Xbox X-Men Legends, built with XboxRecomp and a native Direct3D 8 renderer. Version 1.0.2 runs the game natively at up to 4K, with keyboard/mouse and XInput controls, NewGame+, the stash and loose-file modding support.",
+  "buy": "https://www.amazon.com/s?k=X-Men+Legends+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "gtteancum/sote-recomp": {
   "repo": "GTTeancum/SotE-Recomp",
@@ -98378,6 +98542,35 @@
   "approved": false,
   "gone": false
  },
+ "jplakon/callofduty4_vr": {
+  "repo": "jplakon/CallOfDuty4_VR",
+  "url": "https://github.com/jplakon/CallOfDuty4_VR",
+  "description": "Call of Duty 4 VR!",
+  "stars": 206,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-09-23T04:15:01Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "fangamesdb"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty 4 VR",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Call of Duty 4: Modern Warfare",
+  "summary": "KisakCOD VR is a single-player OpenXR VR conversion of the 2007 Windows release of Call of Duty 4: Modern Warfare, based on the KisakCOD engine reimplementation. It adds stereoscopic rendering, 6DoF headset tracking and motion-controller aiming, contains no game data, and is in beta.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+4+Modern+Warfare+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
+ },
  "jpsutton/exceeded": {
   "repo": "jpsutton/exceeded",
   "url": "https://github.com/jpsutton/exceeded",
@@ -102328,6 +102521,42 @@
   "firstSeen": "2026-12-12",
   "approved": false,
   "gone": false
+ },
+ "kelsidavis/wowee": {
+  "repo": "Kelsidavis/WoWee",
+  "url": "https://github.com/Kelsidavis/WoWee",
+  "description": "A complete replacement World of Warcraft client in native C++ with its own Vulkan renderer, networking and audio.",
+  "stars": 1072,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-27T08:19:14Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v3.1.56",
+   "date": "2026-11-18T05:30:25Z"
+  },
+  "sources": [
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "WoWee",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "World of Warcraft",
+  "summary": "WoWee is a complete replacement for the World of Warcraft client: a native C++ program with its own Vulkan renderer, networking and audio that logs into Vanilla 1.12, TBC 2.4.3 and later realms. It contains no Blizzard assets, data or proprietary code; you supply your own legally obtained game data.",
+  "buy": "https://www.amazon.com/s?k=World+of+Warcraft+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "kelvin-quida/rock-band-recomp": {
   "repo": "kelvin-quida/rock-band-recomp",
@@ -115361,6 +115590,43 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "luisxl15/strikers-android-port": {
+  "repo": "luisxl15/Strikers-Android-Port",
+  "url": "https://github.com/luisxl15/Strikers-Android-Port",
+  "description": "The Android side of the new-coke/strikers native PC port: Super Mario Strikers on arm64 Android through Vulkan.",
+  "stars": 48,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-09-19T20:03:04Z",
+  "license": null,
+  "release": {
+   "tag": "v1.2.0",
+   "date": "2026-09-19T20:03:14Z"
+  },
+  "sources": [
+   "openports",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Strikers Android",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Super Mario Strikers",
+  "summary": "Super Mario Strikers running natively on an arm64 Android phone: the Android side of the new-coke/strikers desktop port, with the same game code and renderer compiled for ARM and drawing through Vulkan. It requires game data from your own copy; no game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Strikers+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "luizoras/fft-decomp": {
   "repo": "LuizORAS/fft-decomp",
@@ -146321,6 +146587,38 @@
   "approved": false,
   "gone": false
  },
+ "openrac/rac2-gc-decomp": {
+  "repo": "OpenRAC/rac2-gc-decomp",
+  "url": "https://github.com/OpenRAC/rac2-gc-decomp",
+  "description": "Going Commando USA v1.01: byte-exact reconstruction tools and native-port research. No game assets.",
+  "stars": 52,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-09T17:28:11Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Ratchet & Clank: Going Commando Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Ratchet & Clank: Going Commando",
+  "summary": "A decompilation project for Ratchet & Clank: Going Commando (USA v1.01), providing byte-exact reconstruction tools and native-port research on Windows and macOS, with no game assets. There is no playable release listed here.",
+  "buy": "https://www.amazon.com/s?k=Ratchet+and+Clank+Going+Commando+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "USA v1.01",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
+ },
  "openrac/rac3-decomp": {
   "repo": "OpenRAC/rac3-decomp",
   "url": "https://github.com/OpenRAC/rac3-decomp",
@@ -147481,6 +147779,44 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "opokxeno/project-zohar": {
+  "repo": "OpokXeno/project-zohar",
+  "url": "https://github.com/OpokXeno/project-zohar",
+  "description": "Unofficial PC port of the Xenosaga trilogy",
+  "stars": 149,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T11:08:46Z",
+  "license": "MIT",
+  "release": {
+   "tag": "0.1.3",
+   "date": "2026-12-13T04:01:11Z"
+  },
+  "sources": [
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Project Zohar",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Xenosaga",
+  "summary": "An unofficial PC port of the decompiled Xenosaga trilogy for PlayStation 2, for Windows, Linux and macOS, with internal resolutions up to 4K, widescreen and ultrawide support, high frame rates and optional visual upgrades. No game data is included; you need your own legally obtained copies of the games.",
+  "buy": "https://www.amazon.com/s?k=Xenosaga+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "opokxeno/xenogears-recomp": {
   "repo": "OpokXeno/xenogears-recomp",
@@ -167536,6 +167872,39 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "righteousryan1/tanksrebirth": {
+  "repo": "RighteousRyan1/TanksRebirth",
+  "url": "https://github.com/RighteousRyan1/TanksRebirth",
+  "description": "A complete rebuild of Wii Play's Tanks game mode. Attempting to stay true to the original game.",
+  "stars": 190,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-14T05:37:53Z",
+  "license": null,
+  "release": {
+   "tag": "1.9.2-alpha",
+   "date": "2026-11-13T23:23:09Z"
+  },
+  "sources": [
+   "fangamesdb"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Tanks Rebirth",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Wii Play",
+  "summary": "A complete fan rebuild of Wii Play's Tanks mode, attempting to stay true to the original game while adding a level editor, online multiplayer and a built-in modding API. It recreates all of the original mode's features for Windows.",
+  "buy": "https://www.amazon.com/s?k=Wii+Play+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "rigsofrods/rigs-of-rods": {
   "repo": "RigsOfRods/rigs-of-rods",
@@ -192690,6 +193059,44 @@
   "approved": false,
   "gone": false
  },
+ "supermedo/gowc-pc": {
+  "repo": "Supermedo/gowc-pc",
+  "url": "https://github.com/Supermedo/gowc-pc",
+  "description": "Native PC port of God of War and God of War II from the PS3 God of War Collection, decompiled to C++. Bring your own copy. https://discord.gg/2uVGhvhZNQ",
+  "stars": 206,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-10T13:25:20Z",
+  "license": null,
+  "release": {
+   "tag": "v0.1.4",
+   "date": "2026-12-10T13:25:21Z"
+  },
+  "sources": [
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "God of War Collection PC",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "God of War Collection",
+  "summary": "A native Windows port of God of War and God of War II from the PS3 God of War Collection, decompiled from the PS3 executables one function at a time into plain C++ on a new Direct3D 12 renderer, keeping the collection's game-select launcher. Nothing from the disc is included.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+Collection+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "dump"
+  ],
+  "gameVersion": "BCUS98229 (US)",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
+ },
  "supermedo/prince-of-persia-2-windows": {
   "repo": "Supermedo/prince-of-persia-2-windows",
   "url": "https://github.com/Supermedo/prince-of-persia-2-windows",
@@ -197495,6 +197902,46 @@
   "approved": false,
   "gone": false,
   "aliasOf": "ridgeracerforever/ridgeracertype4modernized"
+ },
+ "tetrisgm/ridgeracertype4recomp": {
+  "repo": "tetrisgm/RidgeRacerType4Recomp",
+  "url": "https://github.com/tetrisgm/RidgeRacerType4Recomp",
+  "description": "R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui",
+  "stars": 47,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-27T01:19:41Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.2.4",
+   "date": "2026-11-19T19:32:50Z"
+  },
+  "sources": [
+   "openports",
+   "recomp.fyi"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Ridge Racer Type 4 Remixed",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "R4: Ridge Racer Type 4",
+  "summary": "R4: Ridge Racer Type 4 (USA, SLUS-00797) statically recompiled to a native runtime using psxrecomp and a custom menu, released for Windows x64 and macOS Apple silicon in version 0.2.4. Release qualification is still in progress.",
+  "buy": "https://www.amazon.com/s?k=Ridge+Racer+Type+4+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SLUS-00797 (US)",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "tetrisgm/ridgeracertype4remaster": {
   "repo": "RidgeRacerForever/RidgeRacerType4Modernized",
@@ -204782,6 +205229,46 @@
   "approved": false,
   "gone": false
  },
+ "toyz/piney_apples": {
+  "repo": "Toyz/piney_apples",
+  "url": "https://github.com/Toyz/piney_apples",
+  "description": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
+  "stars": 43,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T01:39:02Z",
+  "license": "Apache-2.0",
+  "release": {
+   "tag": "v0.1.14",
+   "date": "2026-12-13T01:52:07Z"
+  },
+  "sources": [
+   "openports",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Piney Apples",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": ".hack//Infection",
+  "summary": "A native port of the four .hack games for PlayStation 2 (Infection, Mutation, Outbreak and Quarantine): the games' engine rewritten in Rust from reverse engineering, built on your computer from your own discs. Nothing from the games ships with it, and two parts are not built yet.",
+  "buy": "https://www.amazon.com/s?k=dot+hack+Infection+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
  "toyz/rugrats": {
   "repo": "Toyz/rugrats",
   "url": "https://github.com/Toyz/rugrats",
@@ -211080,14 +211567,31 @@
    "date": "2026-10-30T21:00:22Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
+   "openports",
+   "recomp.fyi",
+   "awesome-games"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Jet Force Gemini Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Jet Force Gemini",
+  "summary": "A playable PC port of Jet Force Gemini (N64, US) for Windows, Linux and Steam Deck, made by static recompilation: the game's code is translated from your ROM and compiled for your PC, with mouse and keyboard support, 60+ fps and HD texture support. No game code or assets are included.",
+  "buy": "https://www.amazon.com/s?k=Jet+Force+Gemini+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "vicecitystories/vicecitystories.github.io": {
   "repo": "vicecitystories/vicecitystories.github.io",
@@ -218876,26 +219380,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -218908,6 +219392,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -220958,6 +221462,45 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "yash-singh1/wipeout-xl-rewrite": {
+  "repo": "Yash-Singh1/wipeout-xl-rewrite",
+  "url": "https://github.com/Yash-Singh1/wipeout-xl-rewrite",
+  "description": "Multiplatform modern rewrite of Wipeout XL / 2097 inspired by wipeout-rewrite that was built for Wipeout (1995)",
+  "stars": 84,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-07T21:36:04Z",
+  "license": null,
+  "release": {
+   "tag": "v0.0.9",
+   "date": "2026-11-07T21:36:27Z"
+  },
+  "sources": [
+   "pcgw",
+   "recompllauncher"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Wipeout XL Rewrite",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Wipeout XL",
+  "summary": "A multiplatform modern rewrite of Wipeout XL / 2097 for Windows, Linux and macOS, based on a decompilation of the PS1 version and another partial decompilation of the PC release. It keeps the original behavior while upgrading resolutions and rendering. Still in progress.",
+  "buy": "https://www.amazon.com/s?k=Wipeout+XL+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "yasindevs/imabikisou-pc": {
   "repo": "yasindevs/imabikisou-pc",
@@ -225292,6 +225835,40 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "zhes-20/r.e.p.o.e.v.r": {
+  "repo": "Zhes-20/R.E.P.O.E.V.R",
+  "url": "https://github.com/Zhes-20/R.E.P.O.E.V.R",
+  "description": "Unofficial Android/iOS port for R.E.P.O. featuring Touch and Smartphone-VR modes. Requires original PC game files (REPO_Data) to play. Crossplay with Steam is supported via EVRMod!",
+  "stars": 43,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-06-03T17:20:31Z",
+  "license": null,
+  "release": {
+   "tag": "R.E.P.O.E.V.R.-1.0.0",
+   "date": "2026-06-03T17:20:31Z"
+  },
+  "sources": [
+   "openports",
+   "emporium"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "R.E.P.O. Mobile Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "R.E.P.O.",
+  "summary": "An unofficial Android and iOS port of R.E.P.O. with touch controls and a smartphone-VR mode, crossplay with Steam via the EVRMod companion mod. You must own a legal copy of the original PC game; it requires the original PC game files (REPO_Data) to play.",
+  "buy": "https://www.amazon.com/s?k=REPO+game+PC+horror+co-op&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "zhouwuqi/noitadroid": {
   "repo": "zhouwuqi/noitadroid",
