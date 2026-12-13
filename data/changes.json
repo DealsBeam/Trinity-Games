@@ -2,6 +2,12 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "JonathanDC64/Soulbrandt",
+  "tag": "v0.2.2"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "Supermedo/gowc-pc",
   "tag": "v0.1.5"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "codepdbh/nfsu2-recompiled",
   "tag": "v0.14.19"
- },
- {
-  "at": "2026-12-07",
-  "type": "release",
-  "repo": "teclilla18/sonic-riders-recomp",
-  "tag": "v0.13.0"
  }
 ]
