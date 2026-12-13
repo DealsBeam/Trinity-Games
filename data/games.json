@@ -1190,7 +1190,7 @@
  "2ship2harkinian/2ship2harkinian": {
   "repo": "2ship2harkinian/2ship2harkinian",
   "url": "https://github.com/2ship2harkinian/2ship2harkinian",
-  "description": null,
+  "description": "2 Ship 2 Harkinian: a native PC port of Majora’s Mask built from the decompilation, requiring your own supported copy of the game.",
   "stars": 2582,
   "archived": false,
   "fork": false,
@@ -1201,15 +1201,29 @@
    "date": "2026-08-25T17:54:43Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "recomphaven"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "2 Ship 2 Harkinian",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "The Legend of Zelda: Majora's Mask",
+  "summary": "2 Ship 2 Harkinian is a native PC port of Majora's Mask for Windows, Linux and macOS. It does not include any copyrighted assets: you are required to provide a supported copy of the game, verified with the project's ROM compatibility checker.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Majora%27s+Mask+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "2tie/mh1j": {
   "repo": "2Tie/mh1j",
@@ -22425,6 +22439,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 119,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T13:09:21Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22447,28 +22483,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 119,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T13:09:21Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -27334,13 +27348,30 @@
    "date": "2026-12-13T10:51:53Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Gen1Recomp",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Game Boy Color",
+  "original": "Pokémon Generation I-III",
+  "summary": "Gen1Recomp is a native LÖVE2D recreation of Pokémon Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire and Emerald: the engine and map behavior are hand-written Lua, and game data and graphics are decoded from a ROM supplied by the player.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Red+Blue+Game+Boy&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Color+console&tag=indkin-20"
  },
  "bryantmh/rush2recompiled": {
   "repo": "bryantmh/rush2recompiled",
@@ -72082,26 +72113,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-11T01:20:04Z",
-  "license": "MIT",
-  "release": null,
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72142,6 +72153,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T01:20:04Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -78750,7 +78781,7 @@
  "harbourmasters/shipwright": {
   "repo": "HarbourMasters/Shipwright",
   "url": "https://github.com/HarbourMasters/Shipwright",
-  "description": null,
+  "description": "Ship of Harkinian: a native PC port of Ocarina of Time built from the decompilation, requiring your own supported copy of the game.",
   "stars": 6250,
   "archived": false,
   "fork": false,
@@ -78761,17 +78792,29 @@
    "date": "2026-12-07T04:34:05Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "osgameclones",
-   "recomphaven"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Ship of Harkinian",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "The Legend of Zelda: Ocarina of Time",
+  "summary": "Ship of Harkinian is a native PC port of Ocarina of Time for Windows, Linux and macOS. It does not include any of the original game's copyright assets: you are required to provide a supported copy of the game, normally a ROM or ROM extraction from your own cartridge.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Ocarina+of+Time+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harbourmasters/spaghettikart": {
   "repo": "HarbourMasters/SpaghettiKart",
@@ -94467,13 +94510,28 @@
    "date": "2026-09-04T19:56:56Z"
   },
   "sources": [
-   "awesome-decomp-games-ru",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Bros. Remastered",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "NES",
+  "original": "Super Mario Bros.",
+  "summary": "Super Mario Bros. Remastered is a Godot fangame remake and celebration of the original Super Mario Bros. games for Windows, Linux and macOS, with new levels, custom modes, new characters and a full level editor. It requires an original SMB1 NES ROM to play.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Bros+NES&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "jhdev2006/super-mario-world-remastered-public": {
   "repo": "JHDev2006/Super-Mario-World-Remastered-Public",
@@ -145246,16 +145304,27 @@
    "date": "2024-09-04T13:52:04Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenBlack",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Black & White",
+  "summary": "Openblack is an open-source game engine that supports playing Black & White (2001), recorded for Windows, Linux, macOS, Android and iOS. You still need to have the original game assets; prebuilt downloads are published for each platform.",
+  "buy": "https://www.amazon.com/s?k=Black+and+White+PC+2001&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
  },
  "openbw/openbw": {
   "repo": "OpenBW/openbw",
@@ -145583,15 +145652,25 @@
    "date": "2018-05-25T12:51:19Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenDUNE",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Dune II",
+  "summary": "OpenDUNE is an open-source re-creation of Westwood's Dune II, recreating the original game with modern technology so it runs natively on Windows, Linux and macOS. Like other engine recreations it plays with your own original game data.",
+  "buy": "https://www.amazon.com/s?k=Dune+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "opendungeons/opendungeons": {
   "repo": "OpenDungeons/OpenDungeons",
@@ -146237,15 +146316,25 @@
    "date": "2026-06-19T19:58:46Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenMW",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "The Elder Scrolls III: Morrowind",
+  "summary": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind by Bethesda Softworks, with a replacement for the Construction Set included. You need to own the game; the main quests are completable on Windows, Linux and macOS.",
+  "buy": "https://www.amazon.com/s?k=The+Elder+Scrolls+III+Morrowind+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "opennefia/opennefia": {
   "repo": "OpenNefia/OpenNefia",
@@ -146910,15 +146999,25 @@
   "license": "NOASSERTION",
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenSAGE",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Command & Conquer: Generals",
+  "summary": "OpenSAGE is a free, open-source re-implementation of SAGE, the 3D RTS engine used in Command & Conquer: Generals and other EA Pacific titles, written in C# for Windows, Linux and macOS. It is in very early stages, with nothing playable yet.",
+  "buy": "https://www.amazon.com/s?k=Command+and+Conquer+Generals+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
  },
  "opensc2k/opensc2k": {
   "repo": "OpenSC2K/OpenSC2K",
@@ -153482,7 +153581,7 @@
  "phoboslab/wipeout-rewrite": {
   "repo": "phoboslab/wipeout-rewrite",
   "url": "https://github.com/phoboslab/wipeout-rewrite",
-  "description": null,
+  "description": "A re-implementation of the 1995 PSX game Wipeout with SDL2 and Sokol backends; work in progress.",
   "stars": 3017,
   "archived": false,
   "fork": false,
@@ -153490,18 +153589,26 @@
   "license": null,
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-game-decompilations",
-   "awesome-game-remakes",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "osgameclones",
-   "samidy-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Wipeout Rewrite",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "WipEout",
+  "summary": "WipEout Rewrite is a re-implementation of the 1995 PSX game for Windows, Linux and macOS with SDL2 and Sokol backends, and it does not contain the assets required to run the game. It is a work in progress: expect bugs.",
+  "buy": "https://www.amazon.com/s?k=Wipeout+PlayStation+1995&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "phoenix-nagase/bellissima": {
   "repo": "phoenix-nagase/bellissima",
@@ -175589,11 +175696,26 @@
    "date": "2025-02-01T13:47:42Z"
   },
   "sources": [
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Jin Yong Legend Remake",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Jin Yong Legend",
+  "summary": "Kys-cpp is a completed C++ remake of Jin Yong Legend (金庸群侠传), keeping the classic turn-based combat and adding semi-real-time and two fully real-time battle modes switchable in settings. It works from a user-supplied game resource directory.",
+  "buy": "https://www.amazon.com/s?k=Jin+Yong+Legend+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "scarsty/kys-promise": {
   "repo": "scarsty/kys-promise",
@@ -178344,16 +178466,25 @@
    "date": "2024-11-26T15:27:08Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "OpenAge",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Age of Empires II",
+  "summary": "Openage is a free engine clone of the Genie Engine used by Age of Empires, Age of Empires II (HD) and Star Wars: Galactic Battlegrounds, for Windows, Linux and macOS. It uses the original game assets but does not ship them, so you require one of the original games to play.",
+  "buy": "https://www.amazon.com/s?k=Age+of+Empires+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
  },
  "sgadrat/super-tilt-bro": {
   "repo": "sgadrat/super-tilt-bro",
@@ -184409,7 +184540,7 @@
  "snesrev/zelda3": {
   "repo": "snesrev/zelda3",
   "url": "https://github.com/snesrev/zelda3",
-  "description": null,
+  "description": "A reverse-engineered clone of A Link to the Past in C, playable from start to end; extract resources from your own ROM.",
   "stars": 5058,
   "archived": false,
   "fork": false,
@@ -184420,18 +184551,27 @@
    "date": "2023-08-17T01:18:40Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "recomphaven",
-   "samidy-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Zelda3 Clone",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "The Legend of Zelda: A Link to the Past",
+  "summary": "Zelda3 is a reverse-engineered clone of A Link to the Past: around 70–80k lines of C reimplementing all parts of the original game, playable from start to end on Windows. You need a copy of the ROM to extract game resources; after that the ROM is no longer needed.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+A+Link+to+the+Past+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "snicolast/lostworldnative": {
   "repo": "snicolast/LostWorldNative",
@@ -207185,17 +207325,30 @@
    "date": "2026-09-30T07:06:44Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones",
-   "recomphaven"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Dusklight",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "The Legend of Zelda: Twilight Princess",
+  "summary": "Dusklight is a reverse-engineered reimplementation of Twilight Princess for PC and mobile platforms, aiming to be as accurate as possible to the original while adding new options and enhancements. It does not provide any copyrighted assets: you must provide your own copy of the original game.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Twilight+Princess+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "twist84/halo3_cache_release_recomp": {
   "repo": "twist84/halo3_cache_release_recomp",
@@ -210465,16 +210618,27 @@
    "date": "2026-08-15T12:02:44Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "VCMI",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Heroes of Might and Magic III",
+  "summary": "VCMI is an open-source recreation of the Heroes of Might & Magic III engine, with install guides for Windows, macOS, Linux, Android and iOS. It recreates the engine in modern code and plays with your own original game data.",
+  "buy": "https://www.amazon.com/s?k=Heroes+of+Might+and+Magic+III+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "vcorp/turricanrecomp": {
   "repo": "vcorp/TurricanRecomp",
@@ -219420,26 +219584,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -219452,6 +219596,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
