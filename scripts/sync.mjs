@@ -5,10 +5,18 @@ if (!TOKEN) throw new Error('GITHUB_TOKEN missing');
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
+// Bounded concurrency: enough to overlap network latency, far below GitHub's
+// limits (100 concurrent requests; 2,000 GraphQL points/min secondary).
+const CONCURRENCY = 4;
+// Per-attempt deadline (headers + body). GitHub terminates API processing
+// after ~10s, and the largest source payload is a few MB, so 30s is generous
+// while still bounding a hung peer instead of waiting on undici defaults.
+const FETCH_TIMEOUT_MS = 30000;
+
 async function http(url, opts = {}, tries = 4) {
   for (let i = 0; ; i++) {
     try {
-      const res = await fetch(url, { ...opts, headers: { 'User-Agent': 'games-sync', ...(opts.headers || {}) } });
+      const res = await fetch(url, { ...opts, signal: opts.signal ?? AbortSignal.timeout(FETCH_TIMEOUT_MS), headers: { 'User-Agent': 'games-sync', ...(opts.headers || {}) } });
       if (!res.ok) { const e = new Error(`HTTP ${res.status} ${url}`); e.status = res.status; throw e; }
       return res;
     } catch (e) {
@@ -17,6 +25,24 @@ async function http(url, opts = {}, tries = 4) {
       await sleep(1000 * 2 ** i + Math.random() * 500);
     }
   }
+}
+
+// Run fn over items with at most `limit` in flight. Results keep input
+// order. On the first failure no new items are started (in-flight ones may
+// settle); the caller writes nothing in that case, exactly as before.
+async function mapLimit(items, limit, fn) {
+  const results = new Array(items.length);
+  let next = 0;
+  let failed = false;
+  async function worker() {
+    while (!failed && next < items.length) {
+      const i = next++;
+      try { results[i] = await fn(items[i], i); }
+      catch (e) { failed = true; throw e; }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return results;
 }
 
 const readJSON = async (p, fallback) => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return fallback; } };
@@ -36,25 +62,41 @@ function add(owner, name, src) {
   found.get(key).sources.add(src);
 }
 
-for (const s of sources) {
-  try {
-    const text = await (await http(s.url)).text();
-    for (const m of text.matchAll(/github\.com\/([\w.-]+)\/([\w.-]+)/g)) add(m[1], m[2], s.name);
-    for (const m of text.matchAll(/"repo"\s*:\s*"([\w.-]+)\/([\w.-]+)"/g)) add(m[1], m[2], s.name);
-    console.log(`${s.name}: ok`);
-  } catch (e) {
-    console.warn(`${s.name}: FAILED (${e.message})`);
+// Fetch payloads concurrently, but parse below in source order so the
+// first-seen owner/name casing (add() keeps the first) and log order are
+// unchanged. Holding all texts at once costs ~17 MiB for current sources.
+const sourceTexts = await mapLimit(sources, CONCURRENCY, async s => {
+  try { return { ok: true, text: await (await http(s.url)).text() }; }
+  catch (e) { return { ok: false, error: e }; }
+});
+for (let idx = 0; idx < sources.length; idx++) {
+  const s = sources[idx];
+  const fetched = sourceTexts[idx];
+  if (!fetched.ok) {
+    console.warn(`${s.name}: FAILED (${fetched.error.message})`);
+    continue;
   }
+  const text = fetched.text;
+  for (const m of text.matchAll(/github\.com\/([\w.-]+)\/([\w.-]+)/g)) add(m[1], m[2], s.name);
+  for (const m of text.matchAll(/"repo"\s*:\s*"([\w.-]+)\/([\w.-]+)"/g)) add(m[1], m[2], s.name);
+  console.log(`${s.name}: ok`);
 }
 
-for (const t of ['recompilation','static-recompilation','decompilation','pc-port','n64recomp','source-port']) {
+const TOPICS = ['recompilation','static-recompilation','decompilation','pc-port','n64recomp','source-port'];
+const topicResults = await mapLimit(TOPICS, CONCURRENCY, async t => {
   try {
     const res = await http(`https://api.github.com/search/repositories?q=topic:${t}&sort=updated&per_page=100`, { headers: { Authorization: `bearer ${TOKEN}` } });
-    for (const r of (await res.json()).items ?? []) add(r.owner.login, r.name, `topic:${t}`);
-  } catch (e) {
-    console.warn(`topic ${t}: FAILED (${e.message})`);
+    return { ok: true, items: (await res.json()).items ?? [] };
+  } catch (e) { return { ok: false, error: e }; }
+});
+TOPICS.forEach((t, idx) => {
+  const fetched = topicResults[idx];
+  if (!fetched.ok) {
+    console.warn(`topic ${t}: FAILED (${fetched.error.message})`);
+    return;
   }
-}
+  for (const r of fetched.items) add(r.owner.login, r.name, `topic:${t}`);
+});
 
 // Guard: a source outage must not look like "everything vanished".
 if (prevKeys.length && found.size < prevKeys.length * 0.5) {
@@ -67,8 +109,13 @@ const meta = new Map();
 const missing = new Set();
 const FIELDS = 'nameWithOwner url description stargazerCount isArchived isFork pushedAt licenseInfo{spdxId} latestRelease{tagName publishedAt}';
 
-for (let i = 0; i < keys.length; i += 50) {
-  const kb = keys.slice(i, i + 50);
+const batches = [];
+for (let i = 0; i < keys.length; i += 50) batches.push(keys.slice(i, i + 50));
+// Batches run CONCURRENCY-at-a-time. meta/missing are keyed by repo key and
+// the output below iterates `keys` then sorts, so completion order cannot
+// affect the result; each batch only mutates them synchronously after its
+// response arrives.
+await mapLimit(batches, CONCURRENCY, async kb => {
   const query = 'query{' + kb.map((k, j) => {
     const f = found.get(k);
     const [o, n] = f ? [f.owner, f.name] : prev[k].repo.split('/');
@@ -90,7 +137,7 @@ for (let i = 0; i < keys.length; i += 50) {
     else if (errType.get(alias) === 'NOT_FOUND') missing.add(k);
     // null for any other reason: unknown, keep the previous entry untouched
   });
-}
+});
 
 // Guard: only entries we already published can trip this; junk candidates are expected to 404.
 const newlyGone = [...missing].filter(k => prev[k]?.repo);
