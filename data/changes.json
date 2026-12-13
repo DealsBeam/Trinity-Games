@@ -2,6 +2,12 @@
  {
   "at": "2026-12-13",
   "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.4.4"
+ },
+ {
+  "at": "2026-12-13",
+  "type": "release",
   "repo": "vfjoo888/SuperWonders",
   "tag": "v1.2.0"
  },
