@@ -2,6 +2,24 @@
  {
   "at": "2026-12-14",
   "type": "release",
+  "repo": "summers-aaron/halo-3-odst",
+  "tag": "v0.2.4"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+  "tag": "v20261215-0146"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "loremipsum1077/NSD3Recomp",
+  "tag": "v0.4.62"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
   "repo": "Tokatta007/OpenTM2",
   "tag": "v1.1.22"
  },
@@ -1179,24 +1197,6 @@
   "at": "2026-12-10",
   "type": "release",
   "repo": "gminustwo/otherm-recomp",
-  "tag": "v1.0.4"
- },
- {
-  "at": "2026-12-10",
-  "type": "release",
-  "repo": "eliasm4r/AgeOfCalamityRecomp",
-  "tag": "v0.5.12-alpha"
- },
- {
-  "at": "2026-12-10",
-  "type": "release",
-  "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
-  "tag": "v0.2.75"
- },
- {
-  "at": "2026-12-10",
-  "type": "release",
-  "repo": "amritadyne/gallian-chronicles",
   "tag": "v1.0.4"
  }
 ]
