@@ -2,6 +2,18 @@
  {
   "at": "2026-12-14",
   "type": "release",
+  "repo": "SulphurS16/Regaliant",
+  "tag": "v0.2.1"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "bhuiyah/ff9-recomp-android",
+  "tag": "v1.0.42"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
   "repo": "summers-aaron/halo-3-odst",
   "tag": "v0.2.4"
  },
@@ -1186,17 +1198,5 @@
   "type": "release",
   "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
   "tag": "v0.9.0"
- },
- {
-  "at": "2026-12-10",
-  "type": "release",
-  "repo": "imnotsharingmyname/pcportastrobot",
-  "tag": "v1.2.41"
- },
- {
-  "at": "2026-12-10",
-  "type": "release",
-  "repo": "gminustwo/otherm-recomp",
-  "tag": "v1.0.4"
  }
 ]

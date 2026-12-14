@@ -21465,7 +21465,7 @@
   "repo": "batinium/gta-stories-recompiled",
   "url": "https://github.com/batinium/gta-stories-recompiled",
   "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
-  "stars": 139,
+  "stars": 138,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-09T05:18:06Z",
@@ -23402,11 +23402,11 @@
   "stars": 102,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:12:27Z",
+  "pushedAt": "2026-12-14T17:24:45Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v1.0.41",
-   "date": "2026-12-14T11:12:27Z"
+   "tag": "v1.0.42",
+   "date": "2026-12-14T17:24:45Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -28997,7 +28997,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:20:10Z",
+  "pushedAt": "2026-12-14T17:24:22Z",
   "license": null,
   "release": null,
   "sources": [
@@ -29016,7 +29016,7 @@
   "stars": 25,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:21:00Z",
+  "pushedAt": "2026-12-14T17:24:59Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -29640,7 +29640,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:14:51Z",
+  "pushedAt": "2026-12-14T17:24:38Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.3",
@@ -50659,8 +50659,7 @@
   "sources": [
    "native-ports",
    "topic:n64recomp",
-   "topic:pc-port",
-   "topic:recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -51558,7 +51557,7 @@
   "repo": "dhewm/dhewm3",
   "url": "https://github.com/dhewm/dhewm3",
   "description": "dhewm 3 (Doom3 sourceport) main repository",
-  "stars": 2221,
+  "stars": 2222,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-09T15:32:34Z",
@@ -57257,7 +57256,7 @@
   "stars": 590,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:28:15Z",
+  "pushedAt": "2026-12-14T17:23:25Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -58899,7 +58898,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6587,
+  "stars": 6588,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T17:16:05Z",
@@ -65336,7 +65335,7 @@
   "stars": 722,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T12:54:17Z",
+  "pushedAt": "2026-12-14T17:25:34Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -66224,7 +66223,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-02T16:17:43Z",
+  "pushedAt": "2026-12-14T17:24:57Z",
   "license": null,
   "release": null,
   "sources": [
@@ -66824,7 +66823,7 @@
   "stars": 590,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:28:15Z",
+  "pushedAt": "2026-12-14T17:23:25Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -67536,7 +67535,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:19:35Z",
+  "pushedAt": "2026-12-14T17:23:41Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2.5.1",
@@ -71394,7 +71393,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:22:19Z",
+  "pushedAt": "2026-12-14T17:24:18Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -72064,7 +72063,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T15:27:46Z",
+  "pushedAt": "2026-12-14T17:26:43Z",
   "license": "BSD-3-Clause",
   "release": null,
   "sources": [
@@ -72138,7 +72137,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T21:03:29Z",
+  "pushedAt": "2026-12-14T17:25:17Z",
   "license": null,
   "release": {
    "tag": "v2026.11.27",
@@ -75572,7 +75571,7 @@
   "stars": 160,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:24:18Z",
+  "pushedAt": "2026-12-14T17:24:24Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.41",
@@ -76751,7 +76750,7 @@
   "stars": 308,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T17:22:03Z",
+  "pushedAt": "2026-12-14T17:24:28Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.6.9.6",
@@ -80397,7 +80396,7 @@
   "repo": "hachi23/unicorn_overlord_pc",
   "url": "https://github.com/hachi23/unicorn_overlord_pc",
   "description": "Unicorn Overlord (PS4) native PC port",
-  "stars": 330,
+  "stars": 331,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T15:28:42Z",
@@ -82583,7 +82582,7 @@
   "stars": 581,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:52:26Z",
+  "pushedAt": "2026-12-14T17:25:35Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "1.1.0.0",
@@ -85065,10 +85064,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12598,
+  "stars": 12600,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:17:58Z",
+  "pushedAt": "2026-12-14T17:23:59Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -96565,7 +96564,7 @@
   "stars": 192,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:23:04Z",
+  "pushedAt": "2026-12-14T17:25:15Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.8.0",
@@ -97314,7 +97313,7 @@
   "stars": 5031,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:42:58Z",
+  "pushedAt": "2026-12-14T17:25:58Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.8.3",
@@ -103572,7 +103571,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:00:42Z",
+  "pushedAt": "2026-12-14T17:26:34Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -112222,7 +112221,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16920,
+  "stars": 16921,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T16:43:42Z",
@@ -116728,7 +116727,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 10176,
+  "stars": 10177,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T15:55:53Z",
@@ -117374,7 +117373,7 @@
   "stars": 433,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:22:18Z",
+  "pushedAt": "2026-12-14T17:22:38Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -125196,7 +125195,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:01:59Z",
+  "pushedAt": "2026-12-14T17:25:33Z",
   "license": "GPL-2.0",
   "release": null,
   "sources": [
@@ -127855,7 +127854,7 @@
   "stars": 173,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-12T07:17:02Z",
+  "pushedAt": "2026-12-14T17:23:12Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.51.01.16",
@@ -138007,7 +138006,7 @@
   "repo": "mzzvxm/LARecomp",
   "url": "https://github.com/mzzvxm/LARecomp",
   "description": "A static recompilation of Midnight Club: Los Angeles (Complete Edition) for Windows and Linux (x86-64), built on the ReXGlue SDK.",
-  "stars": 408,
+  "stars": 409,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T14:38:47Z",
@@ -152908,9 +152907,12 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:02:04Z",
+  "pushedAt": "2026-12-14T17:26:10Z",
   "license": "GPL-3.0",
-  "release": null,
+  "release": {
+   "tag": "v2026.12.14-6c918d4",
+   "date": "2026-12-14T17:26:10Z"
+  },
   "sources": [
    "unbaked"
   ],
@@ -155227,7 +155229,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:23:17Z",
+  "pushedAt": "2026-12-14T17:25:26Z",
   "license": null,
   "release": null,
   "sources": [
@@ -156364,7 +156366,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:08:21Z",
+  "pushedAt": "2026-12-14T17:26:00Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -159451,7 +159453,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-11T16:28:46Z",
+  "pushedAt": "2026-12-14T17:23:49Z",
   "license": "MIT",
   "release": {
    "tag": "v0.2.5",
@@ -166786,7 +166788,7 @@
   "stars": 109,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T15:56:10Z",
+  "pushedAt": "2026-12-14T17:25:03Z",
   "license": "MIT",
   "release": {
    "tag": "v0.8.3",
@@ -170040,7 +170042,7 @@
   "repo": "recomp-nx/tw2de_nx",
   "url": "https://github.com/recomp-nx/tw2de_nx",
   "description": "Static Recompilation of The Witcher 2: Definitive Edition 0.0.1.2 for Nintendo Switch",
-  "stars": 21,
+  "stars": 22,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-02T23:53:15Z",
@@ -172166,7 +172168,6 @@
   "release": null,
   "sources": [
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
@@ -172555,7 +172556,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:05:09Z",
+  "pushedAt": "2026-12-14T17:26:47Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -180536,7 +180537,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:23:19Z",
+  "pushedAt": "2026-12-14T17:25:35Z",
   "license": "MIT",
   "release": {
    "tag": "v0.12.0",
@@ -197717,7 +197718,7 @@
   "repo": "StefanKubsch/SNES_Shadowrun",
   "url": "https://github.com/StefanKubsch/SNES_Shadowrun",
   "description": "A native JavaScript browser port of the classic Super Nintendo Cyberpunk RPG \"Shadowrun\".",
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T17:06:49Z",
@@ -198024,7 +198025,7 @@
   "repo": "StevensND/nfsmw-nx",
   "url": "https://github.com/StevensND/nfsmw-nx",
   "description": "A native Nintendo Switch port of Need For Speed Most Wanted 2005 (Xbox 360 Version)",
-  "stars": 290,
+  "stars": 291,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-27T13:02:11Z",
@@ -199342,11 +199343,11 @@
   "stars": 629,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T14:47:14Z",
+  "pushedAt": "2026-12-14T17:25:05Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.2.0",
-   "date": "2026-12-13T14:47:15Z"
+   "tag": "v0.2.1",
+   "date": "2026-12-14T17:25:06Z"
   },
   "sources": [
    "unbaked"
@@ -209872,7 +209873,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T12:45:38Z",
+  "pushedAt": "2026-12-14T17:26:47Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.0",
@@ -216411,7 +216412,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:22:13Z",
+  "pushedAt": "2026-12-14T17:24:37Z",
   "license": null,
   "release": null,
   "sources": [
@@ -219159,7 +219160,7 @@
   "stars": 111,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T12:23:46Z",
+  "pushedAt": "2026-12-14T17:22:58Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -224337,7 +224338,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T17:21:31Z",
+  "pushedAt": "2026-12-14T17:26:17Z",
   "license": null,
   "release": null,
   "sources": [
@@ -227509,7 +227510,7 @@
   "repo": "XiONDiGiTaL/EmblemWeave",
   "url": "https://github.com/XiONDiGiTaL/EmblemWeave",
   "description": "A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
-  "stars": 210,
+  "stars": 211,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T12:31:49Z",
@@ -234785,7 +234786,7 @@
   "repo": "zortos293/Lichii",
   "url": "https://github.com/zortos293/Lichii",
   "description": "VERY experimental Nintendo Switch 2 emulator",
-  "stars": 10883,
+  "stars": 10882,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T17:18:30Z",
