@@ -422,8 +422,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Forza Motorsport 3 Native PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Forza Motorsport 3",
+  "summary": "A work-in-progress static recompilation of Forza Motorsport 3 (Xbox 360) for modern Windows PCs: menus, videos, Free Play and races work at 60 FPS (Career incomplete). Game files are not included; bring your own discs.",
+  "buy": "https://www.amazon.com/s?k=Forza+Motorsport+3+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "0herculabs/hl360-forza4": {
   "repo": "0herculabs/hl360-forza4",
@@ -2711,8 +2727,25 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Underworld Exhumed",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Ultima Underworld",
+  "summary": "Underworld Exhumed presents Ultima Underworld I and II as byte-matching decompiled source with native ports for macOS, Windows and Linux, tracked by per-game accuracy badges and releases. The repository holds no game data; play needs your own GOG copy (its PNGs are replay-test golden fixtures and docs).",
+  "buy": "https://www.amazon.com/s?k=Ultima+Underworld+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "abelbriggs1/tm1_decomp": {
   "repo": "OpenTrac/tm1_Re-Arc",
@@ -68631,8 +68664,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SDL Sopwith",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Sopwith",
+  "summary": "SDL Sopwith is a port of BMB Compuscience's Sopwith using LibSDL for Windows, macOS and Linux (plus a web build), with custom mission loading, TCP/IP multiplayer and PC-speaker emulation. The original author released the source under the GPL, and only the port's own included source assets ship.",
+  "buy": "https://www.amazon.com/s?k=Sopwith+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "fran-cap/openba": {
   "repo": "fran-cap/OpenBA",
@@ -110819,8 +110869,26 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Midtown Madness 3 PC Native Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Midtown Madness 3",
+  "summary": "Midtown Madness 3 (2003 Xbox) recompiled into a native PC program running on Windows, Linux and Steam Deck with native DirectX 11 and Vulkan renderers — no Wine or Proton needed — at your resolution and widescreen up to 120 fps, with split screen and System Link. You need your own copy of the Xbox game.",
+  "buy": "https://www.amazon.com/s?k=Midtown+Madness+3+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "lalemniscata/ben10-nx": {
   "repo": "LaLemniscata/ben10-nx",
@@ -111530,8 +111598,28 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Little Big Adventure 2 Classic Community",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Little Big Adventure 2 (Twinsen's Odyssey)",
+  "summary": "A community-maintained source port of the original Little Big Adventure 2 engine: the complete 1997 game ported to 64-bit and modern compilers, with native builds for Linux, macOS, Windows, Android/Android TV and experimental Switch/Vita. Game assets aren't included; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Little+Big+Adventure+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "Nintendo Switch (homebrew)",
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "lbalab/lba2remake": {
   "repo": "LBALab/lba2remake",
@@ -125485,8 +125573,25 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Guitar Dream Engine",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Guitar Hero II",
+  "summary": "The Guitar Dream Engine contains per-game reimplementations of the Guitar Hero series (GH reported 98% complete, GHII 92% playable, and more) for Windows and Linux, stating no original code or assets are distributed. Representative original here is Guitar Hero II; completion varies by title.",
+  "buy": "https://www.amazon.com/s?k=Guitar+Hero+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "mbu-team/openmbu": {
   "repo": "MBU-Team/OpenMBU",
@@ -130338,8 +130443,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kart World Recomp (Mario Kart World)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Mario Kart World",
+  "summary": "A native Windows and Linux port of the Switch 2 kart game (Mario Kart World): its ARM64 code is recompiled ahead of time into C++ with a small host standing in for the console and graphics on Vulkan (versions 1.0.0 and 1.8.0 work). No game code or data is included; own the game and a Switch 2 and dump it yourself.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+World+Nintendo+Switch+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.0.0 / 1.8.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "mixwainwrightruffle/pearl-harbor-kit": {
   "repo": "MixWainwrightRuffle/pearl-harbor-kit",
@@ -136656,8 +136779,22 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DX-Ball Reconstruction",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "DX-Ball",
+  "summary": "A reconstruction of English DX-Ball v1.07 as readable C/C++ from the original executable: REA inspects the program through Ghidra to recover its functions, and code compiled with Visual C++ 4.0 is checked byte-for-byte against the original. Basic play, editor and save pass; only a title PNG is in the tree.",
+  "buy": "https://www.amazon.com/s?k=DX-Ball+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "n0zom1z0/eternal-fighter-zero": {
   "repo": "N0zoM1z0/Eternal-Fighter-Zero",
@@ -144132,8 +144269,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart 7 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "Mario Kart 7",
+  "summary": "Mario Kart 7 Recompiled is a game-specific desktop build based on Zakuro, a high-level-emulation Nintendo 3DS runtime, and 3dsrecomp, its ahead-of-time ARM code recompiler, for Windows, Linux and macOS with mod support. This fork is deliberately limited to Mario Kart 7; bring your own dump.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+7+Nintendo+3DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
  },
  "nvd123-yt/pokemonpinballrecompiled": {
   "repo": "nvd123-YT/PokemonPinballRecompiled",
@@ -152020,8 +152175,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War: Ascension PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "God of War: Ascension",
+  "summary": "God of War: Ascension (PS3) as a native PC port by static recompilation for Windows (Linux beta through Proton) in Direct3D 12 — no emulator, bring your own disc (the generator auto-downloads update 1.04 + firmware). A distinct author/project from the approved Ascension entries.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+Ascension+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc",
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "otavix010/gow-betrayal-pc": {
   "repo": "otavix010/gow-betrayal-pc",
@@ -159916,8 +160089,26 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resident Evil 4 Wii Android Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Resident Evil 4",
+  "summary": "An unofficial port of Resident Evil 4 Wii edition (NTSC-U RB4E08) to Android (arm64) and Windows: the PowerPC code is recompiled to C++ ahead of time into a native app (Wii runtime stand-in, GX on Vulkan; nothing emulated on the phone). Built on WiiCompiled; no game assets or code.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+4+Wii&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "RB4E08 (NTSC-U)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "potatorecomp/tekken6-xexrecomp": {
   "repo": "PotatoRecomp/Tekken6-XEXRecomp",
@@ -161872,8 +162063,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWE 2K14 Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "WWE 2K14",
+  "summary": "An unofficial static recompilation of the Xbox 360 version of WWE 2K14 for 64-bit Windows and Linux: the original PowerPC code is translated ahead of time to C++ and built into a native executable using the ReXGlue SDK (not an emulator). Bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=WWE+2K14+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "gameVersion": "Title Update 1.0.3",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "prosecutormenhir/gtavi-gta6-desktop-port-e3e8": {
   "repo": "ProsecutorMenhir/GTAVI-GTA6-Desktop-Port-e3e8",
@@ -178802,8 +179012,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War: Sons of Sparta PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "God of War: Sons of Sparta",
+  "summary": "God of War: Sons of Sparta (PS4) running natively on Windows, and experimentally on Linux and Steam Deck, via the ports author's PS4 runtime pattern with exclusive online co-op, leaderboards, trophies, True Ultrawide, up to 4K at 240 FPS and the TRG launcher. Only launcher art ships in tree; bring your own dump.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+Sons+of+Sparta+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "saulob/hard-corps-uprising-recompiled": {
   "repo": "saulob/hard-corps-uprising-recompiled",
@@ -188178,8 +188405,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty 2: Big Red One Custom Engine",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Call of Duty 2: Big Red One",
+  "summary": "Call of Duty 2: Big Red One rebuilt from source as our own engine implementation of the Xbox game for Linux and Windows, with the whole single-player campaign playable. Maps, models and sounds come from your own Xbox copy and none are shipped.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+2+Big+Red+One+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "finished",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "smokingonthatgeorgebush/morrowind-decomp": {
   "repo": "smokingonthatgeorgebush/morrowind-decomp",
@@ -208314,8 +208558,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Spelunkomp (Cave Arcade Collection)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Cave arcade games",
+  "summary": "Spelunkomp ports 26 of Cave's arcade shooting games (32 versions, CV1000/68000/IGS PGM boards) natively for macOS, Linux (Steam Deck included), Windows and Android in one collection with one launcher: each game's code is translated to C++ ahead of time with fresh board hardware. You supply the games (beta).",
+  "buy": "https://www.amazon.com/s?k=Cave+arcade+DonPachi+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "tmcleroy/vampire-savior-recomp": {
   "repo": "tmcleroy/vampire-savior-recomp",
@@ -211314,8 +211577,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fallout 3 / New Vegas Android Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Fallout 3 / Fallout: New Vegas",
+  "summary": "An unofficial native Android recompilation of the PC versions of Fallout 3 and Fallout: New Vegas for arm64 phones with Vulkan 1.1, developed from scratch (based on the author's Oblivion/Skyrim Android ports). The repository contains no game code or data; your own PC copies are required.",
+  "buy": "https://www.amazon.com/s?k=Fallout+New+Vegas+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "ttom795/lbm_android": {
   "repo": "ttom795/LBM_Android",
@@ -215265,8 +215543,28 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dissidia 012 PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Dissidia 012 Duodecim Final Fantasy",
+  "summary": "Dissidia 012 Duodecim Final Fantasy (PSP, USA ULUS10566 or European ULES01505, v1.00) as a native PC port plus matching decompilation: the game is built by static recompilation on PortableKit, with an accompanying decompilation of the executable and overlays. No dump assets are in the tree.",
+  "buy": "https://www.amazon.com/s?k=Dissidia+012+Duodecim+Final+Fantasy+PSP&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "ULUS10566/ULES01505 v1.00",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "vcmi/vcmi": {
   "repo": "vcmi/vcmi",
