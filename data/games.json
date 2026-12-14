@@ -19996,8 +19996,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Civilization II Clone (axx0)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Civilization II",
+  "summary": "An open-source re-implementation of Civilization II (original/Multiplayer Gold Edition & Test of Time) in .NET 8 with Raylib, structuring Engine (core logic), Civ2 Gold/ToT interfaces and RaylibUI. Requires the original Civ2 assets (sounds, images, texts) from your own installation to run.",
+  "buy": "https://www.amazon.com/s?k=Civilization+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "aynthor-recomps/aynthor-dualscreen-recomps": {
   "repo": "aynthor-recomps/aynthor-dualscreen-recomps",
@@ -22156,8 +22173,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenSWOS",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Amiga",
+  "original": "Sensible World of Soccer",
+  "summary": "OpenSWOS rebuilds Sensible World of Soccer (Amiga) in C as the whole game, now on Windows, macOS, Linux, Android and iPhone/iPad with online multiplayer. Graphics, music and teams aren't included — it needs your own SWOS copy (downloads via its itch.io page).",
+  "buy": "https://www.amazon.com/s?k=Sensible+World+of+Soccer+Amiga&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "benbaker76/swos-re": {
   "repo": "benbaker76/SWOS-RE",
@@ -23258,8 +23294,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Final Fantasy IX Android Recomp",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Final Fantasy IX",
+  "summary": "FINAL FANTASY IX (the PC/Steam release) with Memoria and Moguri Mod, running natively on ARM64 Android without Unity: the game's .NET assemblies run on .NET 8 Mono over a newly written engine, with a mod launcher. The repository and APK contain no game code or data; imports your PC files.",
+  "buy": "https://www.amazon.com/s?k=Final+Fantasy+IX+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "bhuiyah/infamous2-recomp": {
   "repo": "bhuiyah/infamous2-recomp",
@@ -35889,8 +35940,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GalaxyPad",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Super Mario Galaxy",
+  "summary": "GalaxyPad runs Super Mario Galaxy's native decompiled game code on iPhone and iPad (iOS/iPadOS 16+) with a Metal renderer — experimental developer preview. Game data is not included; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Galaxy+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "chrissotraidis/galaxypad-engine": {
   "repo": "chrissotraidis/galaxypad-engine",
@@ -57024,8 +57091,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pro Evolution Soccer 2017 Android Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Pro Evolution Soccer 2017",
+  "summary": "PES 2017 Android is an ahead-of-time recompilation of Pro Evolution Soccer 2017 (Xbox 360) to native ARM64 Android: the PowerPC code is translated to C++ with XenonRecomp and built with the NDK. Work in progress: boots and plays a match (Galaxy S20 FE); nothing from the game is in the repo.",
+  "buy": "https://www.amazon.com/s?k=Pro+Evolution+Soccer+2017+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "dzepdzep/wwe13-recomp-android": {
   "repo": "dzepdzep/wwe13-recomp-android",
@@ -61407,8 +61490,23 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DreeRally (Death Rally Engine)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Death Rally",
+  "summary": "DreeRally is a Death Rally engine reimplementation for Windows (a Linux build exists but the project calls it future work) that requires the original files, with none of the Death Rally game assets provided in the repository.",
+  "buy": "https://www.amazon.com/s?k=Death+Rally+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "enryutddxd/tenkaichi3decomp-trimui-r36s": {
   "repo": "enryutddxd/Tenkaichi3Decomp-TrimUI-R36S",
@@ -61908,8 +62006,21 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Doom II RPG Reverse Engineering",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Mobile",
+  "original": "Doom II RPG",
+  "summary": "Doom II RPG Reverse Engineering (by GEC) recreates Doom II RPG from reverse engineering in SDL2/OpenAL with a CMake build. Version 0.1; the code loads the original game data files.",
+  "buy": "https://www.amazon.com/s?k=Doom+II+RPG+mobile+game&tag=indkin-20",
+  "hosts": [],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "erick194/doomrpg-re": {
   "repo": "Erick194/DoomRPG-RE",
@@ -75899,8 +76010,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "RondoRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC Engine",
+  "original": "Castlevania: Rondo of Blood",
+  "summary": "RondoRecomp statically recompiles Castlevania: Rondo of Blood (PC Engine Super CD-ROM²) into a native PC application for Windows, Linux, macOS and Steam Deck. No game data is included; its tools read your own PC Engine/Wii/Wii U disc image.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Rondo+of+Blood+PC+Engine&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "gminustwo/ttydrecomp": {
   "repo": "gminustwo/ttydrecomp",
@@ -77546,8 +77675,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Torchlight Rekindled",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Torchlight",
+  "summary": "Torchlight Rekindled is an engine that runs Torchlight (Runic Games, 2009) on homebrew Nintendo Switch/Switch 2, Android, iPhone/iPad and desktop (Windows/Linux), following Runic's own Xbox 360 port's game logic. No game data is included; any purchased PC release or the Xbox 360 release works.",
+  "buy": "https://www.amazon.com/s?k=Torchlight+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android",
+   "iOS",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "greensweet233/th185-matching": {
   "repo": "GreenSweet233/th185-matching",
@@ -77860,8 +78008,27 @@
    "porthub"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DX RUST (Deus Ex)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Deus Ex",
+  "summary": "DX RUST rebuilds the original Deus Ex from scratch in Rust on the Bevy engine and plays it with your own copy of the game, now with co-op and deathmatch multiplayer, for Windows, Linux, macOS and Android. No game files are included.",
+  "buy": "https://www.amazon.com/s?k=Deus+Ex+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "grit-engine/grit-engine": {
   "repo": "grit-engine/grit-engine",
@@ -92658,8 +92825,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-10",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Overbright (Need for Speed Underground 2)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed: Underground 2",
+  "summary": "Overbright is a from-scratch reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu, written to play the game from your own installed copy and behave like the original until you change a setting, with modern resolutions and optional graphics upgrades, for Windows, Linux and Steam Deck.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Underground+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "ja2-stracciatella/ja2-stracciatella": {
   "repo": "ja2-stracciatella/ja2-stracciatella",
@@ -107775,8 +107959,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Undertale Decompilation (Xbox/GMS2)",
+  "type": "decomp",
+  "platform": "Xbox One",
+  "original": "Undertale",
+  "summary": "Undertale-DC is a decompilation of the Xbox One version of UNDERTALE ported to the latest GameMaker Studio 2 beta with toggleable enhancements (main branch recommended). Undertale assets are removed from the repo; your own copy is imported via the setup script.",
+  "buy": "https://www.amazon.com/s?k=Undertale+Xbox+One&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "kittycache9/opensa2": {
   "repo": "kittycache9/OpenSA2",
@@ -109439,8 +109639,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "G-Engine (Gabriel Knight 3)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned",
+  "summary": "G-Engine is a C++ game engine that parses and uses the data files from Gabriel Knight 3 (Sierra, 1999), built as a cross-platform engine capable of playing GK3 on Windows, Linux and macOS. No GK3 asset bundles are included (a few patched text data files ship in Assets/); your own copy is required.",
+  "buy": "https://www.amazon.com/s?k=Gabriel+Knight+3+Blood+of+the+Sacred+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "kromossomom-debug/pangya-recomp": {
   "repo": "kromossomom-debug/pangya-recomp",
@@ -113696,8 +113913,26 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ogre Battle 64 Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Ogre Battle 64: Person of Lordly Caliber",
+  "summary": "Ogre Battle 64: Person of Lordly Caliber (USA Rev A) statically recompiled to a native PC executable (100% badge) using the N64Recomp toolchain for Windows, macOS and Linux. This repository contains no game data; you must supply your own ROM dump. An experimental browser build also exists.",
+  "buy": "https://www.amazon.com/s?k=Ogre+Battle+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "lferrete/brucelee-vita": {
   "repo": "lferrete/brucelee-vita",
@@ -124968,8 +125203,30 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ReKHCoM (Chain of Memories Port)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Kingdom Hearts: Chain of Memories",
+  "summary": "ReKHCoM is a native source port of Kingdom Hearts: Chain of Memories built from the approved decomp, for Windows, Linux, Steam Deck and Android (browser beta secondary), with widescreen/ultrawide, EU/US/JP cartridge support and optional touch controls. Own dump required; no ROM included. Active development.",
+  "buy": "https://www.amazon.com/s?k=Kingdom+Hearts+Chain+of+Memories+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android",
+   "PlayStation 5 (jailbroken)",
+   "Nintendo Switch (homebrew)",
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "matymeatboy/saturntaisen": {
   "repo": "MatyMeatBoy/SaturnTaisen",
@@ -132864,8 +133121,23 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NFS Recompiled (II SE + III Hot Pursuit)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed II: Special Edition",
+  "summary": "nfs-recompiled statically recompiles Need for Speed II: Special Edition and Need for Speed III: Hot Pursuit from their original Win32 x86 executables into portable C++ running natively on Linux (and potentially other platforms). A toy project by its own description, but it works; bring your own files.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+II+Special+Edition+PC&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mourix/vcthunder": {
   "repo": "mourix/VCThunder",
@@ -143880,8 +144152,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Bloody Roar II Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Bloody Roar II",
+  "summary": "Bloody Roar II (PSX, SLES-01722 EU / SCUS-94424 USA) recompiled to a native PC port for Windows and Linux: the original MIPS machine code is statically recompiled to C into a standalone executable — a real PC port, not an emulator — with from-scratch widescreen and curated mods. Bring your own disc.",
+  "buy": "https://www.amazon.com/s?k=Bloody+Roar+II+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "novapowers0/db-final-bout-recomp": {
   "repo": "novapowers0/DB-Final-Bout-Recomp",
@@ -155981,8 +156270,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-11",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Perfect Dark Zero Restored",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Perfect Dark Zero",
+  "summary": "Perfect Dark Zero Restored is a native Windows port of Rare's Xbox 360 launch game with a native Direct3D 12 renderer and restored features cut during development. The game's own code (incl. Update 3) is recompiled on nikolaygorb's PerfectDarkZeroRecomp; this project contains no game files.",
+  "buy": "https://www.amazon.com/s?k=Perfect+Dark+Zero+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "pearlyscorpion/jjba-asb-pc-recomp": {
   "repo": "pearlyscorpion/JJBA-ASB-pc-recomp",
@@ -161634,8 +161940,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pokémon TCG 2 Decompilation",
+  "type": "decomp",
+  "platform": "Game Boy Color",
+  "original": "Pokémon Trading Card Game 2",
+  "summary": "A disassembly of Pokémon TCG 2 (Pokémon Card GB2, GR Dan Sanjou!) building poketcg2.gbc (sha1 a7e12bcc5f514e3aad8de570fd511aab0a308822) from source with RGBDS. No ROM is needed: the Makefile only compares the built ROM against rom.sha1.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Trading+Card+Game+2+Game+Boy+Color&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Color+console&tag=indkin-20"
  },
  "pret/pokeyellow": {
   "repo": "pret/pokeyellow",
@@ -168093,8 +168412,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sengoku Basara 4 Sumeragi Native PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Sengoku Basara 4: Sumeragi",
+  "summary": "Sengoku Basara 4 Sumeragi for PC: a native Windows port executing the PS4 x86-64 code directly with re-implemented PS4 system contracts and Vulkan translation. No copyrighted game files are included; bring your own CUSA01159 dump.",
+  "buy": "https://www.amazon.com/s?k=Sengoku+Basara+4+Sumeragi+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA01159",
+  "verifiedAt": "2026-12-14"
  },
  "rb4pc/rb4pc-builder": {
   "repo": "rb4pc/rb4pc-builder",
