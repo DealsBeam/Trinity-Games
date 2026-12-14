@@ -40146,8 +40146,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Def Jam: Fight for NY Android Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Def Jam: Fight for NY",
+  "summary": "An experimental native Android ARM64 port of Def Jam: Fight for NY, with online multiplayer based on the MIT-licensed FFNY Online project (upstream notices preserved). It requires your own original Xbox disc/ISO, extracted to the phone; original game data is not included.",
+  "buy": "https://www.amazon.com/s?k=Def+Jam+Fight+for+NY+Xbox&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "coockie1173/janus-project": {
   "repo": "Coockie1173/Janus-Project",
@@ -83233,8 +83249,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Futurama: The Game Recomp",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Futurama: The Game",
+  "summary": "The 2003 Futurama Xbox game rebuilt in C++ one function at a time from the original Xbox code, running natively on Windows and Linux with Direct3D 11 (Vulkan on Linux) and SDL3 input. Aiming for 1:1 with the original.",
+  "buy": "https://www.amazon.com/s?k=Futurama+The+Game+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "hidaimon581-bit/tig-recomp-macos": {
   "repo": "hidaimon581-bit/tig-recomp-macOS",
@@ -97598,8 +97631,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "RampageRE (Rampage: Total Destruction)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Rampage: Total Destruction",
+  "summary": "A native port of Rampage: Total Destruction (PS2, Pipeworks/Midway, 2006) that runs from your own disc: a recompiled base (PS2Recomp) running the real game logic plus a reimplementation half. Hosts include PC, Android, Linux, Switch and Steam Deck. No game files are included.",
+  "buy": "https://www.amazon.com/s?k=Rampage+Total+Destruction+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android",
+   "Nintendo Switch (homebrew)",
+   "Steam Deck",
+   "PlayStation Vita (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "jjmhalew/woodyre": {
   "repo": "jjmhalew/WoodyRE",
@@ -105009,8 +105063,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MKVDCU Recomp (Mortal Kombat vs. DC Universe)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Mortal Kombat vs. DC Universe",
+  "summary": "An unofficial PC port of Mortal Kombat vs. DC Universe (Xbox 360) made by statically recompiling the game with ReXGlue. The launcher builds the PC version on your machine from your own copy; no game files are in the repository.",
+  "buy": "https://www.amazon.com/s?k=Mortal+Kombat+vs+DC+Universe+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "kayliox/transformers-armada-recomp": {
   "repo": "kayliox/transformers-armada-recomp",
@@ -127360,8 +127430,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MediEvil Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "MediEvil",
+  "summary": "A work-in-progress decompilation of the US PSX version of MediEvil 1 (a MediEvil 2 sister project is planned). It is a matching-build decompilation, distinct from the approved MediEvil Recomp and the 2019 PC port. The tree ships no game data; its binaries are the PSY-Q toolchain.",
+  "buy": "https://www.amazon.com/s?k=Medievil+PlayStation&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "medispis/fm2-linux": {
   "repo": "medispis/fm2-linux",
@@ -132892,8 +132975,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Glassline (Mirror's Edge iPad Port)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "iOS",
+  "original": "Mirror's Edge",
+  "summary": "An unofficial port of Mirror's Edge (iPad, 2010) to Windows, Linux, Steam Deck and Android (plus a browser build). Assets come from your own copy of the game; no game payload is shipped.",
+  "buy": "https://www.amazon.com/s?k=Mirror%27s+Edge+iPad&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "moonfire2560/rsdkv2-decompilation-ouya": {
   "repo": "Moonfire2560/RSDKv2-Decompilation-OUYA",
@@ -135337,8 +135438,23 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Legend of Zelda NES Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "NES",
+  "original": "The Legend of Zelda",
+  "summary": "The Legend of Zelda (NES) statically recompiled with nesrecomp into a native Windows program. It is an in-development preview byproduct of the framework, not a finished port: expect rough edges. No ROM is shipped, only IPS hacks and box art.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+NES&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mstan/mariokartsupercircuitrecomp": {
   "repo": "mstan/MarioKartSuperCircuitRecomp",
@@ -154525,8 +154641,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "KartNative (Mario Kart World on Mac)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "Mario Kart World",
+  "summary": "KartNative is a fork of nxnative that runs Mario Kart World 1.0.0 natively on Apple silicon Macs: the game's own code runs on the Mac CPU, NVN2 is reimplemented on Metal, and Switch 2 SM86 shaders are translated offline. Bring your own decrypted dump.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+World+Nintendo+Switch+2&tag=indkin-20",
+  "hosts": [
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.0.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "paigeunforbearing328/athelas": {
   "repo": "Paigeunforbearing328/Athelas",
@@ -154649,8 +154782,20 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Space Rangers HD Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Space Rangers HD: A War Apart",
+  "summary": "A matching Delphi decompilation of Space Rangers HD: A War Apart recovering the game's source: it compiles to a byte-for-byte identical Rangers.exe (version 2.1.2500). The tree is source code only, with no game payload.",
+  "buy": "https://www.amazon.com/s?k=Space+Rangers+HD+A+War+Apart+PC&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "pakompom/spacerangershd_fpc": {
   "repo": "pakompom/SpaceRangersHD_FPC",
@@ -158367,8 +158512,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "BioShock Classic Android Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "BioShock",
+  "summary": "An experimental Android ARM64 port (1.0-release) of BioShock Classic: the original Windows x86 code is recompiled ahead of time and runs on an Android Win32 compatibility layer with a Direct3D 10 backend on Vulkan or OpenGL ES, touch and gamepad input.",
+  "buy": "https://www.amazon.com/s?k=BioShock+PC+game&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "phys-winner/pc_decomp_cdre": {
   "repo": "phys-winner/pc_decomp_cdre",
@@ -165485,8 +165645,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "QuakeForge",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Quake",
+  "summary": "QuakeForge descends from the original Quake engine source released by Id Software in 1999 and plays original Quake and QuakeWorld games and mods (including many modern ones), while also collecting modding tools. A long-running playable source port.",
+  "buy": "https://www.amazon.com/s?k=Quake+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "quaketools/kingpin-sdk-v1.21": {
   "repo": "QuakeTools/Kingpin-SDK-v1.21",
@@ -201414,8 +201590,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario All-Stars Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Super Mario All-Stars",
+  "summary": "The 1993 SNES collection (Super Mario Bros., The Lost Levels, Super Mario Bros. 2 and 3) rebuilt as a real program for Windows, macOS, Linux and Android with crisp pixels, a launcher, controller support and cheats. Bring your own 25th Anniversary re-release ROM; only icons and screenshots ship.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+All-Stars+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "tanookistudios/topgun2recomp": {
   "repo": "TanookiStudios/TopGun2Recomp",
@@ -203866,8 +204061,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Belthasar Project (Chrono Trigger)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Chrono Trigger",
+  "summary": "A native C re-implementation of Chrono Trigger (SNES, USA, 1995), checked frame by frame against the original program running in an embedded SNES core, with optional widescreen and 60+ fps, for Windows, Linux and macOS, plus experimental Android and Switch builds. Requires your own ROM; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Chrono+Trigger+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "tenome/excitebike--bun-bun-mario-battle": {
   "repo": "Tenome/Excitebike--Bun-Bun-Mario-Battle",
@@ -210666,8 +210881,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTM2 (Twisted Metal 2)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Twisted Metal 2",
+  "summary": "A PC port of Twisted Metal 2 (PlayStation, 1996) for Windows, macOS and Linux. It includes no game files; the art assets in tree are its own UI/credits resources.",
+  "buy": "https://www.amazon.com/s?k=Twisted+Metal+2+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "tokatta007/rogue-trip-vacation-2012-decomp": {
   "repo": "Tokatta007/Rogue-Trip-Vacation-2012-Decomp",
