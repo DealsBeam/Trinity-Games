@@ -26468,7 +26468,7 @@
   "repo": "boykopovar/AnyPS5",
   "url": "https://github.com/boykopovar/AnyPS5",
   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-  "stars": 63926,
+  "stars": 63925,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T11:04:13Z",
@@ -36251,6 +36251,7 @@
    "date": "2026-12-06T02:28:54Z"
   },
   "sources": [
+   "topic:pc-port",
    "unbaked"
   ],
   "firstSeen": "2026-12-04",
@@ -36594,7 +36595,7 @@
   "stars": 16,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:29Z",
+  "pushedAt": "2026-12-14T11:09:30Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -38721,7 +38722,7 @@
   "repo": "ZDoom/gzdoom",
   "url": "https://github.com/ZDoom/gzdoom",
   "description": "GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities",
-  "stars": 3132,
+  "stars": 3131,
   "archived": true,
   "fork": false,
   "pushedAt": "2026-08-10T17:23:39Z",
@@ -42145,7 +42146,8 @@
    "awesome-decomp-games-zh",
    "awesome-unofficial-pc-ports",
    "gamingnews5-decomps",
-   "recomphaven"
+   "recomphaven",
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": true,
@@ -51855,7 +51857,7 @@
   "repo": "Dittobyte/Recompia",
   "url": "https://github.com/Dittobyte/Recompia",
   "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-  "stars": 1301,
+  "stars": 1302,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T05:19:37Z",
@@ -58191,7 +58193,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6565,
+  "stars": 6566,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T10:39:40Z",
@@ -59274,7 +59276,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:02:49Z",
+  "pushedAt": "2026-12-14T11:07:19Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.8.0-alpha",
@@ -62919,11 +62921,11 @@
   "stars": 16,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:48:51Z",
+  "pushedAt": "2026-12-14T11:10:08Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v1.0.9",
-   "date": "2026-12-11T14:16:10Z"
+   "tag": "v1.0.10",
+   "date": "2026-12-14T11:10:13Z"
   },
   "sources": [
    "unbaked"
@@ -64255,7 +64257,7 @@
   "stars": 46,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:19Z",
+  "pushedAt": "2026-12-14T11:06:30Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "20261121",
@@ -66578,7 +66580,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:02:43Z",
+  "pushedAt": "2026-12-14T11:08:57Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1.0",
@@ -75768,7 +75770,7 @@
   "repo": "godotengine/godot",
   "url": "https://github.com/godotengine/godot",
   "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-  "stars": 122109,
+  "stars": 122110,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T16:42:32Z",
@@ -83845,7 +83847,7 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12230,
+  "stars": 12232,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T11:00:45Z",
@@ -86661,7 +86663,6 @@
    "gamingnews5-decomps",
    "topic:pc-port",
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
@@ -105189,7 +105190,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:29Z",
+  "pushedAt": "2026-12-14T11:07:55Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -107099,7 +107100,7 @@
   "repo": "klark231/mhrise-recomp",
   "url": "https://github.com/klark231/mhrise-recomp",
   "description": null,
-  "stars": 179,
+  "stars": 178,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T15:37:53Z",
@@ -110585,7 +110586,7 @@
   "stars": 35,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:12:00Z",
+  "pushedAt": "2026-12-14T11:08:45Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.2.9",
@@ -110627,7 +110628,7 @@
   "stars": 16848,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:23Z",
+  "pushedAt": "2026-12-14T11:08:23Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -114151,7 +114152,7 @@
   "repo": "linuxopt/uc2-linux",
   "url": "https://github.com/linuxopt/uc2-linux",
   "description": "Native Linux port of Unreal Championship 2 (Xbox) by static recompilation. Bring your own disc; no game data included.",
-  "stars": 8,
+  "stars": 9,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-30T18:16:59Z",
@@ -120039,7 +120040,7 @@
   "stars": 1392,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:17:22Z",
+  "pushedAt": "2026-12-14T11:08:31Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -120134,7 +120135,7 @@
   "stars": 1704,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T00:15:06Z",
+  "pushedAt": "2026-12-14T11:05:34Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.9.1",
@@ -122089,7 +122090,7 @@
   "stars": 85,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:24:46Z",
+  "pushedAt": "2026-12-14T11:09:03Z",
   "license": null,
   "release": null,
   "sources": [
@@ -125901,7 +125902,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:03:01Z",
+  "pushedAt": "2026-12-14T11:06:44Z",
   "license": null,
   "release": null,
   "sources": [
@@ -129121,7 +129122,7 @@
   "repo": "mininxd/NFSU2-Revived-Android",
   "url": "https://github.com/mininxd/NFSU2-Revived-Android",
   "description": null,
-  "stars": 108,
+  "stars": 107,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-26T19:01:26Z",
@@ -132397,7 +132398,7 @@
   "repo": "Zelda64Recomp/Zelda64Recomp",
   "url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
   "description": "Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)",
-  "stars": 7818,
+  "stars": 7817,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-25T18:57:57Z",
@@ -134983,7 +134984,6 @@
    "date": "2026-12-13T22:00:42Z"
   },
   "sources": [
-   "topic:decompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-30",
@@ -136998,7 +136998,7 @@
   "repo": "N64Recomp/N64Recomp",
   "url": "https://github.com/N64Recomp/N64Recomp",
   "description": "Tool to statically recompile N64 games into native executables",
-  "stars": 8478,
+  "stars": 8477,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-03T06:18:50Z",
@@ -137997,7 +137997,7 @@
   "repo": "NationalSecurityAgency/ghidra",
   "url": "https://github.com/NationalSecurityAgency/ghidra",
   "description": "Ghidra is a software reverse engineering (SRE) framework",
-  "stars": 103014,
+  "stars": 103013,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T20:07:01Z",
@@ -143651,7 +143651,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T07:06:30Z",
+  "pushedAt": "2026-12-14T11:07:56Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -143669,7 +143669,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T07:06:30Z",
+  "pushedAt": "2026-12-14T11:07:56Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -145168,7 +145168,7 @@
   "stars": 374,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T08:22:51Z",
+  "pushedAt": "2026-12-14T11:09:16Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v5.0.0",
@@ -148570,7 +148570,7 @@
   "repo": "openmoh/openmohaa",
   "url": "https://github.com/openmoh/openmohaa",
   "description": "Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions with modern features and bugfixes from ioquake3 with cross-platform support",
-  "stars": 895,
+  "stars": 894,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-04-23T22:07:14Z",
@@ -150350,7 +150350,7 @@
   "stars": 172,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:50:15Z",
+  "pushedAt": "2026-12-14T11:09:09Z",
   "license": "MIT",
   "release": {
    "tag": "0.1.5",
@@ -151155,7 +151155,6 @@
    "date": "2026-11-25T03:16:44Z"
   },
   "sources": [
-   "topic:pc-port",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -158907,7 +158906,7 @@
   "stars": 13,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:39:44Z",
+  "pushedAt": "2026-12-14T11:09:02Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.1.0",
@@ -160430,7 +160429,7 @@
   "repo": "PrismLauncher/PrismLauncher",
   "url": "https://github.com/PrismLauncher/PrismLauncher",
   "description": "A custom launcher for Minecraft that allows you to easily manage multiple installations of Minecraft at once (Fork of MultiMC)",
-  "stars": 11369,
+  "stars": 11370,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T06:58:38Z",
@@ -160820,7 +160819,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:10:10Z",
+  "pushedAt": "2026-12-14T11:08:40Z",
   "license": "MIT",
   "release": {
    "tag": "v1.1.0",
@@ -164850,7 +164849,7 @@
   "stars": 76,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T05:47:05Z",
+  "pushedAt": "2026-12-14T11:08:19Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -169650,7 +169649,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:53Z",
+  "pushedAt": "2026-12-14T11:10:50Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -173455,7 +173454,7 @@
   "repo": "Rotmill/Dino-Crisis-Modern-Edition",
   "url": "https://github.com/Rotmill/Dino-Crisis-Modern-Edition",
   "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
-  "stars": 202,
+  "stars": 203,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T20:33:06Z",
@@ -177471,7 +177470,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:06:29Z",
+  "pushedAt": "2026-12-14T11:10:05Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -178478,7 +178477,7 @@
   "stars": 40,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:13:57Z",
+  "pushedAt": "2026-12-14T11:08:28Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -192121,7 +192120,7 @@
   "repo": "space-wizards/space-station-14",
   "url": "https://github.com/space-wizards/space-station-14",
   "description": "A multiplayer game about paranoia and chaos on a space station. Remake of the cult-classic Space Station 13.",
-  "stars": 3928,
+  "stars": 3927,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:53:00Z",
@@ -192712,7 +192711,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T06:27:36Z",
+  "pushedAt": "2026-12-14T11:10:40Z",
   "license": null,
   "release": null,
   "sources": [
@@ -193084,7 +193083,7 @@
   "stars": 29,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:40:24Z",
+  "pushedAt": "2026-12-14T11:09:30Z",
   "license": null,
   "release": {
    "tag": "v0.9.7",
@@ -194083,6 +194082,40 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "starboard-nx/starboard-ctr": {
+  "repo": "starboard-nx/starboard-ctr",
+  "url": "https://github.com/starboard-nx/starboard-ctr",
+  "description": "Shared Nintendo 3DS runtime for native Nintendo Switch ports",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T10:55:22Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
+ "starboard-nx/starboard-recomp": {
+  "repo": "starboard-nx/starboard-recomp",
+  "url": "https://github.com/starboard-nx/starboard-recomp",
+  "description": "Static ARM32-to-AArch64 recompiler and Switch module linker in Rust",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T10:55:20Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
   "approved": false,
   "gone": false
  },
@@ -202659,7 +202692,6 @@
    "native-ports",
    "topic:pc-port",
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -206338,7 +206370,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:26:12Z",
+  "pushedAt": "2026-12-14T11:08:19Z",
   "license": null,
   "release": {
    "tag": "v2026.12.02",
@@ -214716,7 +214748,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:48:37Z",
+  "pushedAt": "2026-12-14T11:06:42Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.2",
@@ -225842,7 +225874,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:18:50Z",
+  "pushedAt": "2026-12-14T11:08:27Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -228609,7 +228641,7 @@
   "repo": "Zelda64Recomp/Zelda64Recomp",
   "url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
   "description": "Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)",
-  "stars": 7818,
+  "stars": 7817,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-25T18:57:57Z",
@@ -229131,7 +229163,7 @@
   "stars": 2003,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:05:05Z",
+  "pushedAt": "2026-12-14T11:06:01Z",
   "license": "MPL-2.0",
   "release": {
    "tag": "v0.6.2",
