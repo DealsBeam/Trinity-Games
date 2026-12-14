@@ -3193,7 +3193,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:20:32Z",
+  "pushedAt": "2026-12-14T16:22:48Z",
   "license": null,
   "release": null,
   "sources": [
@@ -4232,7 +4232,7 @@
   "stars": 2207,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:18:56Z",
+  "pushedAt": "2026-12-14T16:23:51Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.25",
@@ -4899,7 +4899,7 @@
   "stars": 23,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:17:02Z",
+  "pushedAt": "2026-12-14T16:23:22Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.10",
@@ -20989,7 +20989,7 @@
   "repo": "BanjoRecomp/BanjoRecomp",
   "url": "https://github.com/BanjoRecomp/BanjoRecomp",
   "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
-  "stars": 2167,
+  "stars": 2168,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-25T18:57:08Z",
@@ -26383,7 +26383,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:21:21Z",
+  "pushedAt": "2026-12-14T16:22:22Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -26843,7 +26843,7 @@
   "repo": "boykopovar/AnyPS5",
   "url": "https://github.com/boykopovar/AnyPS5",
   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
-  "stars": 63929,
+  "stars": 63930,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T15:54:42Z",
@@ -29552,7 +29552,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:16:05Z",
+  "pushedAt": "2026-12-14T16:21:20Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.3",
@@ -39271,11 +39271,11 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:17:25Z",
+  "pushedAt": "2026-12-14T16:22:12Z",
   "license": "NOASSERTION",
   "release": {
-   "tag": "v1.20.0",
-   "date": "2026-12-11T00:25:23Z"
+   "tag": "v1.21.3",
+   "date": "2026-12-14T16:22:13Z"
   },
   "sources": [
    "awesome-game-remakes"
@@ -50342,7 +50342,7 @@
   "stars": 63,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:16:04Z",
+  "pushedAt": "2026-12-14T16:24:11Z",
   "license": "MPL-2.0",
   "release": null,
   "sources": [
@@ -61443,7 +61443,7 @@
   "stars": 212,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:14:12Z",
+  "pushedAt": "2026-12-14T16:23:13Z",
   "license": "MPL-2.0",
   "release": {
    "tag": "v0.2.5",
@@ -71081,7 +71081,7 @@
   "repo": "FWGS/xash3d-fwgs",
   "url": "https://github.com/FWGS/xash3d-fwgs",
   "description": "Xash3D FWGS engine",
-  "stars": 3011,
+  "stars": 3012,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T04:23:17Z",
@@ -75415,7 +75415,7 @@
   "stars": 159,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T13:42:57Z",
+  "pushedAt": "2026-12-14T16:24:18Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.41",
@@ -77951,7 +77951,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:14:47Z",
+  "pushedAt": "2026-12-14T16:23:17Z",
   "license": null,
   "release": null,
   "sources": [
@@ -79445,7 +79445,7 @@
   "repo": "Gumpolas/TooTawersRecomp",
   "url": "https://github.com/Gumpolas/TooTawersRecomp",
   "description": "A native Windows PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted folder. No game data is included.",
-  "stars": 119,
+  "stars": 120,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-08T21:54:50Z",
@@ -84876,10 +84876,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12538,
+  "stars": 12540,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:14:25Z",
+  "pushedAt": "2026-12-14T16:23:16Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -92891,7 +92891,7 @@
   "repo": "Ivanprestef2/Monado-Reborn",
   "url": "https://github.com/Ivanprestef2/Monado-Reborn",
   "description": "Xenoblade Chronicles Definitive Edition Recompilacion Estatica con Mejoras. / Xenoblade Chronicles Definitive Edition Static Compilation with Enhancements",
-  "stars": 282,
+  "stars": 283,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-14T14:27:14Z",
@@ -93730,7 +93730,7 @@
   "repo": "jaenster/redivivus",
   "url": "https://github.com/jaenster/redivivus",
   "description": "Diablo II (Diablo 2) 1.14d decompilation: the shipped Game.exe recovered as C++ source that builds. Not a reimplementation.",
-  "stars": 109,
+  "stars": 110,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:14:14Z",
@@ -96612,7 +96612,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:15:55Z",
+  "pushedAt": "2026-12-14T16:24:58Z",
   "license": null,
   "release": null,
   "sources": [
@@ -106480,7 +106480,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:16:35Z",
+  "pushedAt": "2026-12-14T16:21:45Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -110473,7 +110473,7 @@
   "stars": 322,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:16:38Z",
+  "pushedAt": "2026-12-14T16:21:52Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.4.2",
@@ -112014,7 +112014,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16903,
+  "stars": 16904,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T16:17:58Z",
@@ -114078,7 +114078,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:47:42Z",
+  "pushedAt": "2026-12-14T16:22:04Z",
   "license": null,
   "release": null,
   "sources": [
@@ -117166,7 +117166,7 @@
   "stars": 433,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:20:29Z",
+  "pushedAt": "2026-12-14T16:22:04Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -121655,7 +121655,7 @@
   "stars": 1394,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T15:44:03Z",
+  "pushedAt": "2026-12-14T16:20:52Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -121914,7 +121914,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T16:15:21Z",
+  "pushedAt": "2026-12-14T16:23:43Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -130230,7 +130230,7 @@
   "stars": 124,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T14:27:49Z",
+  "pushedAt": "2026-12-14T16:23:10Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.0.3",
@@ -131649,7 +131649,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:17:22Z",
+  "pushedAt": "2026-12-14T16:25:32Z",
   "license": "MIT",
   "release": {
    "tag": "v4.0.0",
@@ -143633,7 +143633,7 @@
   "stars": 64,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:18:56Z",
+  "pushedAt": "2026-12-14T16:23:57Z",
   "license": "GPL-2.0",
   "release": null,
   "sources": [
@@ -159666,7 +159666,7 @@
   "repo": "Plastiquewind/BatmanArkhamCityRecomp",
   "url": "https://github.com/Plastiquewind/BatmanArkhamCityRecomp",
   "description": "Native Android ARM64 port of Batman: Arkham City GOTY (Steam PC build): static recompilation, Win32/D3D9 host, DXVK on Turnip. Bring your own game.",
-  "stars": 71,
+  "stars": 72,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T10:01:41Z",
@@ -164971,7 +164971,7 @@
   "stars": 26,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T15:42:30Z",
+  "pushedAt": "2026-12-14T16:23:07Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -165921,7 +165921,7 @@
   "repo": "QuiverLauncher/quiver-launcher",
   "url": "https://github.com/QuiverLauncher/quiver-launcher",
   "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-  "stars": 4913,
+  "stars": 4914,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:12:31Z",
@@ -167350,7 +167350,7 @@
   "stars": 44,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:19:13Z",
+  "pushedAt": "2026-12-14T16:22:04Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.8.4",
@@ -170719,7 +170719,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T14:56:04Z",
+  "pushedAt": "2026-12-14T16:23:03Z",
   "license": null,
   "release": {
    "tag": "v2026-11-08",
@@ -180235,7 +180235,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:21:35Z",
+  "pushedAt": "2026-12-14T16:23:50Z",
   "license": "MIT",
   "release": {
    "tag": "v0.12.0",
@@ -204783,7 +204783,7 @@
   "repo": "QuiverLauncher/quiver-launcher",
   "url": "https://github.com/QuiverLauncher/quiver-launcher",
   "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.",
-  "stars": 4913,
+  "stars": 4914,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:12:31Z",
@@ -216093,7 +216093,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:18:29Z",
+  "pushedAt": "2026-12-14T16:22:54Z",
   "license": null,
   "release": null,
   "sources": [
@@ -217922,7 +217922,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T15:21:45Z",
+  "pushedAt": "2026-12-14T16:23:16Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -220481,7 +220481,7 @@
   "repo": "VlcekM/MeitouClient",
   "url": "https://github.com/VlcekM/MeitouClient",
   "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
-  "stars": 214,
+  "stars": 215,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T16:17:05Z",
@@ -227139,7 +227139,7 @@
   "stars": 224,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T16:19:53Z",
+  "pushedAt": "2026-12-14T16:21:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.0",
@@ -229409,8 +229409,8 @@
   "pushedAt": "2026-12-14T15:22:01Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "pc-v4.0.0-41",
-   "date": "2026-12-14T15:57:52Z"
+   "tag": "xbox-v0.2.45",
+   "date": "2026-12-14T16:22:45Z"
   },
   "sources": [
    "unbaked"
