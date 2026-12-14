@@ -975,8 +975,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "1oom (Master of Orion Engine)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Master of Orion",
+  "summary": "1oom is a Master of Orion Classic (1993) engine recreation reproducing the DOS version accurately for modern computers (Windows, Linux and Android), requiring legally owned original v1.3 LBX files. This fork line is no longer in active development (see the vanilla branch); it ships no game data.",
+  "buy": "https://www.amazon.com/s?k=Master+of+Orion+1993+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "1ordinaryuser/maniaps2": {
   "repo": "1OrdinaryUser/ManiaPS2",
@@ -3559,8 +3576,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Lain Bootleg Remake",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Lain Bootleg",
+  "summary": "lain-bootleg-bootleg reverse-engineers and remakes Lain Bootleg, the 1999 Windows Lain minigame, as a C remake with extraction scripts (opencv/pefile) and builds for Windows, Linux and macOS. No game assets are shipped: the remake builds from assets you extract from your own copy.",
+  "buy": "https://www.amazon.com/s?k=Lain+Bootleg+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "adadoom3/adadoom3": {
   "repo": "AdaDoom3/AdaDoom3",
@@ -26383,8 +26417,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metroid Prime 3: Corruption PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Metroid Prime 3: Corruption",
+  "summary": "Metroid Prime 3: Corruption (Wii, USA) as a native Windows and Linux port built with static recompilation — no emulator — also running the Trilogy edition through an optional add-on, with keyboard/mouse or gamepad and PC visual upgrades. Requires your own disc.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+3+Corruption+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "bonzini/netrobots": {
   "repo": "bonzini/netrobots",
@@ -65687,8 +65738,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ROLLER (Whiplash/Fatal Racing)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Whiplash",
+  "summary": "ROLLER reverse-engineers and partially rewrites Whiplash/Fatal Racing (1995) to implement all its functionality on modern systems — native Windows, Linux/Unix, macOS and Android builds (browser demo secondary) — substituting DOS-specific functions with SDL/Windows equivalents. A retail disc image is required.",
+  "buy": "https://www.amazon.com/s?k=Whiplash+Fatal+Racing+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "fate6/goldeneye-ps4": {
   "repo": "fate6/goldeneye-ps4",
@@ -74513,8 +74582,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Marvel vs. Capcom 2 Decompilation",
+  "type": "decomp",
+  "platform": "Arcade",
+  "original": "Marvel vs. Capcom 2",
+  "summary": "A 100% byte-matching decompilation of Marvel vs. Capcom 2: New Age of Heroes from the NAOMI cartridge and Dreamcast releases in one source tree (each build byte-identical to what shipped), with PC (Windows) and 3DS ports playing from your own ROM/disc. `data/*.c` are decomp data tables, no ROM payload.",
+  "buy": "https://www.amazon.com/s?k=Marvel+vs+Capcom+2+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "gibletto/sfiii-cps3-decomp": {
   "repo": "gibletto/sfIII-cps3-decomp",
@@ -79212,8 +79296,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Two Towers Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "The Lord of the Rings: The Two Towers",
+  "summary": "A native Windows, Linux and macOS port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002) made by static recompilation. Work in progress but fully playable (Co-op/Versus in beta); needs your own copy as disc image (ISO) or extracted folder, with no game data included.",
+  "buy": "https://www.amazon.com/s?k=The+Lord+of+the+Rings+The+Two+Towers+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "gundorada-workshop/opencloud": {
   "repo": "Gundorada-Workshop/OpenCloud",
@@ -121454,8 +121556,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MHForever (Monster Hunter Freedom/Unite Ports)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Monster Hunter Freedom Unite",
+  "summary": "MHForever unofficially ports the classic Monster Hunter games natively via static recompilation for Windows, Linux and Android — Freedom, Freedom 2 and Freedom Unite (PSP), plus 4 Ultimate/4G (3DS) in preview — no emulator, bring your own disc images. Distinct from the approved single-game MH recomps.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Freedom+Unite+PSP&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "maniscat2/sm64coopdx": {
   "repo": "ManIsCat2/sm64coopdx",
@@ -143406,8 +143527,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MphRead (Metroid Prime Hunters Recreation)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Nintendo DS",
+  "original": "Metroid Prime Hunters",
+  "summary": "MphRead is a reverse-engineering and game recreation effort for Metroid Prime Hunters (Nintendo DS): a model viewer, scene renderer and format parsers in .NET/OpenTK that recreates gameplay (story-mode saves, rooms/entities) from your own dump, with no shipped game assets.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+Hunters+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "noobclearz/xc3recomp": {
   "repo": "NoobClearZ/XC3Recomp",
@@ -148707,8 +148844,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Open Annihilation",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Total Annihilation",
+  "summary": "Open Annihilation is a free, open-source engine recreation that plays the original Total Annihilation on macOS, Windows, Linux, iPhone/iPad and Steam Deck using your own TA files — independent of the approved Nanolathe engine.",
+  "buy": "https://www.amazon.com/s?k=Total+Annihilation+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "iOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "open-ape/ae3-decomp": {
   "repo": "Open-Ape/ae3-decomp",
@@ -162076,8 +162232,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Project Grand Tourer Advanced (Gran Turismo 6)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Gran Turismo 6",
+  "summary": "A native Windows PC port of Gran Turismo 6 (European disc BCES01893, update 1.22) by static recompilation with ps3recomp and a one-click setup launcher that prepares the game from your own disc and Sony's updates. The game is not included.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+6+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "BCES01893 (EU, update 1.22)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "primitheus/rumbledecomp": {
   "repo": "Primitheus/rumbledecomp",
@@ -170914,8 +171087,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-05",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Diablo III: Eternal Collection Recomp (Switch)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Diablo III: Eternal Collection",
+  "summary": "Diablo III: Eternal Collection (Nintendo Switch version, 2.7.7) as a native PC port: the game's ARM64 code is translated ahead of time into C and compiled into a native Windows program with Vulkan graphics on SDL3. No game files are or will be included; built from your own dumped copy.",
+  "buy": "https://www.amazon.com/s?k=Diablo+III+Eternal+Collection+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "retrogameworld/forgottensands": {
   "repo": "retrogameworld/ForgottenSands",
@@ -189557,8 +189747,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Parasite Eve II PC Port (PE2PC)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Parasite Eve II",
+  "summary": "PE2PC natively ports Parasite Eve II (PlayStation, USA release) for Windows, Linux and Steam Deck, built on the GabeRealB decompilation: the game's own code decompiled to C is compiled for PC with a small host layer. Manual install from your own SLUS disc dumps; its snapshot assets are decomp headers.",
+  "buy": "https://www.amazon.com/s?k=Parasite+Eve+II+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "snaku/persona3-fes-decompilation": {
   "repo": "snaku/Persona3-FES-Decompilation",
@@ -196070,8 +196278,26 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resident Evil 4 Native Port (Nightjar)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Resident Evil 4",
+  "summary": "Nightjar is a native port of Resident Evil 4 (GameCube) built on the game's decompilation for Android, iOS and Windows (a Linux build is in progress) — no emulator, no JIT, with touch, controller, keyboard and mouse. Bring your own disc; a distinct port project from the approved decomp entry.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+4+GameCube&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "iOS",
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "stabyourself/mari0": {
   "repo": "Stabyourself/mari0",
@@ -201866,8 +202092,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "opendpr (Pokémon Brilliant Diamond/Shining Pearl)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Pokémon Brilliant Diamond / Shining Pearl",
+  "summary": "opendpr is a reverse-engineered recreation of Pokémon Brilliant Diamond and Shining Pearl in Unity, hand-written with no generative AI, requiring your own dump imported via AssetRipper with no shipped game data beyond own/Unity assets.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Brilliant+Diamond+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "teamorre/xd-decomp": {
   "repo": "TeamOrre/xd-decomp",
