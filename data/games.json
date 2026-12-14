@@ -35323,8 +35323,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Halo: Reach Decompilation",
+  "type": "decomp",
+  "platform": "Xbox 360",
+  "original": "Halo: Reach",
+  "summary": "A matching decompilation of Halo: Reach (Xbox 360) tracking code and data progress. It ships no assets or assembly beyond objdiff tooling images; you must supply your own game files.",
+  "buy": "https://www.amazon.com/s?k=Halo+Reach+Xbox+360&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "chipbell4/f-zero-clone": {
   "repo": "chipbell4/F-Zero-Clone",
@@ -73686,8 +73699,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War Collection NX",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Vita",
+  "original": "God of War / God of War II",
+  "summary": "God of War and God of War II (PS Vita versions) recompiled for Nintendo Switch homebrew: a libnx + Vulkan (NVK) port on the vitaRT runtime, with the launcher's own romfs artwork. No game files are included; your own Vita PKG (PCSA00126) is required.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+PlayStation+Vita&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+Vita+console&tag=indkin-20"
  },
  "gerisson1996/madagascar-nx-port": {
   "repo": "gerisson1996/MADAGASCAR-NX-PORT",
@@ -112319,8 +112348,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Minecraft Xbox 360 Decompilation (Rewritten)",
+  "type": "decomp",
+  "platform": "Xbox 360",
+  "original": "Minecraft",
+  "summary": "A functional decompilation of the Xbox 360 edition of Minecraft Legacy Console Edition (Title Update 2) aiming at a compilable equivalent of the original source rather than a byte match. Distinct from the approved Switch LCE decompilation.",
+  "buy": "https://www.amazon.com/s?k=Minecraft+Xbox+360&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ldinos/dijeweled": {
   "repo": "LDinos/Dijeweled",
@@ -116546,8 +116588,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GTA V NX (Nintendo Switch)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Grand Theft Auto V",
+  "summary": "Grand Theft Auto V (Xbox 360, Title Update 27) statically recompiled to ARM64 with ReXGlue and drawn with the Renut renderer on deko3d for the original Nintendo Switch (homebrew). No emulator and no game included, ever: you build the NRO yourself from your own discs and TU27.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+V+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "lolrd/nier-nx": {
   "repo": "LoLrD/nier-nx",
@@ -116809,8 +116868,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Hulk Recompiled (Ultimate Destruction)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "The Incredible Hulk: Ultimate Destruction",
+  "summary": "A native Windows port and static recompilation of the original Xbox version of The Incredible Hulk: Ultimate Destruction, built on Xbox XBE Recomp. No game assets or ISO files are included in the repository; you must place your own retail Xbox copy in the assets folder.",
+  "buy": "https://www.amazon.com/s?k=The+Incredible+Hulk+Ultimate+Destruction+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "loosecannons/grid-wars": {
   "repo": "loosecannons/grid-wars",
@@ -123150,8 +123226,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "IW4 Pocket (Modern Warfare 2 on iOS)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Call of Duty: Modern Warfare 2",
+  "summary": "An iOS port of the open-source IW4L runtime: full bot matches run on an iPhone, reading your own PC Modern Warfare 2 files (the zone folder). It contains no game data; icons and screenshots only in the tree.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Modern+Warfare+2+PC&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "markyturtle/batman---amiga": {
   "repo": "MarkyTurtle/Batman---Amiga",
@@ -131137,8 +131228,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resident Evil 6 Android Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Resident Evil 6",
+  "summary": "The Nintendo Switch version of Resident Evil 6 running natively on Android: the game's ARM64 code runs on the phone CPU with NVN graphics translated to Vulkan and Switch services answered by an Android implementation, sharing the approved MH Rise runtime. No game files, code or keys included.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+6+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "mitsevox/mvp2005": {
   "repo": "mitsevox/mvp2005",
@@ -134150,8 +134257,20 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Jetpac Disassembly",
+  "type": "decomp",
+  "platform": "ZX Spectrum",
+  "original": "Jetpac",
+  "summary": "A fully annotated disassembly of Jetpac (1983, ZX Spectrum), made with the SkoolKit toolkit from the original cartridge ROM. Source only, no ROM is shipped; it is documentation-grade reverse engineering.",
+  "buy": "https://www.amazon.com/s?k=Jetpac+ZX+Spectrum&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mrcook/lords-of-midnight-disassembly": {
   "repo": "mrcook/lords-of-midnight-disassembly",
@@ -165962,8 +166081,28 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OutRun 2006: Coast 2 Coast Native Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "OutRun 2006: Coast 2 Coast",
+  "summary": "A native port of the PC version of OutRun 2006: Coast 2 Coast (Sumo Digital/Sega, 2006) to Windows, Linux, macOS, Nintendo Switch homebrew and PS Vita homebrew: the game code is a C++ reconstruction of the PC executable, with each platform layer native. Code only; Steam data is required.",
+  "buy": "https://www.amazon.com/s?k=OutRun+2006+Coast+2+Coast+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Nintendo Switch (homebrew)",
+   "PlayStation Vita (homebrew)",
+   "PlayStation 5 (jailbroken)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "r5rust/r5rust": {
   "repo": "R5Rust/R5Rust",
@@ -169587,8 +169726,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-27",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Vajra (Asura's Wrath Recompilation)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Asura's Wrath",
+  "summary": "Vajra is an unofficial native PC port of Asura's Wrath (PS3, BLES01227 EU or BLUS30721 US disc) made by static recompilation, for Windows, Linux and Steam Deck. Only its own banner/launcher art is in the tree; bring your own disc.",
+  "buy": "https://www.amazon.com/s?k=Asura%27s+Wrath+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "redlinkrider/redlink": {
   "repo": "RedlinkRider/Redlink",
@@ -176630,8 +176787,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tomodachi LTD Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Tomodachi Life: Living the Dream",
+  "summary": "An alpha native PC port of Tomodachi Life: Living the Dream (Nintendo Switch), Linux first: the game's ARM code is statically recompiled to x86-64 on nxrt, the project's own runtime with its own NVN-to-Vulkan renderer. No game, firmware or keys included; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Tomodachi+Life+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "rustcityrs/rs-lazarus": {
   "repo": "RustCityRS/rs-lazarus",
@@ -201197,8 +201371,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Spikeout: Final Edition Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Spikeout",
+  "summary": "Spikeout: Final Edition (SEGA, arcade, Model 3, 1999) as a native PC game for Windows, Linux and macOS: the game's PowerPC program translated to native code, the 3D on the GPU at up to 6x arcade resolution, widescreen up to 21:9 and four-player internet co-op as four linked cabinets did. Bring your own ROM set.",
+  "buy": "https://www.amazon.com/s?k=Spikeout+arcade+SEGA&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "tatankat/gtetrinet": {
   "repo": "tatankat/gtetrinet",
@@ -201819,8 +202012,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "RTCWQuest",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Return to Castle Wolfenstein",
+  "summary": "RTCWQuest is a standalone Android VR port of the Return to Castle Wolfenstein single-player campaign, now OpenXR-based with an arm64-only build. It contains the engine, Android wrapper, VR integration and the project's VR assets, but not the full commercial game data.",
+  "buy": "https://www.amazon.com/s?k=Return+to+Castle+Wolfenstein+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "team-eternity/calico-doom": {
   "repo": "team-eternity/calico-doom",
@@ -207010,8 +207218,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Chronicle Two (Dark Cloud 2)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Dark Chronicle (Dark Cloud 2)",
+  "summary": "Chronicle Two is a work-in-progress decompilation of Dark Chronicle / Dark Cloud 2 (PlayStation 2) and a native port built from it for Windows and Linux, plus a Nintendo Switch homebrew port. It ships only its own fonts, glyphs and icons plus converted sound metadata; your own disc is required.",
+  "buy": "https://www.amazon.com/s?k=Dark+Cloud+2+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "themperror/dungeon-keeper-remake": {
   "repo": "Themperror/Dungeon-Keeper-Remake",
@@ -227787,8 +228013,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "IzunaRecomp (Ninja Gaiden II)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Ninja Gaiden II",
+  "summary": "IzunaRecomp statically recompiles Ninja Gaiden II (Xbox 360) for Windows, Linux (Steam Deck included), Android and a jailbroken PS5, with a 60 fps target and steady frame pacing from v0.2.2.1 on Windows/Linux. Ships no game data; bring your own disc/default.xex.",
+  "buy": "https://www.amazon.com/s?k=Ninja+Gaiden+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android",
+   "PlayStation 5 (jailbroken)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "yairm210/unciv": {
   "repo": "yairm210/Unciv",
