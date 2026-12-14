@@ -662,7 +662,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:34:16Z",
+  "pushedAt": "2026-12-14T11:36:17Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -1868,7 +1868,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:59:43Z",
+  "pushedAt": "2026-12-14T11:38:48Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -2587,7 +2587,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T07:39:38Z",
+  "pushedAt": "2026-12-14T11:36:05Z",
   "license": null,
   "release": null,
   "sources": [
@@ -22972,7 +22972,7 @@
   "stars": 31,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:26:12Z",
+  "pushedAt": "2026-12-14T11:33:55Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -28448,7 +28448,6 @@
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
    "native-ports",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-12-03",
@@ -29241,7 +29240,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:25:38Z",
+  "pushedAt": "2026-12-14T11:36:51Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.3",
@@ -36836,7 +36835,7 @@
   "stars": 120,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T05:24:59Z",
+  "pushedAt": "2026-12-14T11:36:08Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "Apolyton-Edition-2025-01-20",
@@ -42560,7 +42559,7 @@
   "repo": "CurtisSlone/GT2-PC-Port-Mod-Kit",
   "url": "https://github.com/CurtisSlone/GT2-PC-Port-Mod-Kit",
   "description": "Race car game stuff",
-  "stars": 81,
+  "stars": 82,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-19T05:36:56Z",
@@ -46748,7 +46747,7 @@
   "stars": 81,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:54Z",
+  "pushedAt": "2026-12-14T11:35:30Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -62809,11 +62808,11 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:38:42Z",
+  "pushedAt": "2026-12-14T11:36:14Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v2026.12.11.0",
-   "date": "2026-12-11T20:00:36Z"
+   "tag": "v2026.12.14.0",
+   "date": "2026-12-14T11:36:17Z"
   },
   "sources": [
    "gamingnews5-decomps",
@@ -62831,7 +62830,7 @@
   "stars": 35,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:38:46Z",
+  "pushedAt": "2026-12-14T11:36:18Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2026.12.11.0",
@@ -64425,7 +64424,7 @@
   "stars": 46,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:32:10Z",
+  "pushedAt": "2026-12-14T11:36:09Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "20261121",
@@ -75938,7 +75937,7 @@
   "repo": "godotengine/godot",
   "url": "https://github.com/godotengine/godot",
   "description": "Godot Engine – Multi-platform 2D and 3D game engine",
-  "stars": 122110,
+  "stars": 122111,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T16:42:32Z",
@@ -84066,10 +84065,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12249,
+  "stars": 12250,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:32:53Z",
+  "pushedAt": "2026-12-14T11:38:10Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -85074,7 +85073,7 @@
   "stars": 176,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:31:21Z",
+  "pushedAt": "2026-12-14T11:36:37Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "4.3.0-56",
@@ -98312,7 +98311,7 @@
   "stars": 693,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T07:10:44Z",
+  "pushedAt": "2026-12-14T11:34:07Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.2",
@@ -105468,7 +105467,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:31:18Z",
+  "pushedAt": "2026-12-14T11:35:50Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -106750,11 +106749,11 @@
   "stars": 146,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:20:22Z",
+  "pushedAt": "2026-12-14T11:35:16Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v1.0.15",
-   "date": "2026-12-03T10:48:58Z"
+   "tag": "v1.0.16",
+   "date": "2026-12-14T11:35:16Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -110919,10 +110918,10 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16850,
+  "stars": 16851,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:27:14Z",
+  "pushedAt": "2026-12-14T11:35:35Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -113057,7 +113056,7 @@
   "stars": 2371,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:13:19Z",
+  "pushedAt": "2026-12-14T11:35:17Z",
   "license": "MIT",
   "release": {
    "tag": "v0.45.8",
@@ -115338,7 +115337,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 10144,
+  "stars": 10145,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T16:22:09Z",
@@ -118791,7 +118790,7 @@
   "repo": "Mabec-games/Gran-Turismo-6-PC",
   "url": "https://github.com/Mabec-games/Gran-Turismo-6-PC",
   "description": "Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more.",
-  "stars": 304,
+  "stars": 305,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T17:24:14Z",
@@ -120443,7 +120442,7 @@
   "repo": "mamcjr/TOTKDroid",
   "url": "https://github.com/mamcjr/TOTKDroid",
   "description": "TOTKDroid (formerly TOTKRecompAndroid): The Legend of Zelda: Tears of the Kingdom (Switch 1.4.3) running natively on Android - no game files included",
-  "stars": 439,
+  "stars": 440,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T10:49:10Z",
@@ -135280,7 +135279,7 @@
   "stars": 83,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:27:40Z",
+  "pushedAt": "2026-12-14T11:37:18Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -148582,7 +148581,7 @@
   "stars": 2985,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:31:28Z",
+  "pushedAt": "2026-12-14T11:37:25Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.37.5",
@@ -148847,7 +148846,7 @@
   "stars": 55,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:25:00Z",
+  "pushedAt": "2026-12-14T11:38:04Z",
   "license": "MIT",
   "release": {
    "tag": "v0.8.2",
@@ -149456,7 +149455,7 @@
   "stars": 296,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:30:30Z",
+  "pushedAt": "2026-12-14T11:35:32Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher-v1.2.0",
@@ -155061,7 +155060,7 @@
   "repo": "PCSX2/pcsx2",
   "url": "https://github.com/PCSX2/pcsx2",
   "description": "PCSX2 - The Playstation 2 Emulator",
-  "stars": 16268,
+  "stars": 16269,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T04:19:53Z",
@@ -170420,7 +170419,7 @@
   "repo": "Revivedx/SavageWindRecomp",
   "url": "https://github.com/Revivedx/SavageWindRecomp",
   "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
-  "stars": 5941,
+  "stars": 5942,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T02:35:26Z",
@@ -178091,7 +178090,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:34:51Z",
+  "pushedAt": "2026-12-14T11:38:10Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -179873,7 +179872,7 @@
   "stars": 2931,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:50:06Z",
+  "pushedAt": "2026-12-14T11:35:00Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2026.4.0",
@@ -180704,11 +180703,11 @@
   "stars": 17690,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:54:58Z",
+  "pushedAt": "2026-12-14T11:38:14Z",
   "license": "MIT",
   "release": {
-   "tag": "gui-v1.0.202612140953",
-   "date": "2026-12-14T09:54:56Z"
+   "tag": "gui-v1.0.202612141136",
+   "date": "2026-12-14T11:38:12Z"
   },
   "sources": [
    "awesome-switch-recomp",
@@ -193401,7 +193400,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:26:55Z",
+  "pushedAt": "2026-12-14T11:37:36Z",
   "license": null,
   "release": null,
   "sources": [
@@ -194775,6 +194774,26 @@
   "approved": false,
   "gone": false
  },
+ "starboard-nx/sm3dl-switch": {
+  "repo": "starboard-nx/sm3dl-switch",
+  "url": "https://github.com/starboard-nx/sm3dl-switch",
+  "description": "Unofficial native Nintendo Switch port of Super Mario 3D Land",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T11:36:28Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "v0.1.0",
+   "date": "2026-12-14T11:36:28Z"
+  },
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
  "starboard-nx/starboard-ctr": {
   "repo": "starboard-nx/starboard-ctr",
   "url": "https://github.com/starboard-nx/starboard-ctr",
@@ -195132,7 +195151,7 @@
   "stars": 11152,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:27:45Z",
+  "pushedAt": "2026-12-14T11:37:42Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "latest",
@@ -201637,7 +201656,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:27:39Z",
+  "pushedAt": "2026-12-14T11:37:23Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -209770,7 +209789,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T20:13:29Z",
+  "pushedAt": "2026-12-14T11:38:02Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -213485,7 +213504,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:02:26Z",
+  "pushedAt": "2026-12-14T11:37:02Z",
   "license": null,
   "release": null,
   "sources": [
@@ -218248,7 +218267,7 @@
   "repo": "voidsx-dev/p3p-android",
   "url": "https://github.com/voidsx-dev/p3p-android",
   "description": "Persona 3 Portable for Android: an unofficial Android port for ARM64 devices. Game files are not included.",
-  "stars": 32,
+  "stars": 33,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-11-28T10:28:42Z",
@@ -224443,11 +224462,11 @@
   "stars": 210,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:03:13Z",
+  "pushedAt": "2026-12-14T11:37:13Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.1.46",
-   "date": "2026-12-03T04:42:07Z"
+   "tag": "v0.1.47",
+   "date": "2026-12-14T11:35:36Z"
   },
   "sources": [
    "awesome-decomp-games",
