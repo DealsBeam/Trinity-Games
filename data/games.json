@@ -2505,8 +2505,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WipEout Omega Collection PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "WipEout Omega Collection",
+  "summary": "WipEout Omega Collection (PS4) as a native PC port for Windows and Linux: the game's own x86-64 code runs on the CPU under a PS4 runtime with the shadPS4 Vulkan core. Playable, in active development; no game files included.",
+  "buy": "https://www.amazon.com/s?k=WipEout+Omega+Collection+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "abdicobos/divaextendrecomp": {
   "repo": "abdiCobos/DivaExtendRecomp",
@@ -3987,8 +4003,23 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resident Evil 4 Decompilation (GameCube)",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Resident Evil 4",
+  "summary": "A complete, byte-identical decompilation of the Resident Evil 4 GameCube debug build (G4BE08) to C/C++ — about 570,000 lines with no assembly files. Building reproduces the original main.dol and all 114 REL overlays exactly.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+4+GameCube&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "adrbn/bo2-mac": {
   "repo": "adrbn/bo2-mac",
@@ -9459,8 +9490,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenJazz",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Jazz Jackrabbit",
+  "summary": "OpenJazz is a free, open-source reimplementation of the classic Jazz Jackrabbit games, compilable on Windows, macOS and GNU/Linux (plus homebrew ports). To play, you need the files from one of the original games.",
+  "buy": "https://www.amazon.com/s?k=Jazz+Jackrabbit+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "aliveoutside/infamous-second-son-linux": {
   "repo": "aliveoutside/infamous-second-son-linux",
@@ -23609,8 +23657,27 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NocturneRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Castlevania: Symphony of the Night",
+  "summary": "NocturneRecomp statically recompiles Castlevania: Symphony of the Night (Xbox Live Arcade) for Windows, Linux, macOS and Android: the Xbox 360 default.xex is converted to native code at build time. It ships no copyrighted code, data or assets; you provide your dump.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Symphony+of+the+Night+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "birchwoodgod/halo-ce-vita": {
   "repo": "ChupathingyCE/halo-ce-vita",
@@ -39768,8 +39835,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenRealm",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Warcraft III",
+  "summary": "OpenRealm is an open-source engine and compatibility project for Blizzard-era game data, with Warcraft III as its primary playable target on Windows, Linux, macOS and iPad. It loads and renders original assets directly from MPQ files; no retail assets are shipped.",
+  "buy": "https://www.amazon.com/s?k=Warcraft+III+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "iOS",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "corpsofengineers/ffed3d": {
   "repo": "corpsofengineers/ffed3d",
@@ -41892,8 +41978,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CTR Native",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Crash Team Racing",
+  "summary": "CTR Native is a native PC port of Crash Team Racing (PS1, 1999) built on the CTR decompilation, targeting Windows and Linux with SDL3 as a single static executable. Normal play requires your own NTSC-U disc file (ctr-u.bin).",
+  "buy": "https://www.amazon.com/s?k=Crash+Team+Racing+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "ctrh-org/cuttherope-dx": {
   "repo": "ctrh-org/cuttherope-dx",
@@ -46673,8 +46776,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Diddy Kong Racing Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Diddy Kong Racing",
+  "summary": "A complete (100%) decompilation of Diddy Kong Racing for the Nintendo 64, matching the original ROM (US 1.0 default). You need an original ROM copy to extract the game's assets for building.",
+  "buy": "https://www.amazon.com/s?k=Diddy+Kong+Racing+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "davidsm64/quad64": {
   "repo": "DavidSM64/Quad64",
@@ -59943,8 +60062,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTIE",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars: TIE Fighter",
+  "summary": "OpenTIE is an open-source reimplementation of Star Wars: TIE Fighter for Windows, macOS and Linux, running the original game data natively. It supports the 1995 Collector's CD-ROM and the 1998 Windows release, and includes no original content.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+TIE+Fighter+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "elyosh/openxvt": {
   "repo": "elyosh/OpenXvT",
@@ -75000,8 +75136,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PrimeRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Metroid Prime Remastered",
+  "summary": "PrimeRecomp statically recompiles Metroid Prime Remastered (Nintendo Switch 1.0.0) for native Windows, macOS, Linux and Steam Deck. No game files are included; it requires your own Switch dump.",
+  "buy": "https://www.amazon.com/s?k=Metroid+Prime+Remastered+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.0.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "gminustwo/red_two": {
   "repo": "gminustwo/red_two",
@@ -96174,8 +96330,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GoldenEye 007 PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "GoldenEye 007",
+  "summary": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS, built from the open decompilation with widescreen, mouse/keyboard or controller and split-screen. Not an emulator; no ROM or game assets are included.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jkoehler11/stargate-alliance-decomp": {
   "repo": "jkoehler11/stargate-alliance-decomp",
@@ -111995,8 +112170,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Killzone Shadow Fall PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Killzone Shadow Fall",
+  "summary": "Killzone Shadow Fall for PC: a native Windows Vulkan port running the PS4 code directly, with the whole campaign playable. It requires your own dumped CUSA00190 v01.81 copy; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Killzone+Shadow+Fall+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA00190 v01.81",
+  "verifiedAt": "2026-12-14"
  },
  "lethal-guitar/biomenacedecomp": {
   "repo": "lethal-guitar/BioMenaceDecomp",
@@ -113934,8 +114127,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DownpourRecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Silent Hill: Downpour",
+  "summary": "DownpourRecomp plays Silent Hill: Downpour natively on Windows via static recompilation of the Xbox 360 binary — 1080p at 60 FPS with keyboard and mouse, no emulator. Current v1.1.8 hotfix; tested on USA and Europe dumps from your own ISO/disc.",
+  "buy": "https://www.amazon.com/s?k=Silent+Hill+Downpour+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "littlebitua/dprecomp": {
   "repo": "LittleBitUA/DPRecomp",
@@ -115101,8 +115310,26 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NVForever",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Fallout: New Vegas",
+  "summary": "NVForever is an open-source, clean-room reimplementation of the Fallout: New Vegas engine in Rust, in the spirit of OpenMW. It runs on the data files of your own installed copy and ships no Bethesda content or code.",
+  "buy": "https://www.amazon.com/s?k=Fallout+New+Vegas+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "loptrgit/rayman2-dc-port": {
   "repo": "LoptrGit/rayman2-dc-port",
@@ -119543,8 +119770,25 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "TOTKDroid",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "The Legend of Zelda: Tears of the Kingdom",
+  "summary": "TOTKDroid runs Tears of the Kingdom (Nintendo Switch 1.4.3) natively on Android: the game's ARM64 code runs directly on the phone CPU with NVN graphics translated to Vulkan, built on the LAS Recomp engine. Beta, playable through the Great Sky Island; no game files included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Tears+of+the+Kingdom+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.4.3",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "mamesj/fulldex": {
   "repo": "mamesj/fulldex",
@@ -122794,8 +123038,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GT3 Revisited",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Gran Turismo 3: A-Spec",
+  "summary": "GT3 Revisited is an open-source reimplementation of the Gran Turismo 3 A-Spec engine for Windows, macOS, Linux, Android and iOS. Cars, courses, menus and music load from your own disc image at runtime; nothing from the game is included.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+3+A-Spec+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "matt-pulsipher/gt4-revisited": {
   "repo": "matt-pulsipher/GT4-revisited",
@@ -122840,8 +123104,27 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Crash Bandicoot Native Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Crash Bandicoot",
+  "summary": "CrashBandicoot-Launcher statically recompiles the original PlayStation Crash Bandicoot code natively for Windows, Linux and Android — despite the repository name, it is the native port itself, not a launcher for other ports. No original game payloads are included.",
+  "buy": "https://www.amazon.com/s?k=Crash+Bandicoot+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "mattgodbolt/onslaught": {
   "repo": "mattgodbolt/onslaught",
@@ -134388,8 +134671,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Project Midas (GoldenEye 007 PC Port)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "GoldenEye 007",
+  "summary": "Project Midas is a work-in-progress PC port of GoldenEye 007 built from the N64 decompilation, for Windows and Linux with widescreen, mouse look and modern controllers. It reads game data from your own US cartridge image.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "museum-of-art-and-digital-entertainment/habitat": {
   "repo": "Museum-of-Art-and-Digital-Entertainment/habitat",
@@ -135154,8 +135454,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "LARecomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Midnight Club: Los Angeles",
+  "summary": "LARecomp statically recompiles Midnight Club: Los Angeles (Complete Edition, Xbox 360) for native Windows and Linux on the ReXGlue SDK, translating the default.xex PowerPC code to C++. Nothing from your disc is included; bring your own.",
+  "buy": "https://www.amazon.com/s?k=Midnight+Club+Los+Angeles+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "n-delic/decompdecomp": {
   "repo": "n-delic/decompdecomp",
@@ -164952,8 +165270,25 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Most Wanted Android Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Need for Speed: Most Wanted (2005)",
+  "summary": "An unofficial native Android recompilation of Need for Speed: Most Wanted (Xbox Black Edition): the x86 code is statically recompiled to C++ and built for arm64 with a Vulkan renderer and touch controls. No game assets are included; your own disc/XBE is required.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Most+Wanted+Xbox&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "ranggacasper/shaolinmonks-android": {
   "repo": "RanggaCasper/ShaolinMonks-Android",
@@ -165457,8 +165792,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Last of Us Remastered PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "The Last of Us Remastered",
+  "summary": "The Last of Us Remastered (PS4, CUSA00552) running natively on Windows: the game's own x86-64 code runs on a custom runtime with PS4 system libraries reimplemented and a shadPS4-based Vulkan renderer. No game files are included; you need your own copy.",
+  "buy": "https://www.amazon.com/s?k=The+Last+of+Us+Remastered+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA00552",
+  "verifiedAt": "2026-12-14"
  },
  "ray-m-w/bikini-bottom-rust": {
   "repo": "Ray-m-w/Bikini-Bottom-Rust",
@@ -177346,8 +177698,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Order: 1886 Native Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "The Order: 1886",
+  "summary": "A native Windows port of The Order: 1886 running the PS4 x86-64 code under a custom runtime with a shadPS4-derived Vulkan core, adapted from the gow3_pc template. The prologue is verified playable; no game files are shipped.",
+  "buy": "https://www.amazon.com/s?k=The+Order+1886+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "saxxonpike/roton": {
   "repo": "SaxxonPike/roton",
@@ -185224,8 +185591,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-09",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "nv-rs",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Fallout: New Vegas",
+  "summary": "nv-rs rebuilds Fallout: New Vegas in Rust from the original game's code, for Windows, Linux and macOS. It runs from your own copy of the game and contains no game files.",
+  "buy": "https://www.amazon.com/s?k=Fallout+New+Vegas+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "finished",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.4.0.525",
+  "verifiedAt": "2026-12-14"
  },
  "slaveofido/blastcorps": {
   "repo": "SlaveOfIDO/blastcorps",
@@ -188069,8 +188454,28 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Star Fox 64: Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Star Fox 64",
+  "summary": "Starfox 64: Recompiled statically recompiles Star Fox 64 with N64: Recompiled and the RT64 renderer into a native port for Windows, Linux and macOS, with mod support. It was developed alongside HarbourMasters' Starship as an independent sibling port; own ROM required.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "US 1.1 (Rev A)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "sonicfreak1337/sarecomp": {
   "repo": "sonicfreak1337/SARecomp",
@@ -193298,8 +193703,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dune II: The Maker",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Dune II",
+  "summary": "Dune II: The Maker is a standalone SDL3 remake of Dune II for Windows, Linux and macOS with higher resolutions, zooming, multiselect and skirmish play. It ships its own remake data and fonts, with no original game payloads.",
+  "buy": "https://www.amazon.com/s?k=Dune+II+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "stefankubsch/snes_shadowrun": {
   "repo": "StefanKubsch/SNES_Shadowrun",
@@ -197170,8 +197592,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NFSU2Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed: Underground 2",
+  "summary": "NFSU2Recomp plays Need for Speed: Underground 2 (2004) natively on Apple Silicon Macs (M1+): the Windows x86 executable is lifted to ARM64 C ahead of time with Direct3D 9 translated to Metal — no Wine or emulator. Bring your own copy; no game assets included.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Underground+2+PC&tag=indkin-20",
+  "hosts": [
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "tallgaming/sloppy_shadowrun_segacd_decomp": {
   "repo": "TallGaming/Sloppy_Shadowrun_SegaCD_Decomp",
@@ -205863,8 +206300,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CPS-2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Street Fighter Alpha 2",
+  "summary": "CPS-2 Recomp statically recompiles 50+ Capcom CPS-1/CPS-2 arcade games — including Street Fighter Alpha 2, Super Puzzle Fighter II Turbo and Vampire Savior — ahead of time into native ports for Windows, Linux, Steam Deck, macOS and Android. Own ROM sets required; no game files included.",
+  "buy": "https://www.amazon.com/s?k=Street+Fighter+Alpha+2+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "tmcleroy/fighters-megamix-recomp": {
   "repo": "tmcleroy/fighters-megamix-recomp",
@@ -216048,8 +216504,28 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MK8 Online",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Mario Kart 8 Deluxe",
+  "summary": "MK8-online is an experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64, with a native Vulkan runtime and online play. Bring your own game files and keys; no ROMs, assets or keys are included.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+8+Deluxe+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "gameVersion": "4.0.1",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "voerasdotcom/swsh-recomp": {
   "repo": "voerasdotcom/swsh-recomp",
@@ -224925,8 +225401,27 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Simpsons Game Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "The Simpsons Game",
+  "summary": "A work-in-progress static recompilation of The Simpsons Game (Xbox 360, 2007) using ReXGlue for Linux, Steam Deck and Windows, with an Android ARM64 preview. The PowerPC executable is translated ahead of time; no game content is included.",
+  "buy": "https://www.amazon.com/s?k=The+Simpsons+Game+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "yggdraszii/dqmj2-decomp": {
   "repo": "YggdrasziI/dqmj2-decomp",
