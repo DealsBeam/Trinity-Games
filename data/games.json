@@ -1836,7 +1836,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:16:23Z",
+  "pushedAt": "2026-12-14T01:41:02Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -2538,7 +2538,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:35:39Z",
+  "pushedAt": "2026-12-14T01:41:15Z",
   "license": null,
   "release": null,
   "sources": [
@@ -5149,11 +5149,11 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:39:16Z",
+  "pushedAt": "2026-12-14T01:42:04Z",
   "license": "MIT",
   "release": {
-   "tag": "v1.9.10",
-   "date": "2026-12-13T23:25:28Z"
+   "tag": "v1.9.11",
+   "date": "2026-12-14T01:41:52Z"
   },
   "sources": [
    "topic:decompilation"
@@ -10287,7 +10287,6 @@
    "date": "2026-12-05T18:42:27Z"
   },
   "sources": [
-   "topic:decompilation",
    "topic:pc-port"
   ],
   "firstSeen": "2026-12-13",
@@ -20322,11 +20321,11 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:38:03Z",
+  "pushedAt": "2026-12-14T01:38:13Z",
   "license": "MIT",
   "release": {
-   "tag": "v2.3.2",
-   "date": "2026-12-10T16:20:53Z"
+   "tag": "v2.4.0",
+   "date": "2026-12-14T01:38:13Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -24653,7 +24652,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:23:55Z",
+  "pushedAt": "2026-12-14T01:40:24Z",
   "license": "MIT",
   "release": {
    "tag": "v0.845",
@@ -42803,7 +42802,6 @@
   "license": "NOASSERTION",
   "release": null,
   "sources": [
-   "topic:decompilation",
    "topic:n64recomp"
   ],
   "firstSeen": "2026-12-13",
@@ -60980,7 +60978,7 @@
   "stars": 132,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T01:30:30Z",
+  "pushedAt": "2026-12-14T01:42:59Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "0.2.1-android-bionic",
@@ -61897,7 +61895,7 @@
   "repo": "ethannicholas/prime-recomp",
   "url": "https://github.com/ethannicholas/prime-recomp",
   "description": "A recompilation of Metroid Prime.",
-  "stars": 20,
+  "stars": 19,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-22T13:58:41Z",
@@ -65845,7 +65843,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:36:37Z",
+  "pushedAt": "2026-12-14T01:42:19Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1.0",
@@ -77671,7 +77669,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:14:15Z",
+  "pushedAt": "2026-12-14T01:42:49Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -82901,7 +82899,7 @@
   "stars": 12194,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:37:41Z",
+  "pushedAt": "2026-12-14T01:42:06Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -85694,7 +85692,6 @@
    "gamingnews5-decomps",
    "topic:pc-port",
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
@@ -91120,7 +91117,7 @@
   "stars": 29,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:29:34Z",
+  "pushedAt": "2026-12-14T01:39:31Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.0-dev.77-setup-display",
@@ -97447,7 +97444,7 @@
   "stars": 77,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:32:16Z",
+  "pushedAt": "2026-12-14T01:41:29Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "alpha-v0.22",
@@ -100178,6 +100175,57 @@
   "approved": false,
   "gone": false
  },
+ "juniorllontopdiaz11-dotcom/mitch1": {
+  "repo": "juniorllontopdiaz11-dotcom/Mitch1",
+  "url": "https://github.com/juniorllontopdiaz11-dotcom/Mitch1",
+  "description": "Switch games on Android, natively: recompiled or run straight on ARM64. The open map (NVN to Vulkan, Horizon HLE, real fps numbers). No game files.",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T01:39:08Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
+ "juniorllontopdiaz11-dotcom/pandn2": {
+  "repo": "juniorllontopdiaz11-dotcom/PANDn2",
+  "url": "https://github.com/juniorllontopdiaz11-dotcom/PANDn2",
+  "description": "PS2 games running natively on Android: the open playbook for static recompilation (EE/VU/IOP/GS), cited line by line. No game files.",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T01:29:36Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
+ "juniorllontopdiaz11-dotcom/pandn3": {
+  "repo": "juniorllontopdiaz11-dotcom/PANDn3",
+  "url": "https://github.com/juniorllontopdiaz11-dotcom/PANDn3",
+  "description": "Open notes: reusable logic for porting PS3 games to Android ARM64 via static recompilation (no game files)",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T01:28:58Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "topic:static-recompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
  "junkx420/recomphub": {
   "repo": "junkx420/RecompHub",
   "url": "https://github.com/junkx420/RecompHub",
@@ -101903,7 +101951,7 @@
   "stars": 34,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:18:08Z",
+  "pushedAt": "2026-12-14T01:38:53Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -104083,7 +104131,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:19:39Z",
+  "pushedAt": "2026-12-14T01:40:08Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -105637,7 +105685,7 @@
   "stars": 184,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:21:33Z",
+  "pushedAt": "2026-12-14T01:40:56Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -108259,7 +108307,6 @@
   "release": null,
   "sources": [
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
@@ -108488,7 +108535,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:28:08Z",
+  "pushedAt": "2026-12-14T01:40:59Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -113753,7 +113800,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 10051,
+  "stars": 10052,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T16:22:09Z",
@@ -114504,7 +114551,7 @@
   "stars": 104,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:22:22Z",
+  "pushedAt": "2026-12-14T01:38:23Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.60",
@@ -121949,7 +121996,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T21:08:39Z",
+  "pushedAt": "2026-12-14T01:41:22Z",
   "license": "GPL-2.0",
   "release": null,
   "sources": [
@@ -134758,7 +134805,8 @@
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
    "gamingnews5-decomps",
-   "openportsgames"
+   "openportsgames",
+   "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -134775,6 +134823,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
+   "topic:decompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -134844,6 +134893,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
+   "topic:decompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -135218,11 +135268,11 @@
   "stars": 39,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:07:44Z",
+  "pushedAt": "2026-12-14T01:41:39Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.2.89",
-   "date": "2026-12-13T18:59:08Z"
+   "tag": "v0.2.90",
+   "date": "2026-12-14T01:41:39Z"
   },
   "sources": [
    "gamingnews5-decomps",
@@ -140135,7 +140185,7 @@
   "stars": 1158,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:29:51Z",
+  "pushedAt": "2026-12-14T01:42:04Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1020",
@@ -140189,7 +140239,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:38:28Z",
+  "pushedAt": "2026-12-14T01:40:04Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -140210,7 +140260,6 @@
   "license": "CC0-1.0",
   "release": null,
   "sources": [
-   "topic:decompilation",
    "unbaked"
   ],
   "firstSeen": "2026-12-06",
@@ -142845,7 +142894,7 @@
   "stars": 308,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:39:28Z",
+  "pushedAt": "2026-12-14T01:40:11Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "12.4.0",
@@ -152958,7 +153007,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:16:05Z",
+  "pushedAt": "2026-12-14T01:42:06Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -155739,7 +155788,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:25:56Z",
+  "pushedAt": "2026-12-14T01:41:44Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -158073,7 +158122,7 @@
   "repo": "pret/pokecrystal",
   "url": "https://github.com/pret/pokecrystal",
   "description": "Disassembly of Pokémon Crystal",
-  "stars": 2574,
+  "stars": 2575,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-26T19:01:05Z",
@@ -161003,7 +161052,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:26:08Z",
+  "pushedAt": "2026-12-14T01:41:51Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.25.1",
@@ -161114,7 +161163,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:36:45Z",
+  "pushedAt": "2026-12-14T01:41:54Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.5",
@@ -163052,8 +163101,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:decompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -163984,10 +164032,10 @@
   "repo": "Rangi42/polishedcrystal",
   "url": "https://github.com/Rangi42/polishedcrystal",
   "description": "An upgrade to Pokémon Crystal. Brings features and content up to date, and adds some original content.",
-  "stars": 1709,
+  "stars": 1710,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T15:12:32Z",
+  "pushedAt": "2026-12-14T01:39:26Z",
   "license": null,
   "release": {
    "tag": "v3.2.3",
@@ -175429,7 +175477,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:38:32Z",
+  "pushedAt": "2026-12-14T01:41:48Z",
   "license": "MIT",
   "release": {
    "tag": "v0.10.0",
@@ -177934,11 +177982,11 @@
   "stars": 17671,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:37:24Z",
+  "pushedAt": "2026-12-14T01:41:29Z",
   "license": "MIT",
   "release": {
-   "tag": "gui-v1.0.202612140132",
-   "date": "2026-12-14T01:33:06Z"
+   "tag": "gui-v1.0.202612140139",
+   "date": "2026-12-14T01:41:28Z"
   },
   "sources": [
    "awesome-switch-recomp",
@@ -181099,7 +181147,7 @@
   "repo": "SickSartori/abyssport",
   "url": "https://github.com/SickSartori/abyssport",
   "description": "Uncharted: Golden Abyss PC port. Unofficial native Windows port of the PS Vita game, recompiled from your own copy: no game files included.",
-  "stars": 49,
+  "stars": 48,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T15:21:44Z",
@@ -196862,7 +196910,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:37:25Z",
+  "pushedAt": "2026-12-14T01:42:48Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -204408,7 +204456,7 @@
   "stars": 355,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:35:30Z",
+  "pushedAt": "2026-12-14T01:38:51Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2.6.0",
@@ -204545,7 +204593,9 @@
    "date": "2026-10-13T17:42:27Z"
   },
   "sources": [
-   "topic:decompilation"
+   "topic:decompilation",
+   "topic:recompilation",
+   "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-29",
   "approved": false,
@@ -205075,7 +205125,6 @@
    "native-ports",
    "topic:decompilation",
    "topic:pc-port",
-   "topic:recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -208873,7 +208922,7 @@
   "repo": "Tzeentchnet/KillzoneLiberation-Recomp",
   "url": "https://github.com/Tzeentchnet/KillzoneLiberation-Recomp",
   "description": "Static recompilation of Killzone: Liberation (PSP) for native Windows and Apple Silicon macOS using D3D12 or Vulkan/MoltenVK. Bring your own ISO.",
-  "stars": 28,
+  "stars": 29,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-23T04:51:34Z",
@@ -210167,7 +210216,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:35:19Z",
+  "pushedAt": "2026-12-14T01:39:23Z",
   "license": null,
   "release": null,
   "sources": [
@@ -216732,7 +216781,6 @@
   "release": null,
   "sources": [
    "topic:pc-port",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-29",
@@ -224202,7 +224250,7 @@
   "repo": "Youda008/DoomRunner",
   "url": "https://github.com/Youda008/DoomRunner",
   "description": "Preset-oriented graphical launcher of various ported Doom engines (an alternative to ZDL)",
-  "stars": 430,
+  "stars": 431,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-06-11T19:20:58Z",
@@ -224304,7 +224352,7 @@
   "repo": "yozander2009-stack/Metroid-Dread-Recomp",
   "url": "https://github.com/yozander2009-stack/Metroid-Dread-Recomp",
   "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
-  "stars": 533,
+  "stars": 534,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T16:23:25Z",
