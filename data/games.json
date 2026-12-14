@@ -320,8 +320,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Splatterhouse Recompiled (Xbox 360)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Splatterhouse",
+  "summary": "Splatterhouse (2010) as a native Xbox 360 → PC port by static recompilation with the ReXGlue SDK: the game code is translated to native C++ and compiled for your PC (not an emulator), playable end-to-end at 60 FPS. It does not contain any game code or assets; you need your own copy (disc/ISO).",
+  "buy": "https://www.amazon.com/s?k=Splatterhouse+Xbox+360+2010&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "0danny/re47": {
   "repo": "0danny/re47",
@@ -12598,8 +12614,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Silent Hill 2 (sh23ds)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Silent Hill 2",
+  "summary": "sh23ds is a native homebrew port of Silent Hill 2 PC Director's Cut (with Enhanced Edition fixes) for the New 3DS and original 3DS, running on your own copy of the game. Tree data files are RE label TSVs, not game assets.",
+  "buy": "https://www.amazon.com/s?k=Silent+Hill+2+PC&tag=indkin-20",
+  "hosts": [
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "anmolverma5/urban-reign-wasm": {
   "repo": "anmolverma5/urban-reign-wasm",
@@ -16607,8 +16639,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Antares (Ares Remake)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Macintosh",
+  "original": "Ares",
+  "summary": "Antares is a source port of the freeware tactical space combat game Ares with its own bundled scenario definitions, for Linux, macOS and Windows. No extracted proprietary assets are shipped.",
+  "buy": "https://www.amazon.com/s?k=Ares+Ambrosia+Mac+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "areshkew/purble-place-decomp": {
   "repo": "Areshkew/purble-place-decomp",
@@ -70195,8 +70244,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pokémon Black 2 / White 2 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "Pokémon Black 2 and White 2",
+  "summary": "A work-in-progress matching decompilation of Pokémon Black 2 and White 2: both USA/Europe ROMs rebuild byte-for-byte from the same source tree. No ROM is included; you must already have the ROMs. Progress is tracked per code, functions and files.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Black+2+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "fuerchter/rayman-ps1-decomp": {
   "repo": "fuerchter/rayman-ps1-decomp",
@@ -73058,8 +73123,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shadow of the Colossus PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Shadow of the Colossus",
+  "summary": "Shadow of the Colossus PC is an independent native port of the North American SCUS-97472 and European PAL SCES-53326 PS2 editions for Windows, Linux and Android, built on Celosia/PS2Recomp with a local recompiler and launcher. Requires your own ISO; no game data in tree. Validated so far: 4 of 16 colossi.",
+  "buy": "https://www.amazon.com/s?k=Shadow+of+the+Colossus+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SCUS-97472 / SCES-53326",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "gennariarmando/havoc2": {
   "repo": "gennariarmando/havoc2",
@@ -89781,8 +89865,22 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenBarnyard Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Barnyard",
+  "summary": "OpenBarnyard is a decompilation of Barnyard the video game (Windows) and the proprietary TOSHI 2.0 engine by Blue Tongue Entertainment, with progress tracked upstream. The tree is source code plus Android launcher icons.",
+  "buy": "https://www.amazon.com/s?k=Barnyard+PC+game+2006&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "infinitec0re/openblob2": {
   "repo": "InfiniteC0re/OpenBlob2",
@@ -95955,8 +96053,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Vagrant Story Native Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Vagrant Story",
+  "summary": "Vagrant Story Native is a Windows x64 native source port of Vagrant Story (PS1, SLUS-01040) in modern C++: it does not emulate the PlayStation, and the game's logic lives in C++ systems under Native/. You must supply your own copy; distinct from Rood Reverse, though combat remains incomplete.",
+  "buy": "https://www.amazon.com/s?k=Vagrant+Story+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "jessetbh/akilauncher": {
   "repo": "jessetbh/AkiLauncher",
@@ -107469,8 +107583,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ultima 7 Decompilation",
+  "type": "decomp",
+  "platform": "MS-DOS",
+  "original": "Ultima VII: The Black Gate",
+  "summary": "An AI-assisted decompilation of Ultima VII (The Black Gate and Serpent Isle) tested to byte-exact results with Borland C++ 2.0, the original compiler, with original names where available (most inferred). The `ultima7-portable` drop-in replacement binaries run on Windows, Linux and macOS.",
+  "buy": "https://www.amazon.com/s?k=Ultima+VII+The+Black+Gate+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "kittibyte/undertaledecomp": {
   "repo": "kittibyte/UndertaleDecomp",
@@ -114359,8 +114489,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Road Rash 64 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Road Rash 64",
+  "summary": "An unofficial PC recompilation of Road Rash 64 with 60 FPS presentation, MAX LOD, widescreen, custom music and experimental multiplayer, for Windows and experimental native Linux. Bring your own Road Rash 64 USA v1.0 ROM.",
+  "buy": "https://www.amazon.com/s?k=Road+Rash+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "USA v1.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "linkssy2/urbanchaosriotresponseburneredition": {
   "repo": "linkssy2/UrbanChaosRiotResponseBurnerEdition",
@@ -116372,8 +116520,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Diablo III: Eternal Collection Recomp",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Diablo III: Eternal Collection",
+  "summary": "Diablo III: Eternal Collection rebuilt from its decompiled source to run natively on Windows, Linux, Steam Deck and Apple silicon Macs at its last update (2.7.7), with Android and iPhone/iPad builds in beta. It contains no game data; your own PS4/Switch copy is required.",
+  "buy": "https://www.amazon.com/s?k=Diablo+III+Eternal+Collection+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "loremipsum1077/nsdiablo3decomp": {
   "repo": "loremipsum1077/NSDiablo3Decomp",
@@ -119262,8 +119431,25 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mortal Kombat Komplete Edition PC Port (MK9 by Lauta)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Mortal Kombat: Komplete Edition",
+  "summary": "MK9 by Lauta ports Mortal Kombat Komplete Edition (Xbox 360) natively to Windows/Linux with online rollback (non-commercial). The Xbox 360 code is statically recompiled via ReXGlue; bring your own European disc ISO. A separate Vita costume pack auto-downloads (can be turned off).",
+  "buy": "https://www.amazon.com/s?k=Mortal+Kombat+Komplete+Edition+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "machinegun3/god-of-war-ascension-recompiled": {
   "repo": "MaChInEgUn3/God-of-War-Ascension-Recompiled",
@@ -124915,8 +125101,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Folklore PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Folklore",
+  "summary": "Folklore (Game Republic/SCE, 2007) statically recompiled from its PS3 executable to native x86-64 Windows code with ps3recomp: the PowerPC and SPU code is translated to C++ on a PS3-OS runtime (no emulator). The repository contains no game code and no Sony code; build from your own disc.",
+  "buy": "https://www.amazon.com/s?k=Folklore+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "mawlicious/bo3mac": {
   "repo": "mawlicious/bo3mac",
@@ -141465,8 +141667,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Perfect Dark Zero Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Perfect Dark Zero",
+  "summary": "A static recompilation of Perfect Dark Zero (Xbox 360, 2005, Title ID 4D5307D3, PAL) to native PC on the ReXGlue SDK: the PowerPC code is translated into C++ and compiled, with no emulator. Target retail release CRC 375EC9BB; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Perfect+Dark+Zero+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "nikolaygorb/wetrecomp": {
   "repo": "nikolaygorb/WetRecomp",
@@ -162375,8 +162594,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "D2Decomp (Diablo II Engine)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Diablo II: Lord of Destruction",
+  "summary": "D2Decomp is a cross-platform, open-source reimplementation of the Diablo II: Lord of Destruction engine (reference version 1.14d) aiming to reproduce the original's behavior as a drop-in replacement, running natively on Linux, Windows and macOS. Distinct from the approved Redivivus project.",
+  "buy": "https://www.amazon.com/s?k=Diablo+II+Lord+of+Destruction+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "psi29a/thirdeye": {
   "repo": "psi29a/thirdeye",
@@ -174118,8 +174355,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenStarbound Mobile (oSBM)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Starbound",
+  "summary": "oSBM is a mobile-focused port of OpenStarbound for Android and iOS devices, carrying the open-source Starbound engine rebuild to phones and tablets. Its tree assets are OpenStarbound's own replacement assets (fonts, cursors) with no Starbound payload.",
+  "buy": "https://www.amazon.com/s?k=Starbound+PC&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "iOS",
+   "Linux",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "rohit-n/clonepoint": {
   "repo": "rohit-n/Clonepoint",
@@ -176490,8 +176745,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Quest IX Enhanced",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo DS",
+  "original": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "summary": "Dragon Quest IX: Sentinels of the Starry Skies as a native PC game for Windows, Linux and macOS: DQIX Enhanced turns your own copy of the game into a native program, with nothing from the game included in the repository. A distinct enhanced project from the approved DQIX decompilation/ports.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Quest+IX+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "sacrappy/heylisten": {
   "repo": "Sacrappy/HeyListen",
@@ -178035,8 +178308,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Wario Land: Shake It! Native PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Wario Land: Shake It!",
+  "summary": "WarioRecomp is an unofficial native PC port of Wario Land: Shake It! (Wii, US release RWLE01) by statically recompiling its PowerPC code to C++ with WiiCompiled for Windows, Linux and Steam Deck. Testing build: boots, saves and is playable, with glitches expected.",
+  "buy": "https://www.amazon.com/s?k=Wario+Land+Shake+It+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "santibros/pepperland-nx": {
   "repo": "SantiBros/Pepperland-NX",
@@ -184606,8 +184897,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "openMERC (Soldier of Fortune Engine)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Soldier of Fortune",
+  "summary": "openMERC is an open-source (GPLv2) clean-room engine for Soldier of Fortune (Raven Software, 2000) built on Yamagi Quake II, running your licensed copy's data on Windows and Linux. It contains no files of the original game; its own game/player logic runs all 32 campaign maps but is not finished — expect bugs.",
+  "buy": "https://www.amazon.com/s?k=Soldier+of+Fortune+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "siemon-smx/xash3d-fwgs-cof": {
   "repo": "SiemON-SMX/xash3d-fwgs-COF",
@@ -206997,8 +207304,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Trouble Makers (Mischief Makers Recompilation)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mischief Makers",
+  "summary": "Trouble Makers is a native PC port of Mischief Makers (Nintendo 64, Treasure 1997) produced by static recompilation: the game's MIPS machine code is translated to C once ahead of time, playable with up to 240fps (interpolated), high resolution, correct sound and widescreen, for Windows, Linux and Steam Deck.",
+  "buy": "https://www.amazon.com/s?k=Mischief+Makers+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "US 1.1",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "thiagordsfx/urban-reign-recomp": {
   "repo": "thiagordsfx/urban-reign-recomp",
@@ -207581,8 +207907,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Catherine: Full Body PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Catherine: Full Body",
+  "summary": "Catherine: Full Body PC Port based on the Switch version, with native Windows and Linux support: 60 FPS by default up to uncapped, full keyboard/mouse, native 21:9 ultrawide with proportioned gameplay/HUD, and automatic button-prompt switching. Setup builds assets.pak from your own NSP/decrypted files.",
+  "buy": "https://www.amazon.com/s?k=Catherine+Full+Body+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "thuffy93/homeland_decomp": {
   "repo": "thuffy93/homeland_decomp",
@@ -223324,8 +223667,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sin and Punishment Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Sin and Punishment",
+  "summary": "Sin and Punishment (2000 N64) recompiled and ported: made by statically recompiling the N64 game with N64Recomp on N64ModernRuntime/RT64, running natively on Windows and Android (Linux/Steam Deck builds untested). No game data is included; your own dump is required.",
+  "buy": "https://www.amazon.com/s?k=Sin+and+Punishment+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "wootbeer/warecomp": {
   "repo": "wootbeer/warecomp",
@@ -232738,8 +233100,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Crash Bandicoot 2 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Crash Bandicoot 2: Cortex Strikes Back",
+  "summary": "Crash Bandicoot 2: Cortex Strikes Back translated to native code and run directly rather than emulated: a launcher takes a disc image you already own, builds the game on your machine, and runs it on Windows. Work in progress but completable start to finish; no game data is distributed.",
+  "buy": "https://www.amazon.com/s?k=Crash+Bandicoot+2+Cortex+Strikes+Back+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "zumoly/sims3-nx": {
   "repo": "Zumoly/sims3-nx",
@@ -233109,8 +233487,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Country-Box (Donkey Kong Country Returns Ports)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Donkey Kong Country Returns HD / Tropical Freeze",
+  "summary": "Country-Box builds native Linux, Steam Deck and (experimental) Windows ports of Donkey Kong Country Returns HD and Donkey Kong Country: Tropical Freeze on your machine from your own copy, with generated shader/pipeline lists (no game assets) and its own launcher art drawn in code.",
+  "buy": "https://www.amazon.com/s?k=Donkey+Kong+Country+Returns+HD+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "zxmarcos/mugen-unleashed": {
   "repo": "zxmarcos/mugen-unleashed",
