@@ -694,7 +694,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:54:15Z",
+  "pushedAt": "2026-12-14T11:58:47Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -1960,7 +1960,7 @@
   "stars": 76,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:43:57Z",
+  "pushedAt": "2026-12-14T11:58:45Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.2",
@@ -20247,7 +20247,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:43:35Z",
+  "pushedAt": "2026-12-14T11:58:17Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -20267,7 +20267,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:43:35Z",
+  "pushedAt": "2026-12-14T11:58:17Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -20854,7 +20854,7 @@
   "repo": "BanjoRecomp/BanjoRecomp",
   "url": "https://github.com/BanjoRecomp/BanjoRecomp",
   "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
-  "stars": 2166,
+  "stars": 2167,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-25T18:57:08Z",
@@ -29327,7 +29327,7 @@
   "stars": 82,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:57:02Z",
+  "pushedAt": "2026-12-14T11:59:30Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.3",
@@ -32039,7 +32039,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:04:39Z",
+  "pushedAt": "2026-12-14T12:00:28Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -36794,7 +36794,7 @@
   "stars": 16,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:53:48Z",
+  "pushedAt": "2026-12-14T11:58:45Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -58447,7 +58447,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6570,
+  "stars": 6572,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T10:39:40Z",
@@ -84237,10 +84237,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12269,
+  "stars": 12271,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:56:16Z",
+  "pushedAt": "2026-12-14T12:00:44Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -85245,7 +85245,7 @@
   "stars": 176,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:50:59Z",
+  "pushedAt": "2026-12-14T11:58:16Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "4.3.0-56",
@@ -93690,7 +93690,7 @@
   "repo": "jakobkhansen/SilksongAndroid",
   "url": "https://github.com/jakobkhansen/SilksongAndroid",
   "description": "Hollow Knight: Silksong Dual-Screen Android port (+Steam/GoG integration)",
-  "stars": 208,
+  "stars": 209,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T14:09:28Z",
@@ -105679,7 +105679,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:51:40Z",
+  "pushedAt": "2026-12-14T11:58:40Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -107779,7 +107779,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:39:51Z",
+  "pushedAt": "2026-12-14T12:01:11Z",
   "license": null,
   "release": null,
   "sources": [
@@ -111148,7 +111148,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16854,
+  "stars": 16855,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T11:56:01Z",
@@ -116382,7 +116382,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:53:53Z",
+  "pushedAt": "2026-12-14T12:00:44Z",
   "license": null,
   "release": null,
   "sources": [
@@ -119170,7 +119170,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T22:21:05Z",
+  "pushedAt": "2026-12-14T12:01:15Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "latest",
@@ -121299,7 +121299,7 @@
   "repo": "marcoscodas/bravely-emerald",
   "url": "https://github.com/marcoscodas/bravely-emerald",
   "description": "Pokémon Emerald, reimagined as a Square Enix HD-2D game",
-  "stars": 175,
+  "stars": 176,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-29T19:12:25Z",
@@ -127872,7 +127872,7 @@
   "repo": "metrist38/fefw-recomp",
   "url": "https://github.com/metrist38/fefw-recomp",
   "description": "Native Windows PC port of Fire Emblem: Fortune's Weave by static recompilation. Bring your own dump; no game files included.",
-  "stars": 694,
+  "stars": 695,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T05:03:45Z",
@@ -141611,7 +141611,7 @@
   "stars": 27,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T20:15:37Z",
+  "pushedAt": "2026-12-14T12:01:16Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -148094,7 +148094,7 @@
   "repo": "open-goal/jak-project",
   "url": "https://github.com/open-goal/jak-project",
   "description": "Reviving the language that brought us the Jak & Daxter Series",
-  "stars": 3694,
+  "stars": 3695,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T20:25:23Z",
@@ -149823,7 +149823,7 @@
   "stars": 296,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:35:32Z",
+  "pushedAt": "2026-12-14T12:00:31Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher-v1.2.0",
@@ -150115,7 +150115,7 @@
   "repo": "OpenRCT2/OpenRCT2",
   "url": "https://github.com/OpenRCT2/OpenRCT2",
   "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
-  "stars": 16685,
+  "stars": 16684,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T09:24:30Z",
@@ -162795,7 +162795,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:55:09Z",
+  "pushedAt": "2026-12-14T12:00:09Z",
   "license": null,
   "release": null,
   "sources": [
@@ -166207,7 +166207,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:44:29Z",
+  "pushedAt": "2026-12-14T11:58:07Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -170728,7 +170728,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:49:48Z",
+  "pushedAt": "2026-12-14T12:00:13Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -170917,7 +170917,7 @@
   "stars": 5944,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:49:46Z",
+  "pushedAt": "2026-12-14T11:57:50Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -178605,7 +178605,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:57:31Z",
+  "pushedAt": "2026-12-14T12:00:26Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -182901,13 +182901,14 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:50:40Z",
+  "pushedAt": "2026-12-14T11:59:18Z",
   "license": "MIT",
   "release": {
    "tag": "v0.3.6-beta",
    "date": "2026-12-13T14:45:07Z"
   },
   "sources": [
+   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-12-07",
@@ -184161,7 +184162,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:53:39Z",
+  "pushedAt": "2026-12-14T11:59:18Z",
   "license": null,
   "release": {
    "tag": "v0.0.7",
@@ -195391,6 +195392,7 @@
    "date": "2026-12-14T11:36:28Z"
   },
   "sources": [
+   "topic:recompilation",
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-12-14",
@@ -204021,7 +204023,6 @@
    "gamingnews5-decomps",
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -211391,7 +211392,7 @@
   "stars": 97,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:41:33Z",
+  "pushedAt": "2026-12-14T11:59:32Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -211479,7 +211480,6 @@
    "native-ports",
    "topic:pc-port",
    "topic:recompilation",
-   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -220567,7 +220567,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:17:26Z",
+  "pushedAt": "2026-12-14T11:57:49Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -231361,8 +231361,8 @@
   "pushedAt": "2026-12-14T11:55:20Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.13.0",
-   "date": "2026-12-13T22:34:58Z"
+   "tag": "v0.14.0",
+   "date": "2026-12-14T11:59:35Z"
   },
   "sources": [
    "awesome-decomp-games",
