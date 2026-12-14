@@ -4618,7 +4618,8 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "stage": "playable"
  },
  "afrowebster/1nsane-android-port": {
   "repo": "afrowebster/1nsane-Android-port",
@@ -19369,7 +19370,8 @@
    "update"
   ],
   "gameVersion": "CUSA03173 + update 1.09",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "awest813/college-basketball-10-recomp": {
   "repo": "awest813/college-basketball-10-recomp",
@@ -22545,6 +22547,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22567,28 +22591,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -26479,7 +26481,8 @@
    "keys"
   ],
   "gameVersion": "1.0.0",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "brandon04gonzalez/pq-android": {
   "repo": "Brandon04Gonzalez/pq-android",
@@ -51490,7 +51493,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "divverent/aaaaxy": {
   "repo": "divVerent/aaaaxy",
@@ -53693,7 +53697,7 @@
   "title": "Dragon Quest IX Decompilation",
   "type": "decomp",
   "platform": "Nintendo DS",
-  "original": "Dragon Quest IX",
+  "original": "Dragon Quest IX: Sentinels of the Starry Skies",
   "summary": "A decompilation of Dragon Quest IX for the Nintendo DS built with the dsd toolkit. It reconstructs the game's modules and verifies them against the original, and requires a clean ROM plus an ARM7 BIOS dump for byte-accurate builds.",
   "buy": "https://www.amazon.com/s?k=Dragon+Quest+IX+Nintendo+DS&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20",
@@ -64789,7 +64793,7 @@
   "stage": "playable",
   "platform": "PlayStation 4",
   "original": "God of War III Remastered",
-  "summary": "SpartanPort runs God of War III Remastered from a PS4 dump on Windows and Linux, executing the game's x86-64 code directly and using shadPS4's Vulkan renderer for graphics. It adds a launcher, controller icons, upscaling and frame-rate options up to 240 fps; the campaign was played from start to finish in testing, and no game files are bundled.",
+  "summary": "SpartanPort runs God of War III Remastered from a PS4 dump on Windows and Linux, executing the game's x86-64 code directly with shadPS4's Vulkan renderer. It adds a launcher, controller icons, upscaling and frame-rate options up to 240 fps; the campaign was played from start to finish, and no game files are bundled.",
   "buy": "https://www.amazon.com/s?k=God+of+War+III+Remastered+PS4&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20",
   "hosts": [
@@ -69592,7 +69596,8 @@
    "dump"
   ],
   "gameVersion": "CUSA12776 / CUSA12781",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "fxdf-iv/black-enchanced": {
   "repo": "Fxdf-IV/Black-Enchanced",
@@ -72482,29 +72487,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72545,6 +72527,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -78419,7 +78424,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "hackcraft-de/linwarrior": {
   "repo": "hackcraft-de/linwarrior",
@@ -79853,7 +79859,8 @@
    "update"
   ],
   "gameVersion": "CUSA00223 + update 1.07",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "hayatog/tlg_pc": {
   "repo": "HayatoG/tlg_pc",
@@ -79881,7 +79888,7 @@
   "stage": "playable",
   "platform": "PlayStation 4",
   "original": "The Last Guardian",
-  "summary": "This port runs the PS4 version of The Last Guardian natively on Windows and Linux. The game's own x86-64 code runs through a custom runtime while the shadPS4 video core translates graphics to Vulkan; it targets a stable 30 fps with experimental 60 fps and unlocked modes. You need your own game dump, and audio requires a system module copied from your own console firmware.",
+  "summary": "This port runs the PS4 version of The Last Guardian natively on Windows and Linux, running its x86-64 code through a custom runtime with graphics via the shadPS4 Vulkan core. It targets stable 30 fps (experimental 60 fps/unlocked modes). You need your own dump; audio needs a system module from your own firmware.",
   "buy": "https://www.amazon.com/s?k=The+Last+Guardian+PS4&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20",
   "hosts": [
@@ -100303,7 +100310,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "jurek-zsl/ezloshat": {
   "repo": "jurek-zsl/EzlosHat",
@@ -105721,7 +105729,7 @@
   "type": "decomp",
   "platform": "Xbox",
   "original": "Halo 2",
-  "summary": "Halo 2 Decompilation recreates the original Xbox game's code in C and C++ and checks each function against the retail executable. All 1,436 Havok functions and about 88% of the game's own functions now match byte for byte, with 70.55% of all in-scope functions matched; the project is still working toward a complete build. It contains no game assets, executable, SDK files or leaked source.",
+  "summary": "Halo 2 Decompilation recreates the original Xbox game's code in C and C++, checking each function against the retail executable. About 88% of the game's own functions now match byte for byte, and it is still working toward a complete build. It contains no game assets, executable, SDK files or leaked source.",
   "buy": "https://www.amazon.com/s?k=Halo+2+Xbox&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20",
   "hosts": [],
@@ -113178,7 +113186,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "lionsphil/mewl": {
   "repo": "LionsPhil/mewl",
@@ -142962,7 +142971,7 @@
   "type": "port",
   "stage": "playable",
   "platform": "PC",
-  "original": "Doom",
+  "original": "DOOM",
   "summary": "A multiplayer-focused Doom source port with a strong focus on the original gameplay, plus modern enhancements. It runs on Windows, Linux and macOS, requires your own Doom WAD, and ships no commercial game data.",
   "buy": "https://www.amazon.com/s?k=Doom+PC&tag=indkin-20",
   "hosts": [
@@ -161314,7 +161323,8 @@
    "dump"
   ],
   "gameVersion": "CUSA00003 v1.28",
-  "verifiedAt": "2026-12-12"
+  "verifiedAt": "2026-12-12",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "qnfn/grport": {
   "repo": "qnfn/GRport",
@@ -193715,7 +193725,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "sumadeumas/pso-plus-recomp": {
   "repo": "sumadeumas/pso-plus-recomp",
@@ -211203,7 +211214,8 @@
   "requires": [
    "dump"
   ],
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+4+console&tag=indkin-20"
  },
  "var-flotsam/dread-decomp": {
   "repo": "var-flotsam/dread-decomp",
@@ -220716,26 +220728,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220748,6 +220740,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
