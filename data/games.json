@@ -22549,6 +22549,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22571,28 +22593,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -38478,11 +38478,25 @@
    "date": "2024-12-23T21:58:24Z"
   },
   "sources": [
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Colobot: Gold Edition",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Colobot",
+  "summary": "Source code of the open-source Colobot: Gold Edition project by Epsitec and TerranovaTeam, a modern remake/port of Colobot for Windows, Linux and macOS with new modes and visuals. This repository is source-only; the game data lives in a separate submodule.",
+  "buy": "https://www.amazon.com/s?k=Colobot+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
  },
  "colorsgatethrive/gta6-pc-port-research": {
   "repo": "ColorsGateThrive/GTA6-PC-Port-Research",
@@ -53341,16 +53355,27 @@
    "date": "2026-06-03T21:48:02Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Doukutsu RS",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Cave Story",
+  "summary": "Doukutsu-rs is a faithful open-source reimplementation of Cave Story's engine in Rust, with many quality-of-life improvements, for Windows, Linux, macOS, Android and Nintendo Switch homebrew. It plays with your original freeware, Cave Story+ or Switch data files.",
+  "buy": "https://www.amazon.com/s?k=Cave+Story+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "doutorraposo/moonpearl": {
   "repo": "DoutorRaposo/moonpearl",
@@ -71767,7 +71792,7 @@
   "repo": "gemrb/gemrb",
   "url": "https://github.com/gemrb/gemrb",
   "description": "GemRB is a portable open-source implementation of Bioware’s Infinity Engine.",
-  "stars": 1283,
+  "stars": 1282,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T00:05:11Z",
@@ -71777,16 +71802,24 @@
    "date": "2026-03-23T22:32:30Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "GemRB",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Baldur's Gate",
+  "summary": "GemRB is a portable open-source reimplementation of BioWare's Infinity Engine that underpinned Baldur's Gate, Icewind Dale and Planescape: Torment, for Windows and Linux. To try it you need some of the original game's data, installed from your own copy.",
+  "buy": "https://www.amazon.com/s?k=Baldur%27s+Gate+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "generalatrox/phantomcrash_xbox_nativeport": {
   "repo": "GeneralAtrox/PhantomCrash_Xbox_NativePort",
@@ -72408,29 +72441,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72471,6 +72481,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -79754,15 +79787,29 @@
    "date": "2026-12-05T07:48:23Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "native-ports",
-   "unbaked"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "inFAMOUS Second Son PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "inFAMOUS Second Son",
+  "summary": "A native PC port of inFAMOUS Second Son (PS4, CUSA00223) for Windows and Linux (experimental), in development and playable, with motion sensor emulation. No game or firmware files are included: you play from your own dump with the 1.07 update merged in.",
+  "buy": "https://www.amazon.com/s?k=inFAMOUS+Second+Son+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "gameVersion": "CUSA00223 + update 1.07",
+  "verifiedAt": "2026-12-13"
  },
  "hayatog/tlg_pc": {
   "repo": "HayatoG/tlg_pc",
@@ -200890,14 +200937,26 @@
    "date": "2025-09-10T02:20:39Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "The Force Engine",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Star Wars: Dark Forces",
+  "summary": "The Force Engine reverse-engineers and rebuilds the Jedi Engine for modern systems (Windows, Linux, macOS and Steam Deck), with higher resolutions and modern controls. Dark Forces support is complete; Outlaws is not playable yet. A purchased copy of the original game is required and is not provided.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Dark+Forces+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "thefunhero/srgz-pc": {
   "repo": "TheFunHero/SRGZ-PC",
@@ -220489,26 +220548,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220521,6 +220560,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -224511,20 +224570,33 @@
   "stars": 1257,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T23:39:11Z",
+  "pushedAt": "2026-12-14T01:21:59Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
    "date": "2026-12-13T20:32:02Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "VERA20K",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Command & Conquer: Red Alert 2: Yuri's Revenge",
+  "summary": "VERA20K reimplements the Red Alert 2: Yuri's Revenge engine in Rust for Windows, Linux, macOS and Android: skirmish, LAN and online matches work, with features the original never had. It does not distribute retail files; point it at your own Steam or EA copy.",
+  "buy": "https://www.amazon.com/s?k=Command+and+Conquer+Red+Alert+2+Yuri%27s+Revenge+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "yusufalisan53/botw-savagewind-turkce": {
   "repo": "YusufAlisan53/BotW-SavageWind-Turkce",
