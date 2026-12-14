@@ -38600,7 +38600,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:17:08Z",
+  "pushedAt": "2026-12-14T02:50:14Z",
   "license": null,
   "release": null,
   "sources": [
@@ -51523,7 +51523,7 @@
   "stars": 309,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T09:51:45Z",
+  "pushedAt": "2026-12-14T02:49:04Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.8.34",
@@ -56430,7 +56430,7 @@
   "stars": 2423,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-08T04:36:11Z",
+  "pushedAt": "2026-12-14T02:50:37Z",
   "license": "MIT",
   "release": {
    "tag": "v3.2.21",
@@ -57580,7 +57580,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6508,
+  "stars": 6509,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:21:55Z",
@@ -58663,7 +58663,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:43:35Z",
+  "pushedAt": "2026-12-14T02:48:51Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.8.0-alpha",
@@ -69443,7 +69443,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:47:50Z",
+  "pushedAt": "2026-12-14T02:50:08Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.7.1",
@@ -77756,7 +77756,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:11:36Z",
+  "pushedAt": "2026-12-14T02:51:10Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -83008,7 +83008,7 @@
   "stars": 12198,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:47:24Z",
+  "pushedAt": "2026-12-14T02:50:34Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -83672,7 +83672,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:03:11Z",
+  "pushedAt": "2026-12-14T02:49:19Z",
   "license": null,
   "release": null,
   "sources": [
@@ -90926,7 +90926,7 @@
   "stars": 282,
   "archived": false,
   "fork": true,
-  "pushedAt": "2026-12-14T02:38:27Z",
+  "pushedAt": "2026-12-14T02:49:13Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v20.0.0",
@@ -93726,7 +93726,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:35:41Z",
+  "pushedAt": "2026-12-14T02:48:58Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -100292,7 +100292,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:39:08Z",
+  "pushedAt": "2026-12-14T02:48:57Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -100309,7 +100309,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:29:36Z",
+  "pushedAt": "2026-12-14T02:48:55Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -104241,7 +104241,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:42:06Z",
+  "pushedAt": "2026-12-14T02:50:06Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -105797,7 +105797,7 @@
   "stars": 184,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:50:19Z",
+  "pushedAt": "2026-12-14T02:49:10Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -108461,7 +108461,7 @@
   "stars": 493,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:32:07Z",
+  "pushedAt": "2026-12-14T02:48:40Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "terrain-paper",
@@ -109668,7 +109668,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16764,
+  "stars": 16767,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T02:39:09Z",
@@ -114551,7 +114551,7 @@
   "stars": 431,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:30:02Z",
+  "pushedAt": "2026-12-14T02:48:14Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -114716,7 +114716,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:25:56Z",
+  "pushedAt": "2026-12-14T02:48:58Z",
   "license": null,
   "release": null,
   "sources": [
@@ -131522,8 +131522,8 @@
   "pushedAt": "2026-12-14T02:37:00Z",
   "license": null,
   "release": {
-   "tag": "v1.5.8",
-   "date": "2026-12-13T22:23:05Z"
+   "tag": "v1.5.9",
+   "date": "2026-12-14T02:48:07Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -140411,7 +140411,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:16:42Z",
+  "pushedAt": "2026-12-14T02:51:12Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -161184,7 +161184,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:44:05Z",
+  "pushedAt": "2026-12-14T02:48:04Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.13.1",
@@ -161295,7 +161295,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:44:05Z",
+  "pushedAt": "2026-12-14T02:48:03Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "toycommander-v0.19.1",
@@ -164466,7 +164466,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:39:50Z",
+  "pushedAt": "2026-12-14T02:50:23Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -168176,7 +168176,7 @@
   "repo": "Revivedx/SavageWindRecomp",
   "url": "https://github.com/Revivedx/SavageWindRecomp",
   "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
-  "stars": 5933,
+  "stars": 5934,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T02:35:26Z",
@@ -172890,7 +172890,7 @@
   "repo": "rwwo8/OdysseyRecomp",
   "url": "https://github.com/rwwo8/OdysseyRecomp",
   "description": "A native PC port of Super Mario Odyssey 1.0.0 by static recompilation. Bring your own game: no game files included.",
-  "stars": 131,
+  "stars": 132,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-04T03:47:41Z",
@@ -175676,7 +175676,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:47:09Z",
+  "pushedAt": "2026-12-14T02:51:18Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -178178,7 +178178,7 @@
   "repo": "seedds/nxnative",
   "url": "https://github.com/seedds/nxnative",
   "description": "Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO rewriter, Horizon HLE host, NVN→Metal)",
-  "stars": 17671,
+  "stars": 17672,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T01:50:42Z",
@@ -186375,7 +186375,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T22:25:06Z",
+  "pushedAt": "2026-12-14T02:48:06Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -190668,7 +190668,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:41:00Z",
+  "pushedAt": "2026-12-14T02:48:44Z",
   "license": null,
   "release": null,
   "sources": [
@@ -198654,7 +198654,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:44:50Z",
+  "pushedAt": "2026-12-14T02:49:41Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -202786,7 +202786,7 @@
   "stars": 65,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:47:02Z",
+  "pushedAt": "2026-12-14T02:49:47Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
