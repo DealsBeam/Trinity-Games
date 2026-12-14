@@ -22545,6 +22545,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22567,28 +22589,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -53470,16 +53470,25 @@
    "date": "2025-08-14T21:37:03Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Surreal Engine",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Unreal Gold",
+  "summary": "Surreal Engine reimplements Unreal Engine 1, currently focused on making Unreal (Gold) and Unreal Tournament (UT99) playable on Windows, Linux and macOS. Many native functions are not implemented yet, there is no networking support, and saving is not fully implemented. It requires original copies of the games to run.",
+  "buy": "https://www.amazon.com/s?k=Unreal+Gold+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13"
  },
  "dpo007/psdrugwars": {
   "repo": "dpo007/psDrugWars",
@@ -72465,29 +72474,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72528,6 +72514,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -106732,14 +106741,25 @@
    "date": "2026-08-26T14:49:03Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "vkQuake2",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Quake II",
+  "summary": "VkQuake2 is id Software's official Quake 2 v3.21 code with Vulkan support and mission packs included, for Windows, Linux and macOS. The release package comes only with the Quake 2 demo content; for the full game, copy retail .pak, model and video files into baseq2.",
+  "buy": "https://www.amazon.com/s?k=Quake+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "kongatime/astral-chain-ps5-port": {
   "repo": "KongaTime/Astral-Chain-PS5-Port",
@@ -171854,15 +171874,24 @@
    "date": "2025-11-02T00:48:00Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Sonic 1 & 2 (2013) Decompilation",
+  "type": "decomp",
+  "platform": "iOS",
+  "original": "Sonic the Hedgehog 1 & 2 (2013)",
+  "summary": "A complete decompilation of Retro Engine v4 and the menus from Sonic 1 and Sonic 2 (2013), for Android, Linux and Windows. Without assets from the official releases it will not run: the data files come from official Sonic Origins or mobile releases you own.",
+  "buy": "https://www.amazon.com/s?k=Sonic+the+Hedgehog+1+and+2+2013&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "Linux",
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "verifiedAt": "2026-12-13"
  },
  "rsdkmodding/rsdkv4-script-decompilation": {
   "repo": "RSDKModding/RSDKv4-Script-Decompilation",
@@ -220672,26 +220701,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220704,6 +220713,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
