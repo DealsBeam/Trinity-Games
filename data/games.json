@@ -21383,12 +21383,27 @@
    "date": "2026-11-14T16:53:57Z"
   },
   "sources": [
-   "gamingnews5-decomps",
-   "unbaked"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Uncharted: The Nathan Drake Collection PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Uncharted: The Nathan Drake Collection",
+  "summary": "The PS4 Uncharted: The Nathan Drake Collection (CUSA02344) running natively on Windows: the games' own x86-64 code runs directly on the PC, a runtime supplies the PS4 system libraries, and a Vulkan renderer executes the PS4 GPU work, with all three games playable and no game files shipped.",
+  "buy": "https://www.amazon.com/s?k=Uncharted+The+Nathan+Drake+Collection+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "CUSA02344",
+  "verifiedAt": "2026-12-13"
  },
  "bcain2121/battalion-wars-2-rust-decomp": {
   "repo": "bcain2121/battalion-wars-2-rust-decomp",
@@ -22546,6 +22561,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22568,28 +22605,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -54637,13 +54652,30 @@
    "date": "2026-12-12T12:08:06Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "bbhost",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Bloodborne",
+  "summary": "bbhost is a translation layer that runs Bloodborne on Windows, Linux and Steam Deck: the game's own 1.09 executable runs unmodified on the PC's x86-64 CPU while bbhost answers its calls into the PS4's system libraries and recompiles its GPU work to Vulkan. It contains no game code or data.",
+  "buy": "https://www.amazon.com/s?k=Bloodborne+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "gameVersion": "1.09",
+  "verifiedAt": "2026-12-13"
  },
  "dropsonic0/sonic-mania-decompilation": {
   "repo": "DropSonic0/Sonic-Mania-Decompilation",
@@ -63684,11 +63716,21 @@
   "license": "GPL-2.0",
   "release": null,
   "sources": [
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Another World VM",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Another World",
+  "summary": "Fabother World is a re-implementation of the engine used in Another World (Out of This World), based on Gregory Montoir's original work and cleaned up with legibility in mind. You will need the original files: the BANK data files and MEMLIST.BIN.",
+  "buy": "https://www.amazon.com/s?k=Another+World+Out+of+This+World+PC&tag=indkin-20",
+  "hosts": [],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "fabio-fja/we2002recompiled": {
   "repo": "Fabio-FJA/WE2002Recompiled",
@@ -72489,29 +72531,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72552,6 +72571,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -79094,7 +79136,7 @@
  "harbourmasters/ghostship": {
   "repo": "HarbourMasters/Ghostship",
   "url": "https://github.com/HarbourMasters/Ghostship",
-  "description": null,
+  "description": "Ghostship: a native PC port of Super Mario 64 from HarbourMasters, requiring your own US or JP ROM.",
   "stars": 976,
   "archived": false,
   "fork": false,
@@ -79105,17 +79147,31 @@
    "date": "2026-09-07T04:57:17Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "recomphaven"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Ghostship",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Super Mario 64",
+  "summary": "Ghostship is HarbourMasters' native PC port of Super Mario 64 for Windows, Linux, macOS and Android. It does not include any copyrighted assets: you are required to provide a supported US or JP ROM, which the port converts into a generated .o2r file.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "harbourmasters/lighthouse": {
   "repo": "HarbourMasters/Lighthouse",
@@ -119885,7 +119941,7 @@
  "mariopartyrd/marioparty4": {
   "repo": "mariopartyrd/marioparty4",
   "url": "https://github.com/mariopartyrd/marioparty4",
-  "description": null,
+  "description": "A work-in-progress decompilation of Mario Party 4 with both USA versions completely matching.",
   "stars": 896,
   "archived": false,
   "fork": false,
@@ -119893,17 +119949,28 @@
   "license": "CC0-1.0",
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-decompilations",
-   "gamingnews5-decomps",
-   "osgameclones",
-   "samidy-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Mario Party 4 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Mario Party 4",
+  "summary": "A work-in-progress decompilation of Mario Party 4 whose two USA versions are completely matching; most non-game-engine code is not documented at all, and there is no working PC port yet. The repository does not contain any game assets.",
+  "buy": "https://www.amazon.com/s?k=Mario+Party+4+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "mariopartyrd/marioparty5": {
   "repo": "mariopartyrd/marioparty5",
@@ -169742,15 +169809,25 @@
    "date": "2026-12-12T19:50:12Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "FreeSO",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "The Sims Online",
+  "summary": "FreeSO is a full reimplementation of The Sims Online using MonoGame, faithful to the original game with quality-of-life changes such as hardware rendering, custom dynamic lighting, hi-res output and larger houses. It is now a standalone application that plays with the original EA game files.",
+  "buy": "https://www.amazon.com/s?k=The+Sims+Online+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "riperiperi/simitone": {
   "repo": "riperiperi/Simitone",
@@ -174672,13 +174749,25 @@
    "date": "2026-11-07T02:26:27Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Benilla",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "World of Warcraft",
+  "summary": "Benilla is a complete World of Warcraft 1.12.1 client written from scratch in Rust and Bevy for Windows, Linux and macOS: fully playable on a 1.12.1 server that does not enforce Warden, reading your own install's asset stack. There are no prebuilt downloads; you build it yourself.",
+  "buy": "https://www.amazon.com/s?k=World+of+Warcraft+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "sandark7/comix-zone-native": {
   "repo": "sandark7/comix-zone-native",
@@ -193870,7 +193959,7 @@
  "sunjaycy/goldeneye-recomp": {
   "repo": "SunJaycy/GoldenEye-Recomp",
   "url": "https://github.com/SunJaycy/GoldenEye-Recomp",
-  "description": null,
+  "description": "A native PC recompilation of the Xbox Live Arcade version of GoldenEye 007, work in progress.",
   "stars": 945,
   "archived": false,
   "fork": false,
@@ -193881,14 +193970,24 @@
    "date": "2026-06-18T18:28:00Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "recomphaven"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "GoldenEye 007 PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "GoldenEye 007 (Xbox 360)",
+  "summary": "A native PC recompilation of the Xbox 360 version of GoldenEye 007 for Windows, with keyboard and mouse support, online multiplayer when a player runs a server, graphics settings, post-processing frame rates. It is a work in progress: put the game files in an assets folder beside the executable to play.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "sunjaycy/goldeneye-recomp-rexglue": {
   "repo": "SunJaycy/GoldenEye-Recomp-rexglue",
@@ -218750,13 +218849,25 @@
    "date": "2026-09-11T19:56:48Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "DOOM-ASCII",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Doom",
+  "summary": "DOOM-ASCII is a text-based source port of doomgeneric that renders Doom in your terminal with character, unicode block or braille graphics. Binaries are provided for Windows and Linux; macOS builds from source. It does not have sound and you will need a WAD file; the shareware version is freely available.",
+  "buy": "https://www.amazon.com/s?k=Doom+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "wolfiregames/overgrowth": {
   "repo": "WolfireGames/overgrowth",
@@ -220727,26 +220838,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220759,6 +220850,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -224554,15 +224665,25 @@
   "license": "NOASSERTION",
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Yamagi Quake II",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Quake II",
+  "summary": "Yamagi Quake II is an enhanced client for id Software's Quake II on Windows and Linux (macOS community-supported), with bugs fixed and widescreen, high-framerate, OpenAL and modern controller support added. Copy pak0.pak from your distribution into baseq2 to play.",
+  "buy": "https://www.amazon.com/s?k=Quake+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "yquake2/zaero": {
   "repo": "yquake2/zaero",
