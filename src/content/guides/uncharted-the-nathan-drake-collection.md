@@ -1,13 +1,13 @@
 ---
-updated: 2026-12-12
+updated: 2026-12-13
 ---
 
 One project covers Uncharted: The Nathan Drake Collection.
 
 ## Start here
 
-**Uncharted: The Nathan Drake Collection** (2,457 stars, v0.3.16) runs all three games natively on Windows 10 and 11, translating the original code and graphics to Vulkan with higher frame rates, sharp resolutions, remappable controls and trophy support.
+**Uncharted: The Nathan Drake Collection PC Port** (918 stars, v0.8.6) runs the PS4 games' own x86-64 code directly on Windows: a runtime supplies the PS4 system libraries and a Vulkan renderer executes the PS4 GPU work. All three games — Drake's Fortune, Among Thieves and Drake's Deception — play, and no game files are shipped.
 
 ## What you need
 
-Your own copy of the PlayStation 4 collection. No game files are included.
+Your own dumped CUSA02344 folder.
