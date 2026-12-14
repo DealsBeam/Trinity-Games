@@ -2,6 +2,12 @@
  {
   "at": "2026-12-14",
   "type": "release",
+  "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+  "tag": "v20261214-2333"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
   "repo": "psi29a/d2decomped",
   "tag": "v0.18.0"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "Ramasanjaya22/SkywardRecomp",
   "tag": "v0.9.0"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "mstan/SuperMarioWorldRecomp",
-  "tag": "v0.15.16"
  }
 ]
