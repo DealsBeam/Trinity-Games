@@ -13710,8 +13710,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Warriors Xbox Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "The Warriors",
+  "summary": "The Warriors (Xbox) statically recompiled from its XBE to a native Windows program. No game assets are shipped; only documentation images are in the tree.",
+  "buy": "https://www.amazon.com/s?k=The+Warriors+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "anttisalonen/freekick3": {
   "repo": "anttisalonen/freekick3",
@@ -21319,8 +21335,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Far Cry Instincts Recomp (bassobr)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Far Cry Instincts",
+  "summary": "Far Cry Instincts (Xbox) statically recompiled to Windows. Bring your own copy; the tree is clean. The third distinct Far Cry Instincts project next to two approved ones.",
+  "buy": "https://www.amazon.com/s?k=Far+Cry+Instincts+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "batenkaitos-dev/mh2-decomp": {
   "repo": "Batenkaitos-dev/mh2-decomp",
@@ -27620,8 +27654,28 @@
    "porthub"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Xenogears Ex Machina",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Xenogears",
+  "summary": "A decompilation plus native client for Xenogears, running on Windows, macOS, Linux, Steam Deck and Android from your own discs. Only documentation images ship in the tree.",
+  "buy": "https://www.amazon.com/s?k=Xenogears+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "brianhuffman/drmario": {
   "repo": "brianhuffman/drmario",
@@ -27848,8 +27902,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Bloody Roar Extreme Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Bloody Roar Extreme",
+  "summary": "Bloody Roar Extreme (Xbox) recompiled from its XBE to a native Windows program. Bring your own game; only prebuilt DXC SDK binaries ship in the tree, with no game data.",
+  "buy": "https://www.amazon.com/s?k=Bloody+Roar+Extreme+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "bromurok/thekingoffightersneowaverecomp": {
   "repo": "bromurok/TheKingofFightersNeowaveRecomp",
@@ -30028,8 +30098,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: High Stakes PSX Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Need for Speed: High Stakes",
+  "summary": "A matching decompilation of the PlayStation version of Need for Speed: High Stakes (splat/maspsx/objdiff), about 0.5% matched and under active work. No game assets are shipped. Note: the project grants no license and prohibits ports.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+High+Stakes+PlayStation&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "caesarnothere/psnova-pc-overhaul": {
   "repo": "caesarnothere/PSNova-PC-Overhaul",
@@ -43007,8 +43090,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Silent Hill 2 Switch Port (sh2-nx)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Silent Hill 2",
+  "summary": "Silent Hill 2 (PC) statically recompiled to Nintendo Switch ARM64 homebrew. Bring your own game files; the tree ships only the project's own font and splash art, with no game data.",
+  "buy": "https://www.amazon.com/s?k=Silent+Hill+2+PC&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "cutarev/sh3-nx": {
   "repo": "cutarev/sh3-nx",
@@ -49633,8 +49731,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Red Dead Revolver PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Red Dead Revolver",
+  "summary": "Red Dead Revolver (Xbox, PAL) ported to Windows by static recompilation of the XBE, a second Red Dead Revolver Xbox recomp alongside the approved TGP482 RDR-XBERecomp. Only documentation images are in the tree.",
+  "buy": "https://www.amazon.com/s?k=Red+Dead+Revolver+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "dennisabalo18-bot/yugioh-tdod-pc": {
   "repo": "dennisabalo18-bot/yugioh-tdod-pc",
@@ -52689,8 +52803,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Virtua Fighter 4 Final Tuned Ver.B Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Virtua Fighter 4: Final Tuned",
+  "summary": "Virtua Fighter 4 Final Tuned Ver.B (NAOMI 2) statically recompiled from SH-4 code using your own MAME ROM set, running on Windows and Linux/Steam Deck through Proton. The tree carries no game data.",
+  "buy": "https://www.amazon.com/s?k=Virtua+Fighter+4+Final+Tuned+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "djdron/river_raid": {
   "repo": "djdron/river_raid",
@@ -76126,8 +76257,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Paper Mario: The Origami King Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Paper Mario: The Origami King",
+  "summary": "Paper Mario: The Origami King (Switch) statically recompiled for Windows, macOS and Linux. Bring your own game; the tree holds only third-party fonts and icon images.",
+  "buy": "https://www.amazon.com/s?k=Paper+Mario+The+Origami+King+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "gminustwo/otherm-recomp": {
   "repo": "gminustwo/otherm-recomp",
@@ -110081,8 +110231,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Flipendo (Harry Potter PC)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Harry Potter and the Philosopher's Stone",
+  "summary": "Flipendo is a SurrealEngine-based open engine that runs both Harry Potter PC games (Philosopher's Stone / Chamber of Secrets, 2001-02) from your own game files. The tree carries only screenshots and engine patches, no game data.",
+  "buy": "https://www.amazon.com/s?k=Harry+Potter+and+the+Philosopher+Stone+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "krushant1122/metalnx": {
   "repo": "krushant1122/MetalNX",
@@ -119018,8 +119185,24 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metal Gear Solid 2 Android Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Metal Gear Solid 2: Sons of Liberty",
+  "summary": "Metal Gear Solid 2 HD (from the NVIDIA SHIELD build) running natively on Android ARM64 via ARM32-to-ARM64 static recompilation. The tree carries only controller-UI PNGs and screenshots; you must supply your own game files.",
+  "buy": "https://www.amazon.com/s?k=Metal+Gear+Solid+2+Sons+of+Liberty+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "luisxl15/midnight-club-l.a-recomp": {
   "repo": "luisxl15/Midnight-Club-L.A-RECOMP",
@@ -136317,8 +136500,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Bros. NES Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "NES",
+  "original": "Super Mario Bros.",
+  "summary": "Super Mario Bros. (NES) statically recompiled with nesrecomp into a native program. No ROM or game data is shipped (screenshots and box art only); bring your own ROM. A preview byproduct of the framework's development.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Bros+NES&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mstan/supermarioland2recomp": {
   "repo": "mstan/SuperMarioLand2Recomp",
@@ -142660,8 +142858,24 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Perfect Dark Remaster Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Perfect Dark Remaster",
+  "summary": "Perfect Dark Remaster (Xbox 360) statically recompiled with ReXGlue. Bring your own game copy; the tree has only icons and a font, with no game files.",
+  "buy": "https://www.amazon.com/s?k=Perfect+Dark+Remaster+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "nikolaygorb/perfectdarkzerorecomp": {
   "repo": "nikolaygorb/PerfectDarkZeroRecomp",
@@ -167169,8 +167383,27 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "EarthBound Companion",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "EarthBound",
+  "summary": "A native EarthBound port for Windows, Linux, macOS and Android, with the MaternalBound Redux content. Bring your own clean ROM; the repository ships no ROM or game data.",
+  "buy": "https://www.amazon.com/s?k=EarthBound+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "rages4calm/finalfantasymysticquestsnesrecomp": {
   "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
@@ -178768,8 +179001,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fastball (MLB The Show 26)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "MLB The Show 26",
+  "summary": "MLB The Show 26 (Switch) statically recompiled from ARM64 to a native Windows program. Bring your own game; the tree holds only a font and a screenshot.",
+  "buy": "https://www.amazon.com/s?k=MLB+The+Show+26+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "samclay8/cbfd-recompiled-ps5": {
   "repo": "Samclay8/CBFD-Recompiled-PS5",
@@ -179078,8 +179327,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Need for Speed: Carbon Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Need for Speed: Carbon",
+  "summary": "A ReXGlue static recompilation of Need for Speed: Carbon (Xbox 360), with an Android touch-control app and Windows/Linux/macOS CMake presets, built partly on the GPL NFSMW Android renderer. No README; the CHANGELOG covers Android play. Bring your own game files.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+Carbon+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "samsixx6/asphalt-urban-gt-2-recomp": {
   "repo": "samsixx6/Asphalt-Urban-GT-2-Recomp",
@@ -191481,8 +191747,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Touhou 7 Decompilation (Perfect Cherry Blossom)",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Touhou 7: Perfect Cherry Blossom",
+  "summary": "A matching decompilation of Touhou 7: Perfect Cherry Blossom for Windows, reconstructing the game's source. No game data is shipped beyond progress icons; you need your own original copy to run it.",
+  "buy": "https://www.amazon.com/s?k=Touhou+7+Perfect+Cherry+Blossom+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "somefosterkid/ntrnative": {
   "repo": "somefosterkid/ntrnative",
@@ -232963,8 +233243,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Gran Turismo 4 ReGPU",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Gran Turismo 4",
+  "summary": "A native Windows port of Gran Turismo 4 built on the gt4-decompilation and the ReGPU renderer. Bring your own ISO; it is a distinct project from the approved GT4Recomp and GT4 Revisited.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+4+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "zer0ducksgiven/pgr4-regpu": {
   "repo": "zer0ducksgiven/PGR4-ReGPU",
