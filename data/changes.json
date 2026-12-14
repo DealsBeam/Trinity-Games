@@ -2,6 +2,12 @@
  {
   "at": "2026-12-14",
   "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.233"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
   "repo": "OddTrie/MotorstormPCificRift",
   "tag": "v0.1.11"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "MormonFTP-hub/gt5-recomp",
   "tag": "v0.1.212"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "BytesNRust/spirited-drive",
-  "tag": "v0.16.0"
  }
 ]
