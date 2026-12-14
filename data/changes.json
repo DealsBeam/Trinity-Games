@@ -3,6 +3,12 @@
   "at": "2026-12-14",
   "type": "release",
   "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.234"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
   "tag": "v0.1.233"
  },
  {
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "nathanialf/ico-pc",
   "tag": "v0.12.2"
- },
- {
-  "at": "2026-12-08",
-  "type": "release",
-  "repo": "MormonFTP-hub/gt5-recomp",
-  "tag": "v0.1.212"
  }
 ]
