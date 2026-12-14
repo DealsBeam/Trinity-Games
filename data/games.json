@@ -382,8 +382,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Forza Motorsport 2 Native PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Forza Motorsport 2",
+  "summary": "Forza Motorsport 2 as a native Windows PC port by static recompilation of the Xbox 360 racing game for modern Windows PCs. Game files are not included; bring your own discs. A second Forza Motorsport 2 entry: Vulkan/Windows-only/unpatched, versus the approved ReGPU build.",
+  "buy": "https://www.amazon.com/s?k=Forza+Motorsport+2+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "0herculabs/hl360-forza3": {
   "repo": "0herculabs/hl360-forza3",
@@ -17858,8 +17874,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-29",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NeoTS2 (The Sims 2 Engine)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "The Sims 2",
+  "summary": "NeoTS2 is a new open-source 64-bit engine for The Sims 2 that loads game data from your existing installation and runs it on new code — Direct3D 12, Metal or Vulkan. You need your own copy (Ultimate/Legacy Collection or base game with packs); no game files are included. Distinct from the approved OpenTS2.",
+  "buy": "https://www.amazon.com/s?k=The+Sims+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "asobicodes/rac-rs": {
   "repo": "AsobiCodes/rac-rs",
@@ -21227,8 +21260,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GTA Stories Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Grand Theft Auto: Liberty City Stories",
+  "summary": "Liberty City Stories and Vice City Stories recompiled from PS2 to run natively on Windows, macOS, Linux, Android and iPhone/iPad, with a mod loader (the merged-world mode is Windows-only for now). Built on the approved gothamor/gta-vcs-recomp VCS base, adding all of LCS. Bring your own USA PS2 disc images.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+Liberty+City+Stories+PSP&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "batmahn/gbl-port": {
   "repo": "BatMahn/GBL-Port",
@@ -29891,8 +29944,26 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GoldenEye 007 XBLA PC Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "GoldenEye 007 (Xbox 360)",
+  "summary": "A Windows and Linux PC port of the unreleased GoldenEye 007 Xbox 360/XBLA remaster, built on SunJaycy's approved GoldenEye-Recomp with a Linux build, Plume renderer and native menu: widescreen to 4K at 60 FPS, classic and enhanced graphics, keyboard and mouse. Requires your own copy; no original files are included.",
+  "buy": "https://www.amazon.com/s?k=GoldenEye+007+Xbox+360+remaster&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "caiuscodes/hexic-hd-xbla-pc-recomp": {
   "repo": "CaiusCodes/Hexic-HD-XBLA-PC-Recomp",
@@ -60475,8 +60546,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenXW",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars: X-Wing",
+  "summary": "OpenXW is an open-source reimplementation of Star Wars: X-Wing for Windows, macOS and Linux, running the original game data natively and supporting both the 1994 Collector's CD-ROM and the 1998 Windows release (combinable when both are installed). Distinct from OpenXWA; no original content included.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+X-Wing+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "elyosh/openxwa": {
   "repo": "elyosh/OpenXWA",
@@ -60838,8 +60926,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "LittleBigPlanet 3 PC Port (LBPPC)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "LittleBigPlanet 3",
+  "summary": "LittleBigPlanet 3 running natively on PC (Windows, Linux and Steam Deck): LBPPC runs the PS4 game's own code directly on your processor as a native port, not an emulator, with community servers bringing back creating and sharing. Public beta 0.2.0; bring your own copy plus the 1.28 update.",
+  "buy": "https://www.amazon.com/s?k=LittleBigPlanet+3+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "en07z/itc-nx": {
   "repo": "EN07Z/itc-nx",
@@ -83792,8 +83898,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rusty MCLA (Midnight Club: Los Angeles)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Midnight Club: Los Angeles",
+  "summary": "Rusty MCLA is an unofficial PC port of Midnight Club: Los Angeles (Complete Edition) written in Rust: a new engine that reads the original game's own data from your copy of the disc and runs natively on Windows (Vulkan/DirectX 12). Early development; most of the game is in.",
+  "buy": "https://www.amazon.com/s?k=Midnight+Club+Los+Angeles+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "holeshisecret/calm-signal-core": {
   "repo": "Holeshisecret/calm-signal-core",
@@ -99727,8 +99849,28 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mother 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Mother 3",
+  "summary": "MOTHER 3 built with gbarecomp for Windows, Linux, Steam Deck and Android, with fan-translation patch support. Bring your own ROM and game files; the README states no game art ships in the repository.",
+  "buy": "https://www.amazon.com/s?k=Mother+3+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "josiahg2502-glitch/newsuperpaperbros": {
   "repo": "josiahg2502-glitch/NewSuperPaperBros",
@@ -99875,8 +100017,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tomodachi Life: Living the Dream Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Tomodachi Life: Living the Dream",
+  "summary": "Tomodachi Life: Living the Dream (Nintendo Switch) statically recompiled into a native program for Windows, Linux, Steam Deck and Android: the game's own code is translated to C and compiled for your PC with no emulator underneath. Nothing of the game is in the repo or releases; build from your own dump.",
+  "buy": "https://www.amazon.com/s?k=Tomodachi+Life+Living+the+Dream+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "josiahjack/citadel": {
   "repo": "JosiahJack/Citadel",
@@ -118167,8 +118329,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "B3-Express (Bayonetta 3)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Bayonetta 3",
+  "summary": "B3-Express runs Bayonetta 3 v1.2.0 natively on Windows through ScarletNX static recompilation, with an NVN renderer on Vulkan and a friendly launcher, aiming for butter-smooth 60 FPS. No game files are included; bring your own dump.",
+  "buy": "https://www.amazon.com/s?k=Bayonetta+3+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.2.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "luxbiter/kartgpdecomp": {
   "repo": "luxbiter/kartgpdecomp",
@@ -121317,8 +121496,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Inhale (Kirby and the Forgotten Land)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Kirby and the Forgotten Land",
+  "summary": "Inhale runs Kirby and the Forgotten Land natively on Windows and Linux without emulation, turning your own copy into a native program. It requires the Switch 2 Edition + Star-Crossed World build; the repository contains no game code or data and no keys.",
+  "buy": "https://www.amazon.com/s?k=Kirby+and+the+Forgotten+Land+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "NSW2 Edition v65536",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "mario910/buzz-quizworld-recomp": {
   "repo": "mario910/buzz-quizworld-recomp",
@@ -121701,8 +121898,24 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Urban Assault Engine Reimplementation (UA_source)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Urban Assault",
+  "summary": "UA_source is an open-source reimplementation of the Urban Assault engine (GPLv2, SDL2/OpenGL) replacing the original engine for Windows and Linux. You need a copy of the original game files to play; the tree is clean of publisher assets.",
+  "buy": "https://www.amazon.com/s?k=Urban+Assault+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mark20142026/cadence": {
   "repo": "mark20142026/cadence",
@@ -152223,8 +152436,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Gears of War: Judgment PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Gears of War: Judgment",
+  "summary": "Gears of War: Judgment (Xbox 360, People Can Fly, 2013) as a native Windows build by statically recompiling the original game code to x64 on the ReXGlue SDK, with keyboard/mouse look, unlockable frame rate and FSR. Your own Xbox 360 copy is required; no game data included.",
+  "buy": "https://www.amazon.com/s?k=Gears+of+War+Judgment+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "overkilllabs3/perfectdark-switch2": {
   "repo": "OverkillLabs3/perfectdark-switch2",
@@ -161600,8 +161829,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWE '13 Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "WWE '13",
+  "summary": "An unofficial static recompilation of the Xbox 360 version of WWE '13 for 64-bit Windows and Linux: the original PowerPC code is translated ahead of time to C++ on the ReXGlue SDK (not an emulator). You must own a legally obtained copy and supply the game files yourself (title update 2.0.1.0 required).",
+  "buy": "https://www.amazon.com/s?k=WWE+13+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "gameVersion": "TU 2.0.1.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "promethendev/wwe2k14-recomp": {
   "repo": "PromethenDev/wwe2k14-recomp",
@@ -168321,8 +168569,26 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ReflectionHLE",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Wolfenstein 3D",
+  "summary": "ReflectionHLE is a set of Chocolate-Doom-inspired source ports on a common SDL backend for Windows, Linux and macOS: Keen Dreams, Catacomb 3-D and The Catacomb Adventure Series, Wolfenstein 3D (with Spear of Destiny and Super 3-D Noah's Ark), and BioMenace. Original game data is obtained separately.",
+  "buy": "https://www.amazon.com/s?k=Wolfenstein+3D+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "refreshing-lemonade/megaman3-disassembly": {
   "repo": "refreshing-lemonade/megaman3-disassembly",
@@ -170535,8 +170801,28 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Bomberman Hero: Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Bomberman Hero",
+  "summary": "Bomberman Hero: Recompiled statically recompiles Bomberman Hero with N64: Recompiled and the RT64 renderer into a native port with many new features, enhancements and extensive mod support, for Windows, Linux, macOS and Steam Deck (US 1.0 ROM only). The repository and releases do not contain game assets.",
+  "buy": "https://www.amazon.com/s?k=Bomberman+Hero+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "NTSC-U 1.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "revosucks/cv64recomp": {
   "repo": "RevoSucks/CV64Recomp",
@@ -178563,8 +178849,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Marvel Ultimate Alliance Bundle Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Marvel Ultimate Alliance",
+  "summary": "Marvel Ultimate Alliance, Gold Edition and Marvel Ultimate Alliance 2 (Xbox 360) running natively on Windows, and experimentally on Linux and Steam Deck, through static recompilation in one bundle with the TRG launcher. No game files are included; bring your own disc images.",
+  "buy": "https://www.amazon.com/s?k=Marvel+Ultimate+Alliance+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "saulob/odin-sphere-leifthrasir-pc": {
   "repo": "saulob/odin-sphere-leifthrasir-pc",
@@ -178648,8 +178952,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Street Fighter II Turbo HD Remix PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Super Street Fighter II Turbo HD Remix",
+  "summary": "Super Street Fighter II Turbo HD Remix (Xbox Live Arcade) running natively on Windows, and experimentally on Linux and Steam Deck, through static recompilation, with online play, the TRG launcher and modern PC options. No game files are included; bring your own XBLA package.",
+  "buy": "https://www.amazon.com/s?k=Super+Street+Fighter+II+Turbo+HD+Remix+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "saulob/tmnt-turtles-in-time-reshelled-recompiled": {
   "repo": "saulob/tmnt-turtles-in-time-reshelled-recompiled",
@@ -187891,8 +188213,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super3DX+ (Wangan Midnight Maximum Tune 3DX+)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Wangan Midnight Maximum Tune 3DX+",
+  "summary": "Super3DX+ is an accessibility-focused native port of Wangan Midnight Maximum Tune 3DX+ based on the Re3DX+ static recompilation work, with the player rebuilt on SDL2: unlocked framerates, online play and force-feedback wheels on Windows, Linux, macOS and Android. Japan and Export versions supported.",
+  "buy": "https://www.amazon.com/s?k=Wangan+Midnight+Maximum+Tune+3DX+Plus+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "smolkrieger/nuclear-neighbor": {
   "repo": "smolkrieger/nuclear-neighbor",
@@ -206514,8 +206854,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CyPort (Cyberpunk 2077 on iOS)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Cyberpunk 2077",
+  "summary": "CyPort runs your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad — no emulation, no streaming: the Apple Silicon Mac build runs directly on iOS/iPadOS, built on your Mac from that copy. It contains no game files.",
+  "buy": "https://www.amazon.com/s?k=Cyberpunk+2077+PC&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "GOG Mac 2.3.1 / 2.5 / 2.51",
+  "verifiedAt": "2026-12-14"
  },
  "thisisakill/chronoret": {
   "repo": "ThisIsAkill/ChronoRET",
@@ -212364,8 +212720,28 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Burnout 3: Takedown Native Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Burnout 3: Takedown",
+  "summary": "Burnout 3: Takedown as a real PC program for Windows, Linux and macOS: widescreen, high frame rates, modern controllers and mods with the PS2 physics unchanged. No emulator and no PS2 code; your own PS2 disc is required (US SLUS-21050 only) and the repository ships no game data.",
+  "buy": "https://www.amazon.com/s?k=Burnout+3+Takedown+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "NTSC-U SLUS-21050",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "u2-bot/udpre": {
   "repo": "u2-bot/uDPRE",
@@ -219779,8 +220155,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "War1gus (Warcraft: Orcs & Humans)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Warcraft: Orcs & Humans",
+  "summary": "War1gus is a re-implementation of Warcraft: Orcs & Humans on the Stratagus engine for Windows, macOS and Linux, with modern mouse controls, named groups, more multiplayer factions, a map editor and multiple towns. Graphics and sounds come from your original game, extracted by the importer.",
+  "buy": "https://www.amazon.com/s?k=Warcraft+Orcs+and+Humans+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "wargus/wargus": {
   "repo": "Wargus/wargus",
@@ -220973,8 +221366,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fight Night Champion Reborn",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Fight Night Champion",
+  "summary": "FNC Reborn is an unofficial native Windows port of Fight Night Champion (Xbox 360, 2011): the PowerPC code is statically recompiled to x86-64 with ReXGlue. Playable — menus, Fight Now, Legacy and Champion modes and saving all work. The repository contains no game code or data; build from your own disc.",
+  "buy": "https://www.amazon.com/s?k=Fight+Night+Champion+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "whompay/godfatherreborn": {
   "repo": "whompay/GodfatherReborn",
@@ -222738,8 +223147,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "HarmonyRecomp (Castlevania: Harmony of Despair)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Castlevania: Harmony of Despair",
+  "summary": "HarmonyRecomp statically recompiles Castlevania: Harmony of Despair (Xbox Live Arcade, title ID 58410A7A) for Windows, Linux and Steam Deck on the ReXGlue SDK, modelled on NocturneRecomp: the default.xex and character modules' PowerPC code is translated to C++ at build time. No game code or data in the repo.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Harmony+of+Despair+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "wrsuperboy/uepal": {
   "repo": "wrsuperboy/UEPAL",
