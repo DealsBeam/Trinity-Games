@@ -2007,8 +2007,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tenchu Z Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Tenchu Z",
+  "summary": "A native Windows and Linux x64 port of Tenchu Z (Xbox 360) by static recompilation, modelled on The Darkness Recomp: the 360 executable is translated ahead of time to C++ with XenonRecomp and linked against a native runtime. Bring your own disc; no game data included.",
+  "buy": "https://www.amazon.com/s?k=Tenchu+Z+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "8bitninja64/the-punisher-uncensored-recomped": {
   "repo": "8bitninja64/The-Punisher-Uncensored-Recomped",
@@ -2581,8 +2599,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Knack PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Knack",
+  "summary": "A native PC port of Knack (PlayStation 4, 2013) for Windows 10/11 and Linux in the style of bbport: the game's x86-64 code runs directly with a PS4 runtime and the shadPS4 Vulkan video core (no CPU emulator). Started as a copy of the approved wipeout_pc.",
+  "buy": "https://www.amazon.com/s?k=Knack+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "abdelmoumendeghbouche/wipeout_pc": {
   "repo": "AbdelmoumenDeghbouche/wipeout_pc",
@@ -26591,8 +26625,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Souls of the Reaper (Diablo III)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Diablo III",
+  "summary": "An Xbox 360 to PC port of Diablo III on the ReXGlue SDK (AOT PowerPC to x64 C++ recompiler with a Xenia-based kernel HLE), playable and stable with faithful ROV and fast RTV render paths. The first launch asks for your own Xbox 360 ISO; nothing is shipped in the repository.",
+  "buy": "https://www.amazon.com/s?k=Diablo+III+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "bosco270/naruto_recomp": {
   "repo": "bosco270/Naruto_recomp",
@@ -60770,8 +60820,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenXvT",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars: X-Wing vs. TIE Fighter",
+  "summary": "OpenXvT is an open-source reimplementation of Star Wars: X-Wing vs. TIE Fighter (1997) and its Balance of Power expansion for Windows, macOS and Linux, running the original game data natively with optional modern enhancements. It includes no original content.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+X-Wing+vs+TIE+Fighter+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "elyosh/openxw": {
   "repo": "elyosh/OpenXW",
@@ -61290,8 +61357,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Persona 3 Portable 3DS",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "Persona 3 Portable",
+  "summary": "Persona 3 Portable (ULUS-10512, North American release) running natively on New 3DS / New 2DS XL: the game's code statically recompiled to C++ on a small PSP kernel layer (not a general PSP emulator). Playable but early: 30 fps with sound through the first days and first battle; later parts mostly untested.",
+  "buy": "https://www.amazon.com/s?k=Persona+3+Portable+PSP&tag=indkin-20",
+  "hosts": [
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "endless-sky/endless-sky": {
   "repo": "endless-sky/endless-sky",
@@ -74584,8 +74667,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Capcom vs. SNK 2 Decompilation",
+  "type": "decomp",
+  "platform": "Arcade",
+  "original": "Capcom vs. SNK 2",
+  "summary": "A 100% byte-matching decompilation of Capcom vs. SNK 2 for NAOMI arcade and Dreamcast: one source builds three byte-identical releases (JP/US arcade, Japanese Dreamcast), with PC, Linux, 3DS, PSP and MiSTer ports playing from your own disc. AI-assisted, with Capcom's symbols reused where the PS2 program kept them.",
+  "buy": "https://www.amazon.com/s?k=Capcom+vs+SNK+2+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "gibletto/mvc2-naomi-dc": {
   "repo": "gibletto/mvc2-naomi-dc",
@@ -88052,8 +88151,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Hollow Knight Dual Screen (Android)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Hollow Knight",
+  "summary": "A native Android port of Hollow Knight (GOG/Steam v1.5.12620 Voidheart) for the AYN Thor dual-screen handheld: a same-version Unity rebuild provisioned from your own copy, with the patch applier compiled into the APK so no PC step is needed. Distinct from the approved PS Vita port.",
+  "buy": "https://www.amazon.com/s?k=Hollow+Knight+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "ignacioleivap/m12-nx": {
   "repo": "IgnacioLeivaP/m12-nx",
@@ -97995,8 +98109,24 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart 64 Dreamcast",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mario Kart 64",
+  "summary": "A Sega Dreamcast port of the Mario Kart 64 decompilation, with hardware-mixed audio, a raw PowerVR Fast3D backend and 30 fps 4-player with music. You upload your own ROM and download a CDI. The tree inherits upstream mk64's pre-extracted track blend zip, identical to the approved upstream project's.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Dreamcast"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jnmartin84/oot-dc": {
   "repo": "jnmartin84/oot-dc",
@@ -143920,8 +144050,26 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-12-10",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shizzo3 (Dead or Alive 3)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Dead or Alive 3",
+  "summary": "A native PC port of Dead or Alive 3 (Xbox) for Windows, macOS and Linux, built by static recompilation with a hand-written runtime and a goal of rewriting it into readable source. It ships no game files: your own copy of the game is required (optional swimsuit data is built from your own ShizzoX game disc).",
+  "buy": "https://www.amazon.com/s?k=Dead+or+Alive+3+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "norain211/shizzox": {
   "repo": "NoRain211/ShizzoX",
@@ -144990,8 +145138,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SMB Vanilla",
+  "type": "decomp",
+  "platform": "NES",
+  "original": "Super Mario Bros.",
+  "summary": "An accurate, human-readable C decompilation and SDL port of the NES games Super Mario Bros. and Super Mario Bros.: The Lost Levels (SMB2 Japan), with structured C and named functions. Build 0.1.0; the only binary asset in the tree is a docs screenshot.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Bros+NES&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "nukeykt/nblood": {
   "repo": "NBlood/NBlood",
@@ -163945,8 +164108,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NHL Legacy Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "NHL Legacy Edition",
+  "summary": "A native Windows PC port of NHL Legacy (Xbox 360) made by static recompilation with ReXGlue: the original code is translated into a native Windows executable rather than emulated, with modern rendering on top. No game content is shipped.",
+  "buy": "https://www.amazon.com/s?k=NHL+Legacy+Edition+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "puddz/astralchain-pc": {
   "repo": "Puddz/AstralChain-PC",
@@ -166988,8 +167169,21 @@
    "topic:decompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Persona 4 Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Persona 4",
+  "summary": "A work-in-progress matching decompilation of Persona 4 (PS2, USA v1.00 SLUS_217.82) aiming at readable C that compiles to the original machine code; unfinished functions still use retail assembly. Not a PC port: it ships no game executable or disc assets.",
+  "buy": "https://www.amazon.com/s?k=Persona+4+PlayStation+2&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "rainbowcookie32/rusty-psn": {
   "repo": "RainbowCookie32/rusty-psn",
@@ -188702,8 +188896,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Blast Corps: Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Blast Corps",
+  "summary": "Blast Corps: Recompiled statically recompiles Blast Corps with N64: Recompiled and the RT64 renderer into a native port with enhancements and extensive mod support, for Windows, Linux and macOS. No Gen-AI was used. The repository and releases contain no game assets.",
+  "buy": "https://www.amazon.com/s?k=Blast+Corps+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "slavich33/gta-v-native-ios": {
   "repo": "slavich33/gta-v-native-ios",
