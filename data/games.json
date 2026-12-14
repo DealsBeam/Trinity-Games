@@ -630,7 +630,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:34:31Z",
+  "pushedAt": "2026-12-14T03:46:08Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -2538,7 +2538,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:38:55Z",
+  "pushedAt": "2026-12-14T03:46:41Z",
   "license": null,
   "release": null,
   "sources": [
@@ -19902,7 +19902,7 @@
   "stars": 8976,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T16:34:00Z",
+  "pushedAt": "2026-12-14T03:45:18Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "2127.1.1",
@@ -24734,7 +24734,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:35:24Z",
+  "pushedAt": "2026-12-14T03:44:49Z",
   "license": "MIT",
   "release": {
    "tag": "v0.846",
@@ -30765,7 +30765,7 @@
   "stars": 2986,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:09:46Z",
+  "pushedAt": "2026-12-14T03:46:46Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "forge-2.0.16",
@@ -50365,7 +50365,7 @@
   "stars": 166,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:58:28Z",
+  "pushedAt": "2026-12-14T03:46:53Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.3",
@@ -50386,7 +50386,7 @@
   "stars": 166,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:58:28Z",
+  "pushedAt": "2026-12-14T03:44:46Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.3",
@@ -55679,7 +55679,7 @@
   "stars": 9,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:17:07Z",
+  "pushedAt": "2026-12-14T03:45:51Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v0.7.5",
@@ -57768,7 +57768,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6518,
+  "stars": 6519,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:21:55Z",
@@ -63714,7 +63714,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:17:12Z",
+  "pushedAt": "2026-12-14T03:46:43Z",
   "license": "BSD-3-Clause",
   "release": null,
   "sources": [
@@ -101446,7 +101446,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:35:30Z",
+  "pushedAt": "2026-12-14T03:45:39Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -104505,7 +104505,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:41:15Z",
+  "pushedAt": "2026-12-14T03:44:54Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -108166,7 +108166,7 @@
   "stars": 362,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:23:23Z",
+  "pushedAt": "2026-12-14T03:42:56Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.3.0",
@@ -114250,7 +114250,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 10076,
+  "stars": 10077,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T16:22:09Z",
@@ -140740,7 +140740,7 @@
   "stars": 1158,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:23:50Z",
+  "pushedAt": "2026-12-14T03:46:25Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1020",
@@ -143450,7 +143450,7 @@
   "stars": 308,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:52:03Z",
+  "pushedAt": "2026-12-14T03:44:37Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "12.4.0",
@@ -146694,7 +146694,7 @@
   "stars": 416,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:40:13Z",
+  "pushedAt": "2026-12-14T03:43:59Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -153620,7 +153620,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:41:32Z",
+  "pushedAt": "2026-12-14T03:46:09Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -159270,11 +159270,11 @@
   "stars": 121,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:32:18Z",
+  "pushedAt": "2026-12-14T03:45:37Z",
   "license": "MIT",
   "release": {
-   "tag": "v20261214-0943",
-   "date": "2026-12-14T00:45:55Z"
+   "tag": "v20261214-1244",
+   "date": "2026-12-14T03:45:37Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -160705,7 +160705,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:34:09Z",
+  "pushedAt": "2026-12-14T03:45:09Z",
   "license": null,
   "release": null,
   "sources": [
@@ -161636,7 +161636,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:40:18Z",
+  "pushedAt": "2026-12-14T03:43:25Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.7.1",
@@ -161682,7 +161682,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:40:18Z",
+  "pushedAt": "2026-12-14T03:43:25Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.25.1",
@@ -176274,7 +176274,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:42:35Z",
+  "pushedAt": "2026-12-14T03:46:59Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -177326,7 +177326,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:39:43Z",
+  "pushedAt": "2026-12-14T03:44:28Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -186406,7 +186406,7 @@
   "stars": 161,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T09:11:08Z",
+  "pushedAt": "2026-12-14T03:45:37Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -191549,7 +191549,7 @@
   "stars": 105,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T12:02:48Z",
+  "pushedAt": "2026-12-14T03:44:51Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.4.1",
@@ -199432,7 +199432,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:29:57Z",
+  "pushedAt": "2026-12-14T03:44:38Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -201169,7 +201169,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:29:41Z",
+  "pushedAt": "2026-12-14T03:46:33Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -204904,7 +204904,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:22:39Z",
+  "pushedAt": "2026-12-14T03:43:25Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2026.12.09-2",
@@ -211254,7 +211254,7 @@
   "stars": 57,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T23:01:33Z",
+  "pushedAt": "2026-12-14T03:44:20Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -224289,7 +224289,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:59:39Z",
+  "pushedAt": "2026-12-14T03:46:08Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -225633,7 +225633,7 @@
   "stars": 1260,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:31:31Z",
+  "pushedAt": "2026-12-14T03:43:28Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -225790,7 +225790,7 @@
   "stars": 1260,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T03:31:31Z",
+  "pushedAt": "2026-12-14T03:43:28Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
