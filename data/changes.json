@@ -3,6 +3,18 @@
   "at": "2026-12-14",
   "type": "release",
   "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+  "tag": "v20261215-0001"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "kirby-letsgo/oracles-decomp",
+  "tag": "v1.0.18"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
   "tag": "v20261214-2333"
  },
  {
@@ -1186,17 +1198,5 @@
   "type": "release",
   "repo": "YuutaTsubasa/Free-Riders-Recompiled",
   "tag": "v0.10.79"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "thefixinhixon/woohoo-flight-school",
-  "tag": "v0.1.3"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "Ramasanjaya22/SkywardRecomp",
-  "tag": "v0.9.0"
  }
 ]
