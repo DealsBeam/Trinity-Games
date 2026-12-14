@@ -26660,8 +26660,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Cha-Cha (Monster Hunter 3 Ultimate Recomp)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii U",
+  "original": "Monster Hunter 3 Ultimate",
+  "summary": "Cha-Cha recompiles Monster Hunter 3 Ultimate (Wii U) statically for Windows and Linux, with an experimental Android build. Bring your own US copy plus the v32 update; no game files are included (docs images only in tree).",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+3+Ultimate+Wii+U&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "boykopovar/anyps5": {
   "repo": "boykopovar/AnyPS5",
@@ -67386,8 +67405,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Gears of War 3 Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Gears of War 3",
+  "summary": "Gears of War 3 (Xbox 360) statically recompiled to native Windows x64 with the ReXGlue SDK — bring your own copy, no game files are included (tree PNGs are own keyboard glyphs/fonts). Work in progress.",
+  "buy": "https://www.amazon.com/s?k=Gears+of+War+3+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "flloko/mega-man-x4-n64": {
   "repo": "FLLOKO/Mega-Man-X4-N64",
@@ -67980,8 +68015,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Soul Reaverse (Soul Reaver Decompilation)",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Legacy of Kain: Soul Reaver",
+  "summary": "Soul Reaverse reconstructs the source code of Legacy of Kain: Soul Reaver (1999) from MIPS to C by disassembling a pre-release prototype build whose debugging symbols ease the reversal. The tree is src/asm only with no game assets (one docs screenshot).",
+  "buy": "https://www.amazon.com/s?k=Legacy+of+Kain+Soul+Reaver+PlayStation&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "fngarvin/nsdiablo3decomp": {
   "repo": "FNGarvin/NSDiablo3Decomp",
@@ -69344,8 +69392,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "FreeGish (Gish)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Gish",
+  "summary": "FreeGish is a free version of Gish (Cryptic Sea / Edmund McMillen) from its 2010 open-sourced code with a community-made replacement datapack — the original assets were never released — playing campaign levels (including the added multiplayer features) on Windows, Linux and macOS.",
+  "buy": "https://www.amazon.com/s?k=Gish+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "freelancerdecomp/freelancer-decomp": {
   "repo": "FreelancerDecomp/Freelancer-Decomp",
@@ -75570,8 +75635,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Bros. 35 Recomp (bros35)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Super Mario Bros. 35",
+  "summary": "bros35 natively recompiles Super Mario Bros. 35 for Windows, macOS, Linux and Steam Deck, with an experimental Android build. The tree ships only launcher-icon PNGs; your own dump is required.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Bros+35+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "gminustwo/mgs-snakes": {
   "repo": "gminustwo/mgs-snakes",
@@ -76272,8 +76357,24 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Quest IV Recompiled",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo DS",
+  "original": "Dragon Quest IV: Chapters of the Chosen",
+  "summary": "Dragon Quest IV (Nintendo DS) as a native Windows version built from its decompilation — no emulator — with HD rendering, both screens joined into one 16:9 picture, the mobile version's sound and party chat in every language. Every game resource is packed inside the executable; you supply the ROM/OBB.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Quest+IV+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "goldoire/pokeemerald-dualscreen": {
   "repo": "Goldoire/pokeemerald-dualscreen",
@@ -92215,8 +92316,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Yakuza Kenzan Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Like a Dragon: Kenzan!",
+  "summary": "Like a Dragon: Kenzan! (PS3, BLJM60064) recompiled into a real PC program for Linux and Windows with ps3recomp and Vulkan rendering, in English (fan translation) or Japanese, at 30/60/120 FPS options. No emulator while you play; no game data included, own disc required.",
+  "buy": "https://www.amazon.com/s?k=Yakuza+Kenzan+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "ivandersonbordin/handkerchief-vita": {
   "repo": "IvandersonBordin/handkerchief-vita",
@@ -99341,8 +99460,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Naruto: The Broken Bond Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Naruto: The Broken Bond",
+  "summary": "Naruto: The Broken Bond — Recomp is a static recompilation for PC powered by ReXGlue, with native Direct3D 12 and Vulkan renderers, a setup screen, in-game menus and streamed-audio fixes, for Windows and Linux. Bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Naruto+The+Broken+Bond+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "jorjbarbosa/naruto-rise-recomp": {
   "repo": "jorjbarbosa/naruto-rise-recomp",
@@ -102562,8 +102698,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Digimon World Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Digimon World",
+  "summary": "A work-in-progress decompilation of Digimon World for PS1: dump your original USA ISO, supply CodeWarrior for PlayStation Release 4 (cc_mips.dll, copied to bin/cc_mips/cc_mips_40.dll), and build with the mipsel toolchain on Linux. No assets are shipped.",
+  "buy": "https://www.amazon.com/s?k=Digimon+World+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "k-r0zen/unwiished-recomp": {
   "repo": "K-r0zen/Unwiished-Recomp",
@@ -111808,8 +111959,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "TwinEngine (Little Big Adventure 1)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Little Big Adventure (Relentless: Twinsen's Adventure)",
+  "summary": "TwinEngine is a complete rewrite of the original Little Big Adventure engine (started 2002, now with original sources available) for Windows, Linux and macOS, also forked into ScummVM. Original game data is not shipped (docs images only).",
+  "buy": "https://www.amazon.com/s?k=Little+Big+Adventure+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "lcerd/minecraft-xbox-360-decompilation": {
   "repo": "LCERD/Minecraft-Xbox-360-Decompilation",
@@ -125240,8 +125408,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Re-Cherry (Lollipop Chainsaw)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Lollipop Chainsaw",
+  "summary": "Re-Cherry recompiles Lollipop Chainsaw (Xbox 360) with ReXGlue for Windows and Linux: install the SDK, dump your own ISO into the (empty) assets folder, and build locally. Tree assets are only gitignore placeholders.",
+  "buy": "https://www.amazon.com/s?k=Lollipop+Chainsaw+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "maxevans60/cm0102-bosman-edition": {
   "repo": "maxevans60/cm0102-bosman-edition",
@@ -130191,8 +130375,26 @@
    "native-ports"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resistance 2 PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Resistance 2",
+  "summary": "Resistance 2 as a native Windows port by static recompilation (ps3recomp): the PS3 PowerPC and SPU code is translated to C/C++ (no CPU emulation) with an RPCS3-based Vulkan renderer, DLSS/FSR and frame generation. Beta — every chapter played, campaign not yet completed in one run; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Resistance+2+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "miroslavdanutalexandru-alt/resistance3port": {
   "repo": "miroslavdanutalexandru-alt/Resistance3Port",
@@ -134498,8 +134700,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart: Super Circuit Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Mario Kart: Super Circuit",
+  "summary": "Mario Kart: Super Circuit Recomp is an experimental preview static recompilation for Windows and Linux (optional 60 FPS, adaptive widescreen and higher internal resolution mods), a byproduct of developing the gbarecomp framework. ROM and GBA BIOS are explicitly not included; expect rough edges.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+Super+Circuit+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "mstan/mariotennisvirtualboyrecomp": {
   "repo": "mstan/MarioTennisVirtualBoyRecomp",
@@ -162483,8 +162703,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "AlbaRecomp (Final Fantasy XIII-2)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Final Fantasy XIII-2",
+  "summary": "AlbaRecomp builds a native port of FINAL FANTASY XIII-2 on your own computer from your own Steam copy, targeting Windows, Linux (ARM64 supported) and macOS, with a Steam Deck (SteamOS) launcher install path like its sister project WhiteRecomp.",
+  "buy": "https://www.amazon.com/s?k=Final+Fantasy+XIII-2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "ps4star/weissrecomp": {
   "repo": "ps4star/WeissRecomp",
@@ -179342,8 +179582,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Hard Corps: Uprising PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Hard Corps: Uprising",
+  "summary": "Hard Corps: Uprising, the Xbox 360 XBLA Contra spin-off, running natively on Windows, and experimentally on Linux and Steam Deck, through static recompilation with the TRG launcher and modern PC options. No game files are included; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Hard+Corps+Uprising+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "saulob/jurassic-park-trespasser-recomp": {
   "repo": "saulob/jurassic-park-trespasser-recomp",
@@ -194618,8 +194876,26 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Konami Viper Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Thrill Drive 2",
+  "summary": "Konami Viper statically recompiles Konami's Viper arcade games — Thrill Drive 2, GTI Club 2, Xtrial Racing, Code One Dispatch and Jurassic Park III — to native PC ports for Windows, Linux and macOS. No game data is included (roms/ holds only README placeholders; PNGs are docs screenshots).",
+  "buy": "https://www.amazon.com/s?k=Thrill+Drive+2+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "spitzdano/aidynrechronicled": {
   "repo": "spitzdano/AidynReChronicled",
@@ -205027,8 +205303,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "UltraCombo (Killer Instinct Arcade Ports)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Killer Instinct",
+  "summary": "UltraCombo natively ports the Killer Instinct arcade games (KI 1994 and KI2 1996, one program) for Windows and Linux: the arcade code is translated to C for your PC (Midway DCS sound + IDE disk around it emulated), plus save states, training mode and rollback netplay. No game files included; own ROM/CHD required.",
+  "buy": "https://www.amazon.com/s?k=Killer+Instinct+arcade+1994&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "thefixinhixon/vectorrecomp": {
   "repo": "thefixinhixon/VectorRecomp",
@@ -217952,8 +218244,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Far Cry Instincts Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Far Cry Instincts",
+  "summary": "Far Cry Instincts (2005) and Far Cry Instincts: Evolution (2006, original Xbox) built as a native Windows port by statically recompiling the code from a disc image to C ahead of time (Steam Deck via Proton). Fully playable. No original code/data/assets in repo; disc required.",
+  "buy": "https://www.amazon.com/s?k=Far+Cry+Instincts+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "vincentdevreede/opentim": {
   "repo": "Vincentdevreede/opentim",
@@ -223619,8 +223928,27 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Panzer Dragoon Orta Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Panzer Dragoon Orta",
+  "summary": "Panzer Dragoon Orta (2002 Xbox) recompiled and ported natively to Windows, Linux and Android by statically recompiling the Xbox code with xboxrecomp (own SDL3 graphics/audio/input). Beta: the whole game plays through, mostly with frame-interpolation issues above 60 fps. No game data included; own copy required.",
+  "buy": "https://www.amazon.com/s?k=Panzer+Dragoon+Orta+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "wootbeer/paxdino": {
   "repo": "wootbeer/PaxDino",
@@ -231387,8 +231715,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Party 4 Native Port (PartyBoard)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo GameCube",
+  "original": "Mario Party 4",
+  "summary": "Mario Party 4, natively on PC, phone and Meta Quest, with online play for up to four players: Party Board is a native port built on the approved mariopartyrd/marioparty4 decompilation (not an emulator) for Windows, Linux, macOS and Android. No game assets in repo; own disc image required.",
+  "buy": "https://www.amazon.com/s?k=Mario+Party+4+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "zeranemesis/sms-port": {
   "repo": "zeranemesis/sms-port",
