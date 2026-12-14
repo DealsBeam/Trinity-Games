@@ -3365,7 +3365,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "acreteam/afe-decomp": {
   "repo": "ACreTeam/afe-decomp",
@@ -10340,7 +10343,10 @@
    "Windows"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-09",
+  "requires": [
+   "dump"
+  ]
  },
  "alvaro8317/mgs-portable-ops-pc-port": {
   "repo": "Alvaro8317/mgs-portable-ops-pc-port",
@@ -21542,7 +21548,9 @@
   "summary": "A static recompilation of Project Gotham Racing 4 for the Xbox 360, running natively on PC and SteamOS. It supports widescreen and DLC, and requires your own disc dump and title update files.",
   "buy": "https://www.amazon.com/s?k=Project+Gotham+Racing+4+Xbox+360&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -22565,6 +22573,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22587,28 +22617,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -22714,7 +22722,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "bfbbdecomp/tssm": {
   "repo": "bfbbdecomp/tssm",
@@ -30899,7 +30910,9 @@
   "original": "Pokémon Legends: Arceus",
   "summary": "An amateur static recompilation of Pokémon Legends: Arceus for PC. It requires your own game files, ships none of them, and aims to run the Switch adventure natively with ongoing optimization.",
   "buy": "https://www.amazon.com/s?k=Pokemon+Legends+Arceus+Nintendo+Switch&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "playable",
   "requires": [
    "dump"
@@ -34804,7 +34817,10 @@
   "original": "DOOM",
   "summary": "Chocolate Doom is a conservative source port of DOOM that aims to reproduce the original game's behaviour and limits. It supports the classic Doom games and adds accurate multiplayer, demo compatibility and modern system support without changing the gameplay.",
   "buy": "https://www.amazon.com/s?k=DOOM+1993+PC&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "macOS"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -38536,7 +38552,10 @@
    "macOS"
   ],
   "playability": "partial",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "none"
+  ]
  },
  "colorsgatethrive/gta6-pc-port-research": {
   "repo": "ColorsGateThrive/GTA6-PC-Port-Research",
@@ -50482,7 +50501,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "diasurgical/devilutionx": {
   "repo": "diasurgical/DevilutionX",
@@ -52069,7 +52091,10 @@
    "Windows"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "dklunatic/beach-spikers-pc": {
   "repo": "DKLunatic/beach-spikers-pc",
@@ -52601,7 +52626,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "doldecomp/mkdd": {
   "repo": "doldecomp/mkdd",
@@ -52635,7 +52663,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "doldecomp/mkw": {
   "repo": "doldecomp/mkw",
@@ -52686,7 +52717,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "doldecomp/sadx": {
   "repo": "doldecomp/sadx",
@@ -52743,7 +52777,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "doldecomp/sonicriders": {
   "repo": "doldecomp/sonicriders",
@@ -52800,7 +52837,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "domazinus/cbfd-switch": {
   "repo": "DomazinUS/CBFD-Switch",
@@ -53419,7 +53459,10 @@
    "Nintendo Switch (homebrew)"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "doutorraposo/moonpearl": {
   "repo": "DoutorRaposo/moonpearl",
@@ -53518,7 +53561,10 @@
    "macOS"
   ],
   "playability": "partial",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "dpo007/psdrugwars": {
   "repo": "dpo007/psDrugWars",
@@ -56611,7 +56657,10 @@
   ],
   "playability": "playable",
   "verifiedAt": "2026-12-08",
-  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20",
+  "requires": [
+   "dump"
+  ]
  },
  "ectrc/dishonoredrecompiled": {
   "repo": "ectrc/dishonoredrecompiled",
@@ -63734,7 +63783,10 @@
   "buy": "https://www.amazon.com/s?k=Another+World+Out+of+This+World+PC&tag=indkin-20",
   "hosts": [],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "fabio-fja/we2002recompiled": {
   "repo": "Fabio-FJA/WE2002Recompiled",
@@ -66890,7 +66942,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Sega+Dreamcast+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "fmil95/recvx-decomp": {
   "repo": "AshfordFamily/recvx-decomp",
@@ -71932,7 +71987,10 @@
    "Linux"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "generalatrox/phantomcrash_xbox_nativeport": {
   "repo": "Phangrade-Ports/PhantomCrash_Xbox_NativePort",
@@ -72167,7 +72225,10 @@
    "Windows"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "gensokyoclub/th08": {
   "repo": "GensokyoClub/th08",
@@ -72554,29 +72615,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72617,6 +72655,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -79686,7 +79747,10 @@
    "Windows"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "haseebullahbutt/ra2-linux": {
   "repo": "HaseebUllahButt/ra2-linux",
@@ -86764,7 +86828,14 @@
   "original": "Heroes of Might and Magic II",
   "summary": "fheroes2 recreates the Heroes of Might and Magic II engine from scratch. It runs the original game's data with higher resolutions, improved AI, bug fixes and optional quality-of-life features.",
   "buy": "https://www.amazon.com/s?k=Heroes+of+Might+and+Magic+II+PC&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "Nintendo Switch (homebrew)",
+   "PlayStation Vita (homebrew)"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -88918,7 +88989,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "inspectredc/fzerox-expansion-kit": {
   "repo": "inspectredc/fzerox-expansion-kit",
@@ -103311,7 +103385,10 @@
    "Android"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "kelvin-quida/rock-band-recomp": {
   "repo": "kelvin-quida/rock-band-recomp",
@@ -105552,7 +105629,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "kirby-letsgo/tintin-prisoners-decomp": {
   "repo": "kirby-letsgo/tintin-prisoners-decomp",
@@ -108485,7 +108565,11 @@
   "original": "Vangers",
   "summary": "A Rust reimplementation of Vangers with native hardware-accelerated graphics. It recreates the 1998 game's mechouses, terrain and behavior, and needs the original game's data to play; none is included in the repository.",
   "buy": "https://www.amazon.com/s?k=Vangers+PC&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
   "playability": "playable",
   "requires": [
    "dump"
@@ -117068,7 +117152,9 @@
   "original": "Heretic II",
   "summary": "A reverse-engineered source port of Heretic II with widescreen support, rendering decoupled from network packets, OGG music and many bug fixes. It requires the original game's data files, which you supply from your own copy, and ships none of them.",
   "buy": "https://www.amazon.com/s?k=Heretic+II+PC&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -122069,7 +122155,10 @@
   "buy": "https://www.amazon.com/s?k=Virtua+Racing+Sega+32X&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "matmook/dothesame-jaguar": {
   "repo": "Matmook/dothesame-jaguar",
@@ -124620,7 +124709,11 @@
   "summary": "A static recompilation of Mega Man 64 for the Nintendo 64, with bug fixes and visual enhancements. It runs as a native PC program with the original game's content.",
   "buy": "https://www.amazon.com/s?k=Mega+Man+64+Nintendo+64&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -133230,7 +133323,9 @@
   "summary": "A static recompilation of Super Mario World for the Super Nintendo, built with snesrecomp. It adds widescreen and modern display support and requires your own legally dumped ROM; the ROM is never redistributed.",
   "buy": "https://www.amazon.com/s?k=Super+Mario+World+Super+Nintendo&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -135119,7 +135214,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "n64decomp/banjo-kazooie": {
   "repo": "n64decomp/banjo-kazooie",
@@ -135152,7 +135250,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "n64decomp/majora": {
   "repo": "n64decomp/majora",
@@ -135204,7 +135305,10 @@
    "Linux"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "n64decomp/oot": {
   "repo": "n64decomp/oot",
@@ -135253,7 +135357,10 @@
    "Linux"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "n64decomp/pw64": {
   "repo": "n64decomp/pw64",
@@ -145964,7 +146071,10 @@
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "open-siege/open-siege": {
   "repo": "open-siege/siege-studio",
@@ -146136,7 +146246,9 @@
   "summary": "An open-source reimplementation of the original Resident Evil 2 for PC. It recreates the game's engine and requires the data files from your own installed copy of the game.",
   "buy": "https://www.amazon.com/s?k=Resident+Evil+2+PlayStation+1&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -146216,7 +146328,10 @@
    "iOS"
   ],
   "playability": "partial",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "openbw/openbw": {
   "repo": "OpenBW/openbw",
@@ -146566,7 +146681,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "opendungeons/opendungeons": {
   "repo": "OpenDungeons/OpenDungeons",
@@ -147236,7 +147354,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "opennefia/opennefia": {
   "repo": "OpenNefia/OpenNefia",
@@ -147926,7 +148047,10 @@
    "macOS"
   ],
   "playability": "partial",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "opensc2k/opensc2k": {
   "repo": "OpenSC2K/OpenSC2K",
@@ -147964,7 +148088,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "opensc4-org/opensc4": {
   "repo": "OpenSC4-org/OpenSC4",
@@ -154217,7 +154344,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "phenos69/triforce-recomp": {
   "repo": "Phenos69/Triforce-Recomp",
@@ -154585,7 +154715,10 @@
   ],
   "playability": "partial",
   "verifiedAt": "2026-12-13",
-  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20",
+  "requires": [
+   "dump"
+  ]
  },
  "phoenix-nagase/bellissima": {
   "repo": "phoenix-nagase/bellissima",
@@ -156089,7 +156222,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "none"
+  ]
  },
  "plinkr/wild9-decompilation": {
   "repo": "plinkr/Wild9-Decompilation",
@@ -159413,7 +159549,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "projectpiki/pikmin2": {
   "repo": "projectPiki/pikmin2",
@@ -159449,7 +159588,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "projectreversio/legorockraiders": {
   "repo": "ProjectReversio/LegoRockRaiders",
@@ -169860,7 +170002,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "riperiperi/simitone": {
   "repo": "riperiperi/Simitone",
@@ -170421,7 +170566,11 @@
   "summary": "A static recompilation of Luigi's Mansion for the Nintendo GameCube, running natively on PC. It supports high frame rates and widescreen, and requires your own disc image; no game data is included.",
   "buy": "https://www.amazon.com/s?k=Luigi%27s+Mansion+Nintendo+GameCube&tag=indkin-20",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
   "playability": "playable",
   "verifiedAt": "2026-12-08"
  },
@@ -172029,7 +172178,10 @@
    "Windows"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "rsdkmodding/rsdkv4-script-decompilation": {
   "repo": "RSDKModding/RSDKv4-Script-Decompilation",
@@ -172107,7 +172259,10 @@
    "Windows"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "rt64/rt64": {
   "repo": "rt64/rt64",
@@ -174804,7 +174959,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "sandark7/comix-zone-native": {
   "repo": "sandark7/comix-zone-native",
@@ -176751,7 +176909,10 @@
    "Android"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "scarsty/kys-promise": {
   "repo": "scarsty/kys-promise",
@@ -179525,7 +179686,10 @@
    "macOS"
   ],
   "playability": "partial",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "sgadrat/super-tilt-bro": {
   "repo": "sgadrat/super-tilt-bro",
@@ -185034,7 +185198,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "smidley/atv-recomp": {
   "repo": "smidley/atv-recomp",
@@ -186976,7 +187143,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "sonicdcer/sk": {
   "repo": "sonicdcer/sk",
@@ -190112,7 +190282,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "none"
+  ]
  },
  "spaced1127/aggressive-inline-static-recomp": {
   "repo": "Spaced1127/Aggressive-Inline-Static-Recomp",
@@ -196221,7 +196394,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "tangosdev/sm64ds-pc-port": {
   "repo": "tangosdev/sm64ds-pc-port",
@@ -205744,7 +205920,10 @@
   "buy": "https://www.amazon.com/s?k=Dungeon+Keeper+2+PC&tag=indkin-20",
   "hosts": [],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "toniisound/doa2u-nx": {
   "repo": "toniisound/doa2u-nx",
@@ -215012,7 +215191,10 @@
   "original": "King's Field",
   "summary": "A PC port of King's Field (US, SLUS-00158) built on RecompOne, adding widescreen, 60+ fps, perspective-correct textures and modern controls. The game is playable from start to finish with a dump of the North American release in cue/bin or chd.",
   "buy": "https://www.amazon.com/s?k=Kings+Field+PlayStation&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
   "playability": "playable",
   "requires": [
    "dump"
@@ -218376,7 +218558,9 @@
   "original": "Dragon Ball Z: Budokai",
   "summary": "Dragon Ball Z: Budokai HD recompiled with the ReXGlue SDK from the Xbox 360 release. It builds the fighting game natively from your own extracted copy, and is an early release still in development.",
   "buy": "https://www.amazon.com/s?k=Dragon+Ball+Z+Budokai+HD+Xbox+360&tag=indkin-20",
-  "hosts": [],
+  "hosts": [
+   "Windows"
+  ],
   "playability": "partial",
   "requires": [
    "dump"
@@ -220606,7 +220790,10 @@
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "xekriredmane/lode_runner_reveng": {
   "repo": "XekriRedmane/lode_runner_reveng",
@@ -220892,26 +221079,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -220924,6 +221091,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -222566,7 +222753,10 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "none"
+  ]
  },
  "yan00png/metroid-zero-mission-dx": {
   "repo": "yan00png/Metroid-zero-mission-DX",
@@ -223917,7 +224107,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "yokimitsuro/khdays-port": {
   "repo": "Yokimitsuro/khdays-port",
@@ -224955,7 +225148,10 @@
    "Android"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-13",
+  "requires": [
+   "dump"
+  ]
  },
  "yusufalisan53/botw-savagewind-turkce": {
   "repo": "YusufAlisan53/BotW-SavageWind-Turkce",
@@ -226298,7 +226494,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "zeldaret/oot": {
   "repo": "zeldaret/oot",
@@ -226472,7 +226671,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "zeldaret/st": {
   "repo": "zeldaret/st",
@@ -226538,7 +226740,10 @@
   "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20",
   "hosts": [],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "dump"
+  ]
  },
  "zeldaret/tp": {
   "repo": "zeldaret/tp",
@@ -226575,7 +226780,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "zeldaret/tww": {
   "repo": "zeldaret/tww",
@@ -226612,7 +226820,10 @@
    "macOS"
   ],
   "playability": "builds-only",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-08",
+  "requires": [
+   "disc"
+  ]
  },
  "zeldawwhddecomp/wwhd": {
   "repo": "ZeldaWWHDDecomp/wwhd",
