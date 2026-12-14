@@ -21392,8 +21392,7 @@
    "date": "2026-11-14T16:53:57Z"
   },
   "sources": [
-   "gamingnews5-decomps",
-   "unbaked"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -22573,6 +22572,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22595,28 +22616,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -54700,9 +54699,7 @@
    "date": "2026-12-12T12:08:06Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -63768,7 +63765,7 @@
   "license": "GPL-2.0",
   "release": null,
   "sources": [
-   "osgameclones"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -63782,10 +63779,7 @@
   "buy": "https://www.amazon.com/s?k=Another+World+Out+of+This+World+PC&tag=indkin-20",
   "hosts": [],
   "playability": "playable",
-  "verifiedAt": "2026-12-13",
-  "requires": [
-   "dump"
-  ]
+  "verifiedAt": "2026-12-13"
  },
  "fabio-fja/we2002recompiled": {
   "repo": "Fabio-FJA/WE2002Recompiled",
@@ -72614,29 +72608,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72677,6 +72648,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -79218,7 +79212,7 @@
  "harbourmasters/ghostship": {
   "repo": "HarbourMasters/Ghostship",
   "url": "https://github.com/HarbourMasters/Ghostship",
-  "description": null,
+  "description": "Ghostship: a native PC port of Super Mario 64 from HarbourMasters, requiring your own US or JP ROM.",
   "stars": 976,
   "archived": false,
   "fork": false,
@@ -79229,13 +79223,7 @@
    "date": "2026-09-07T04:57:17Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "awesome-unofficial-pc-ports",
-   "gamingnews5-decomps",
-   "recomphaven"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -120052,7 +120040,7 @@
  "mariopartyrd/marioparty4": {
   "repo": "mariopartyrd/marioparty4",
   "url": "https://github.com/mariopartyrd/marioparty4",
-  "description": null,
+  "description": "A work-in-progress decompilation of Mario Party 4 with both USA versions completely matching.",
   "stars": 896,
   "archived": false,
   "fork": false,
@@ -120060,13 +120048,7 @@
   "license": "CC0-1.0",
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-decompilations",
-   "gamingnews5-decomps",
-   "osgameclones",
-   "samidy-decomps"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -169983,11 +169965,7 @@
    "date": "2026-12-12T19:50:12Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps",
-   "osgameclones"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -170005,10 +169983,7 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13",
-  "requires": [
-   "dump"
-  ]
+  "verifiedAt": "2026-12-13"
  },
  "riperiperi/simitone": {
   "repo": "riperiperi/Simitone",
@@ -174942,9 +174917,7 @@
    "date": "2026-11-07T02:26:27Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -174962,10 +174935,7 @@
    "macOS"
   ],
   "playability": "playable",
-  "verifiedAt": "2026-12-13",
-  "requires": [
-   "dump"
-  ]
+  "verifiedAt": "2026-12-13"
  },
  "sandark7/comix-zone-native": {
   "repo": "sandark7/comix-zone-native",
@@ -194172,7 +194142,7 @@
  "sunjaycy/goldeneye-recomp": {
   "repo": "SunJaycy/GoldenEye-Recomp",
   "url": "https://github.com/SunJaycy/GoldenEye-Recomp",
-  "description": null,
+  "description": "A native PC recompilation of the Xbox Live Arcade version of GoldenEye 007, work in progress.",
   "stars": 945,
   "archived": false,
   "fork": false,
@@ -194183,10 +194153,7 @@
    "date": "2026-06-18T18:28:00Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "recomphaven"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -219087,9 +219054,7 @@
    "date": "2026-09-11T19:56:48Z"
   },
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
@@ -221081,26 +221046,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -221113,6 +221058,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -224911,11 +224876,7 @@
   "license": "NOASSERTION",
   "release": null,
   "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-ru",
-   "awesome-decomp-games-zh",
-   "awesome-game-remakes",
-   "gamingnews5-decomps"
+   "freshpool"
   ],
   "firstSeen": "2026-12-13",
   "approved": true,
