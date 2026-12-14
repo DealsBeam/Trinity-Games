@@ -7018,8 +7018,22 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Aleph One",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Macintosh",
+  "original": "Marathon trilogy",
+  "summary": "Aleph One is the open-source continuation of Bungie's Marathon engines. It plays Marathon, Marathon 2 and Marathon Infinity — including third-party content — on Windows, macOS and Linux, with ready-to-run versions of all three games.",
+  "buy": "https://www.amazon.com/s?k=Marathon+trilogy+Bungie&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "alesson000/dark-souls-2-recomp-arm64": {
   "repo": "alesson000/Dark-Souls-2-RECOMP-ARM64",
@@ -22573,6 +22587,28 @@
   "approved": false,
   "gone": false
  },
+ "beveltipdrip/medievil-dans-revival": {
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
+  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+  "stars": 120,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:28:54Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v2.5.1",
+   "date": "2026-11-25T23:07:35Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps"
+  ],
+  "firstSeen": "2026-11-30",
+  "approved": false,
+  "gone": false
+ },
  "beveltipdrip/medievil_2019_pc_port": {
   "repo": "BevelTipDrip/medievil-dans-revival",
   "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
@@ -22595,28 +22631,6 @@
   "approved": false,
   "gone": false,
   "aliasOf": "beveltipdrip/medievil-dans-revival"
- },
- "beveltipdrip/medievil-dans-revival": {
-  "repo": "BevelTipDrip/medievil-dans-revival",
-  "url": "https://github.com/BevelTipDrip/medievil-dans-revival",
-  "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
-  "stars": 120,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T23:28:54Z",
-  "license": "GPL-2.0",
-  "release": {
-   "tag": "v2.5.1",
-   "date": "2026-11-25T23:07:35Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps"
-  ],
-  "firstSeen": "2026-11-30",
-  "approved": false,
-  "gone": false
  },
  "bewitched644/bayonetta-origins-witchtime-help": {
   "repo": "bewitched644/bayonetta-origins-witchtime-help",
@@ -37722,8 +37736,26 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "TriAevum",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "The Legend of Zelda: Ocarina of Time 3D / Majora's Mask 3D",
+  "summary": "TriAevum runs native PC recompilations of Ocarina of Time 3D (Echoes of Time, beta) and Majora's Mask 3D (Moonfall Curse, first alpha) on a shared NRI/Vulkan engine. No ROMs or game assets are distributed; you supply your own dump.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Ocarina+of+Time+3D+Nintendo+3DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
  },
  "cocoaprime/undead-knights-recomp": {
   "repo": "cocoaprime/Undead-Knights-Recomp",
@@ -44489,6 +44521,46 @@
    "disc"
   ],
   "verifiedAt": "2026-12-08",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
+ "danisandoval/kamata": {
+  "repo": "danisandoval/Kamata",
+  "url": "https://github.com/danisandoval/Kamata",
+  "description": "Ridge Racer V native PC version, high framerate, high screen res",
+  "stars": 92,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-10T23:46:46Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v1.3.1",
+   "date": "2026-12-10T23:46:59Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Kamata (Ridge Racer V)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Ridge Racer V",
+  "summary": "Kamata is a native Windows version of Ridge Racer V, rebuilt from the ground up for modern PCs and running on Steam Deck through Proton: the original race, tick for tick, at any frame rate, with experimental ray-traced lighting, DLAA and FSR. This repository and its releases contain no game data.",
+  "buy": "https://www.amazon.com/s?k=Ridge+Racer+V+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "danish123117/project-igi-android-port": {
@@ -55239,6 +55311,36 @@
   ],
   "verifiedAt": "2026-12-09",
   "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
+ },
+ "dubrovskiy-yevhen-stakelogic/vice-city-vr-quest": {
+  "repo": "dubrovskiy-yevhen-stakelogic/vice-city-vr-quest",
+  "url": "https://github.com/dubrovskiy-yevhen-stakelogic/vice-city-vr-quest",
+  "description": "GTA VIce City VR Quest mod",
+  "stars": 96,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-05T14:26:28Z",
+  "license": "NOASSERTION",
+  "release": null,
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Vice City VR for Quest",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Grand Theft Auto: Vice City",
+  "summary": "Vice City VR for Meta Quest is a free, non-commercial source-build kit: clone the repo, run the build wizard on Windows or Linux, and it assembles the exact reVC source into your personal Quest APK using your own PC copy of the game. No APK is provided.",
+  "buy": "https://www.amazon.com/s?k=Grand+Theft+Auto+Vice+City+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
  },
  "duck912/kar-ns2-recomp": {
   "repo": "Duck912/kar-ns2-recomp",
@@ -67447,8 +67549,21 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metal Gear Solid Integral Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Metal Gear Solid Integral",
+  "summary": "A decompilation of Metal Gear Solid Integral (PlayStation) back to C source that compiles to the same assembly. The SLPM_862.47/.48/.49 main executables are 100% decompiled, and many stage overlays are complete, with others still in progress.",
+  "buy": "https://www.amazon.com/s?k=Metal+Gear+Solid+Integral+PlayStation&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "foxworkshop/shadowrecomp": {
   "repo": "FoxWorkshop/ShadowRecomp",
@@ -72628,29 +72743,6 @@
   "approved": false,
   "gone": false
  },
- "ggdrn/kh_com_vita": {
-  "repo": "ggdrn/KH_COM_VITA",
-  "url": "https://github.com/ggdrn/KH_COM_VITA",
-  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
-  "stars": 20,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-12-13T21:01:32Z",
-  "license": "MIT",
-  "release": {
-   "tag": "v1.0",
-   "date": "2026-12-13T21:01:37Z"
-  },
-  "sources": [
-   "awesome-decomp-games",
-   "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "unbaked"
-  ],
-  "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
- },
  "ggdrn/kh-days-vita": {
   "repo": "ggdrn/KH-DAYS-VITA",
   "url": "https://github.com/ggdrn/KH-DAYS-VITA",
@@ -72691,6 +72783,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "ggdrn/kh_com_vita": {
+  "repo": "ggdrn/KH_COM_VITA",
+  "url": "https://github.com/ggdrn/KH_COM_VITA",
+  "description": "Kingdom Hearts: Chain of Memories decomp port to vita",
+  "stars": 20,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T21:01:32Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v1.0",
+   "date": "2026-12-13T21:01:37Z"
+  },
+  "sources": [
+   "awesome-decomp-games",
+   "awesome-decomp-games-zh",
+   "gamingnews5-decomps",
+   "unbaked"
+  ],
+  "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
  },
@@ -76163,6 +76278,45 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "grarak/mh3-wii": {
+  "repo": "Grarak/mh3-wii",
+  "url": "https://github.com/Grarak/mh3-wii",
+  "description": "A static recompilation of Monster Hunter Tri (Wii) to native ARM code for PS Vita and Linux, requiring your own European disc image.",
+  "stars": 81,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-10T20:18:20Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "0.4",
+   "date": "2026-12-10T20:20:09Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Monster Hunter Tri Native Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Monster Hunter Tri",
+  "summary": "A static recompilation of Monster Hunter Tri (Wii) to native ARM code: the PowerPC code is translated to C++ and linked with a native runtime, rendering through native GXM on PS Vita and OpenGL ES 3.0 on Linux. The repository contains no game code or data.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Tri+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "PlayStation Vita (homebrew)",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "RMHP08 (EU)",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "grasonhumphrey/earthbound-zero-decomp": {
   "repo": "GrasonHumphrey/Earthbound-Zero-Decomp",
@@ -111752,6 +111906,43 @@
   "approved": false,
   "gone": false
  },
+ "letsplaymaker/vs4-2006-enhanced": {
+  "repo": "LetsPlaymaker/vs4-2006-enhanced",
+  "url": "https://github.com/LetsPlaymaker/vs4-2006-enhanced",
+  "description": "Play Virtua Striker 4 Ver.2006 on a Windows PC, from your own disc image. Fan project, not affiliated with SEGA.",
+  "stars": 69,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-12T15:11:00Z",
+  "license": "GPL-3.0",
+  "release": {
+   "tag": "v1.3",
+   "date": "2026-12-12T15:11:10Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Virtua Striker 4 Ver.2006 Enhanced",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Virtua Striker 4",
+  "summary": "Play Virtua Striker 4 Ver.2006 on a Windows PC or Steam Deck from your own disc image, with widescreen, high resolutions, free play, a main menu added in 1.1 and exhibition, penalties, tournament and SEGA Cup modes since 1.3. A fan project, not affiliated with SEGA.",
+  "buy": "https://www.amazon.com/s?k=Virtua+Striker+4+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13"
+ },
  "letuk/flight-decomp": {
   "repo": "letuk/flight-decomp",
   "url": "https://github.com/letuk/flight-decomp",
@@ -134820,6 +135011,44 @@
   "approved": false,
   "gone": false
  },
+ "n0madic/tekken3remake": {
+  "repo": "n0madic/Tekken3Remake",
+  "url": "https://github.com/n0madic/Tekken3Remake",
+  "description": "A full-fledged remake of Tekken 3 built on the Godot engine.",
+  "stars": 61,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T15:26:55Z",
+  "license": "NOASSERTION",
+  "release": null,
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Tekken 3 Remake",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Tekken 3",
+  "summary": "Tekken 3 Remake rebuilds the PlayStation game in Godot 4.7: fights, CPU, modes, unlocks and screen flow rebuilt from documented rules and checked frame by frame, with modernised graphics. It runs on Windows, Linux, macOS, Android and iOS, and as the arcade version from MAME's tekken3 ROM set.",
+  "buy": "https://www.amazon.com/s?k=Tekken+3+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
+ },
  "n0rmyll/jujudecomp": {
   "repo": "n0rmyll/JujuDecomp",
   "url": "https://github.com/n0rmyll/JujuDecomp",
@@ -137211,8 +137440,24 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NBlood / Rednukem / PCExhumed",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Blood",
+  "summary": "Reverse-engineered ports of Build-engine games based on EDuke32 technology: NBlood for Blood, Rednukem for Duke Nukem 3D and related titles, and PCExhumed for Exhumed/PowerSlave. Each needs game data files from your own copy.",
+  "buy": "https://www.amazon.com/s?k=Blood+1997+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "nblood/redneck-rampage-re": {
   "repo": "NBlood/Redneck-Rampage-RE",
@@ -140147,8 +140392,20 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ReC98",
+  "type": "decomp",
+  "platform": "PC-9801",
+  "original": "Touhou Project",
+  "summary": "ReC98 reconstructs the source code of the first five Touhou Project games (TH01-TH05, NEC PC-9801) so the compiled binaries are indistinguishable from ZUN's original builds. It ships no asset data from the original releases; running the executables still requires your own copy of the games.",
+  "buy": "https://www.amazon.com/s?k=Touhou+Project+game&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "nmqx/smo-recomp": {
   "repo": "nmqx/smo-recomp",
@@ -146786,8 +147043,26 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenEnroth",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Might & Magic VII: For Blood and Honor",
+  "summary": "OpenEnroth is an open-source reimplementation of the Might & Magic VI-VIII engine that plays the original games on modern platforms using your own game data. Currently only Might & Magic VII is playable; MM6 and MM8 support is planned.",
+  "buy": "https://www.amazon.com/s?k=Might+and+Magic+VII+For+Blood+and+Honor+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "openfodder/openfodder": {
   "repo": "OpenFodder/openfodder",
@@ -147481,8 +147756,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-12-09",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "openOMSI",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "OMSI 2",
+  "summary": "openOMSI is a from-scratch Rust recreation of the bus simulator OMSI 2 with a modern renderer. It loads your existing OMSI 2 maps, buses, scenery and mods unchanged, and will not start without an installed copy of OMSI 2.",
+  "buy": "https://www.amazon.com/s?k=OMSI+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "openop2/openop2": {
   "repo": "OpenOP2/OpenOP2",
@@ -162429,6 +162723,42 @@
   "approved": false,
   "gone": false
  },
+ "r2109732-coder/guardians": {
+  "repo": "r2109732-coder/guardians",
+  "url": "https://github.com/r2109732-coder/guardians",
+  "description": "A Windows host and graphics engine that runs the Xbox One version of Halo 5: Guardians on PC from your own copy; work in progress.",
+  "stars": 51,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T04:28:55Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.0.1",
+   "date": "2026-11-30T04:41:09Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Guardians (Halo 5 PC Host)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox One",
+  "original": "Halo 5: Guardians",
+  "summary": "Guardians is a Windows host and graphics engine that runs the Xbox One version of Halo 5: Guardians on PC from your own copy: it contains the launcher, a loader for the game's executable and DLLs, and the parts of the console system the game uses. It is a work in progress (title, menus and first mission run).",
+  "buy": "https://www.amazon.com/s?k=Halo+5+Guardians+Xbox+One&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
+ },
  "r2northstar/northstarlauncher": {
   "repo": "R2Northstar/NorthstarLauncher",
   "url": "https://github.com/R2Northstar/NorthstarLauncher",
@@ -170836,6 +171166,44 @@
   "approved": false,
   "gone": false
  },
+ "robiasthetieper/open-blood-money": {
+  "repo": "RobiasTheTieper/open-blood-money",
+  "url": "https://github.com/RobiasTheTieper/open-blood-money",
+  "description": "A byte-matching decompilation of Hitman: Blood Money with a native port for Windows, macOS, Linux, Android and iOS.",
+  "stars": 43,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-12T18:47:00Z",
+  "license": "MIT",
+  "release": {
+   "tag": "v0.1.14",
+   "date": "2026-12-12T20:57:08Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Open Blood Money",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Hitman: Blood Money",
+  "summary": "Open Blood Money is a decompilation of Hitman: Blood Money and a native port built from it for Windows, macOS, Linux, Android and iOS, aiming to match the original game exactly — the best features from every version in one. No game data files are included; you need your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Hitman+Blood+Money+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
+ },
  "robindigitalpro/ra2-1001-decomp": {
   "repo": "RobinDigitalPro/ra2-1001-decomp",
   "url": "https://github.com/RobinDigitalPro/ra2-1001-decomp",
@@ -173360,6 +173728,42 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "ryubara/coney": {
+  "repo": "Ryubara/coney",
+  "url": "https://github.com/Ryubara/coney",
+  "description": "An AI-driven reimplementation of The Warriors.",
+  "stars": 41,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-01T05:17:05Z",
+  "license": "GPL-3.0",
+  "release": null,
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Coney",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "The Warriors",
+  "summary": "Coney is an open-source reimplementation of The Warriors for Windows, Linux and macOS, built mainly by reverse engineering the 2005 PS2 version (Xbox port as second source). Still in development and not yet complete: with your disc it plays the start-up movies, front end and early levels.",
+  "buy": "https://www.amazon.com/s?k=The+Warriors+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "ryzee119/hhh_decomp": {
   "repo": "Ryzee119/hhh_decomp",
@@ -176292,6 +176696,44 @@
   "firstSeen": "2026-11-25",
   "approved": false,
   "gone": false
+ },
+ "saulob/shadow-of-the-beast-pc": {
+  "repo": "saulob/shadow-of-the-beast-pc",
+  "url": "https://github.com/saulob/shadow-of-the-beast-pc",
+  "description": "The PS4 version of Shadow of the Beast running natively on Windows, experimentally on Linux and Steam Deck.",
+  "stars": 49,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-26T18:35:33Z",
+  "license": "GPL-2.0",
+  "release": {
+   "tag": "v0.1.0",
+   "date": "2026-11-26T17:25:20Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Shadow of the Beast PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Shadow of the Beast (2016)",
+  "summary": "The PS4 version of Shadow of the Beast running natively on Windows, and experimentally on Linux and Steam Deck, with exclusive True Ultrawide Hor+, up to 4K, 240 fps presentation, modern PC graphics options and the TRG launcher. Bring your own PKG dump to play.",
+  "buy": "https://www.amazon.com/s?k=Shadow+of+the+Beast+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "saulob/ssf2t-hd-remix-recompiled": {
   "repo": "saulob/ssf2t-hd-remix-recompiled",
@@ -183816,8 +184258,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Skate 3 Rust Engine",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Skate 3",
+  "summary": "A Rust and Bevy reimplementation of Skate 3 built from reverse-engineering research, with skating, tricks, grinds and .skate map support. Setup converts your own Xbox 360 ISO or default.xex; no game assets are included. Parity is still a work in progress.",
+  "buy": "https://www.amazon.com/s?k=Skate+3+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "skaleee/celeste2-gba": {
   "repo": "Skaleee/Celeste2-GBA",
@@ -190951,6 +191409,41 @@
   "verifiedAt": "2026-12-12",
   "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
+ "speedydevil007/road-sdl2-rash": {
+  "repo": "speedydevil007/road-sdl2-rash",
+  "url": "https://github.com/speedydevil007/road-sdl2-rash",
+  "description": "Modern native 64-bit C port and WebAssembly release of Road Rash (1996 PC). Runs natively on Windows 10/11, Linux, Steam Deck, and Web Browsers via SDL2. Features gamepad support,   1280x960 high-res rendering, SoundFont audio, in-game options overlay, and real-time physics/AI modding",
+  "stars": 47,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T04:21:44Z",
+  "license": null,
+  "release": {
+   "tag": "v1.3.3",
+   "date": "2026-12-13T04:22:35Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Road Rash SDL2 Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Road Rash (1996)",
+  "summary": "Road-SDL2-Rash is a modern native 64-bit C port of Road Rash (1996 PC) for Windows, Linux and Steam Deck via SDL2 (also in a browser), with gamepad support, high-resolution rendering, SoundFont audio, an in-game options overlay and real-time physics/AI modding. Bring your own game files.",
+  "buy": "https://www.amazon.com/s?k=Road+Rash+1996+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "verifiedAt": "2026-12-13"
+ },
  "speedyjustice2/ridge-racer-psp-static-recomp": {
   "repo": "SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp",
   "url": "https://github.com/SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp",
@@ -193079,6 +193572,43 @@
   "approved": false,
   "gone": false
  },
+ "stormy1701/gt-enhanced": {
+  "repo": "Stormy1701/GT-Enhanced",
+  "url": "https://github.com/Stormy1701/GT-Enhanced",
+  "description": "Gran Turismo (PS1) statically recompiled for Windows: 1440p widescreen, HD menus and HUD, modern controllers and wheels. Bring your own disc.",
+  "stars": 48,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-11T17:35:34Z",
+  "license": null,
+  "release": {
+   "tag": "v0.9.41",
+   "date": "2026-12-11T17:35:35Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "GT Enhanced",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Gran Turismo",
+  "summary": "GT Enhanced is a native Windows version of Gran Turismo (PlayStation, 1997/1998), made by statically recompiling the game's original MIPS code to C. It runs at 1440p and up in true widescreen with a redrawn HD HUD, in-car cockpit view, modern controllers and racing wheels with force feedback.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
+ },
  "stradama/pon_pc": {
   "repo": "StraDaMa/PoN_PC",
   "url": "https://github.com/StraDaMa/PoN_PC",
@@ -194122,6 +194652,44 @@
   "firstSeen": "2026-11-29",
   "approved": false,
   "gone": false
+ },
+ "summers-aaron/halo-3-odst": {
+  "repo": "summers-aaron/halo-3-odst",
+  "url": "https://github.com/summers-aaron/halo-3-odst",
+  "description": "Halo 3: ODST PC Port",
+  "stars": 53,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T02:11:39Z",
+  "license": null,
+  "release": {
+   "tag": "v0.2.3",
+   "date": "2026-12-14T02:11:39Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Halo 3: ODST PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Halo 3: ODST",
+  "summary": "A native 64-bit PC port of Halo 3: ODST (Xbox 360 Campaign Disc 1) for Linux and Windows, built directly from C++ source. This repository contains no copyrighted game assets, retail maps, Bink videos, shaders or Xbox SDK files: supply your own legal retail copy's ISO or extracted disc directory.",
+  "buy": "https://www.amazon.com/s?k=Halo+3+ODST+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "sunchock/magical-starsign-decomp": {
   "repo": "Sunchock/magical-starsign-decomp",
@@ -212942,6 +213510,44 @@
   "verifiedAt": "2026-12-08",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
+ "vfjoo888/supertreasure": {
+  "repo": "vfjoo888/SuperTreasure",
+  "url": "https://github.com/vfjoo888/SuperTreasure",
+  "description": "A static recompilation of Toad Treasure Tracker for the original Nintendo Switch ",
+  "stars": 74,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T23:07:48Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v0.2.0",
+   "date": "2026-12-13T16:44:15Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "SuperTreasure",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Captain Toad: Treasure Tracker",
+  "summary": "SuperTreasure statically recompiles Captain Toad: Treasure Tracker (Nintendo Switch, v1.4.2, 64-bit AArch64) to native PC (Windows and Linux) powered by a custom Vulkan/NVN runtime, based on the author's SuperWonders work. It needs your own dumped copy.",
+  "buy": "https://www.amazon.com/s?k=Captain+Toad+Treasure+Tracker+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
+ },
  "vfjoo888/superwonders": {
   "repo": "vfjoo888/SuperWonders",
   "url": "https://github.com/vfjoo888/SuperWonders",
@@ -218410,6 +219016,43 @@
   "verifiedAt": "2026-12-09",
   "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
+ "williamlavant7-dev/unbarreled": {
+  "repo": "williamlavant7-dev/Unbarreled",
+  "url": "https://github.com/williamlavant7-dev/Unbarreled",
+  "description": "A native Windows version of Donkey Kong Country Returns HD, built from your own game files",
+  "stars": 47,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-13T22:24:30Z",
+  "license": "NOASSERTION",
+  "release": {
+   "tag": "v1.0.5",
+   "date": "2026-12-12T15:53:42Z"
+  },
+  "sources": [
+   "emporium",
+   "second"
+  ],
+  "firstSeen": "2026-12-13",
+  "approved": true,
+  "gone": false,
+  "title": "Unbarreled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Donkey Kong Country Returns HD",
+  "summary": "Unbarreled is a static recompilation of Donkey Kong Country Returns HD (Nintendo Switch, 2025) into a native Windows application, built on your own machine from your own game files. The project was made almost entirely with AI (Claude, through Claude Code), directed, tested and reviewed by its author.",
+  "buy": "https://www.amazon.com/s?k=Donkey+Kong+Country+Returns+HD+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-13",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
+ },
  "willicious/retrolemmini": {
   "repo": "Willicious/RetroLemmini",
   "url": "https://github.com/Willicious/RetroLemmini",
@@ -221089,26 +221732,6 @@
   "gone": false,
   "aliasOf": "lbalab/twin-e"
  },
- "xflipperkast/granny_nx": {
-  "repo": "xflipperkast/granny_nx",
-  "url": "https://github.com/xflipperkast/granny_nx",
-  "description": "Granny Android ported to Switch",
-  "stars": 5,
-  "archived": false,
-  "fork": false,
-  "pushedAt": "2026-11-12T19:16:09Z",
-  "license": "MIT",
-  "release": {
-   "tag": "1.0.0",
-   "date": "2026-10-23T20:58:16Z"
-  },
-  "sources": [
-   "unbaked"
-  ],
-  "firstSeen": "2026-12-12",
-  "approved": false,
-  "gone": false
- },
  "xflipperkast/granny3_nx": {
   "repo": "xflipperkast/granny3_nx",
   "url": "https://github.com/xflipperkast/granny3_nx",
@@ -221121,6 +221744,26 @@
   "release": {
    "tag": "v1.0",
    "date": "2026-11-16T12:18:38Z"
+  },
+  "sources": [
+   "unbaked"
+  ],
+  "firstSeen": "2026-12-12",
+  "approved": false,
+  "gone": false
+ },
+ "xflipperkast/granny_nx": {
+  "repo": "xflipperkast/granny_nx",
+  "url": "https://github.com/xflipperkast/granny_nx",
+  "description": "Granny Android ported to Switch",
+  "stars": 5,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-11-12T19:16:09Z",
+  "license": "MIT",
+  "release": {
+   "tag": "1.0.0",
+   "date": "2026-10-23T20:58:16Z"
   },
   "sources": [
    "unbaked"
@@ -225927,8 +226570,26 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NFSIISE",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Need for Speed II: Special Edition",
+  "summary": "NFSIISE is a cross-platform wrapper and source port of Need for Speed II Special Edition with 3D acceleration and TCP multiplayer. Copy the fedata and gamedata directories from your original CD-ROM to play; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Need+for+Speed+II+Special+Edition+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-13"
  },
  "zarif98/midnightclub": {
   "repo": "zarif98/midnightclub",
