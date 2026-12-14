@@ -25708,8 +25708,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PsyDoom",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Doom / Final Doom",
+  "summary": "PsyDoom backports PlayStation Doom and Final Doom to PC through reverse engineering, converting the original machine code gradually into structured C++ that runs natively on Windows, macOS and Linux from your own disc.",
+  "buy": "https://www.amazon.com/s?k=Doom+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "bognarit80/bejeweledliveplusdecomp-monogame": {
   "repo": "bognarit80/BejeweledLivePlusDecomp-MonoGame",
@@ -29124,8 +29142,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenCiv3",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Civilization III",
+  "summary": "OpenCiv3 is a Godot/C# remake of Civilization III for Windows, Linux and Mac OS, rebuilt for today's modders. It is pre-alpha and only rudimentarily playable, using standalone placeholder graphics (Civ3 content optional).",
+  "buy": "https://www.amazon.com/s?k=Civilization+III+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "c99koder/dreamzzt": {
   "repo": "c99koder/DreamZZT",
@@ -35452,8 +35487,27 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "KartPad",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Mario Kart Wii",
+  "summary": "KartPad statically recompiles Mario Kart Wii PAL RMCP01 rev0 (Retro Rewind optional) for Android, iOS/iPadOS and macOS. Import an extracted game folder, or a disc image with your own Wii common key. Game data is not included.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+Wii+Nintendo+Wii&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "iOS",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "PAL RMCP01 rev0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "chrissotraidis/maskpad": {
   "repo": "chrissotraidis/maskpad",
@@ -36679,8 +36733,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ClassicUO",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Ultima Online",
+  "summary": "ClassicUO is an open-source implementation of the Ultima Online Classic Client, natively cross-platform for Windows (DirectX 11/OpenGL/Vulkan), Linux (OpenGL/Vulkan) and macOS (Metal/OpenGL/MoltenVK), with a browser launcher. You must legally obtain the Classic Client copy it loads.",
+  "buy": "https://www.amazon.com/s?k=Ultima+Online+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "classilla/oblast": {
   "repo": "classilla/oblast",
@@ -56133,8 +56204,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DXX-Rebirth",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Descent",
+  "summary": "DXX-Rebirth is a source port of Descent 1 & 2 based on the D1X/D2X ports of the original source, updating the classic six-degrees-of-freedom shooters for modern Windows, Linux and macOS using data from your own copy.",
+  "buy": "https://www.amazon.com/s?k=Descent+PC+game+1995&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "dxx-redux/dxx-redux": {
   "repo": "dxx-redux/dxx-redux",
@@ -62349,8 +62437,26 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ET: Legacy",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Wolfenstein: Enemy Territory",
+  "summary": "ET: Legacy is a maintained engine port based on the GPL-released Wolfenstein: Enemy Territory code, for Windows, Linux, macOS and Android (Legacy mod). The free-release shooter needs the original pak0.pk3 assets file to run.",
+  "buy": "https://www.amazon.com/s?k=Wolfenstein+Enemy+Territory+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "etonedemid/renut_linuxfixes": {
   "repo": "etonedemid/reNut_linuxfixes",
@@ -64018,8 +64124,28 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fable: Return to Albion",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Fable II / Fable III",
+  "summary": "Fable: Return to Albion nightly builds a Godot remake around ReXGlue-recompiled Fable II simulation for Windows, Linux, macOS and Android; Fable III support is still in development. You supply your own game ISO and title update.",
+  "buy": "https://www.amazon.com/s?k=Fable+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "fable2recomp/fable2recomp": {
   "repo": "Fable2Recomp/Fable-Return-to-Albion",
@@ -68362,8 +68488,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "FreeCol",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Colonization",
+  "summary": "FreeCol is an open-source turn-based strategy remake based on Sid Meier's Colonization, aiming for a faithful clone with its own assets on Windows, Linux and macOS. No original-game data is required or shipped.",
+  "buy": "https://www.amazon.com/s?k=Colonization+Sid+Meier+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "freedoom/freedoom": {
   "repo": "freedoom/freedoom",
@@ -72708,8 +72851,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CTR Nitro-Fueled PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Crash Team Racing: Nitro-Fueled",
+  "summary": "Crash Team Racing: Nitro-Fueled (PS4, CUSA13795 v1.21) running natively on Windows 10/11: the game's own x86-64 code runs directly on the CPU, a small runtime replaces the PS4 system libraries, and a shadPS4-derived renderer translates the GPU work to Vulkan. No game files are included.",
+  "buy": "https://www.amazon.com/s?k=Crash+Team+Racing+Nitro-Fueled+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "gameVersion": "CUSA13795 v1.21",
+  "verifiedAt": "2026-12-14"
  },
  "gettodev/tenka-ps1-recomp": {
   "repo": "GettoDev/tenka-ps1-recomp",
@@ -82100,8 +82260,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Fable 2 ReXGlue Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Fable II",
+  "summary": "A ReXGlue static recompilation of Fable II (Xbox 360, GOTY editions) to native Windows from your own disc image. The author reports it can be beaten but does not consider it fully complete.",
+  "buy": "https://www.amazon.com/s?k=Fable+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "himdo/fable-3-decompiled": {
   "repo": "himdo/Fable-3-Decompiled",
@@ -101360,8 +101536,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "B2recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Bayonetta 2",
+  "summary": "B2recomp is an unofficial static recompilation of Bayonetta 2 1.2 (Nintendo Switch) for native Windows and Linux, translating AArch64 code on your PC from your own dumped copy. Later chapters are still being tested; expect bugs.",
+  "buy": "https://www.amazon.com/s?k=Bayonetta+2+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "1.2 (update v131072 applied)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "k11mch1/badman_recompiled": {
   "repo": "K11MCH1/badman_recompiled",
@@ -110860,8 +111054,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Severed Chains",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "The Legend of Dragoon",
+  "summary": "Severed Chains reverse-engineers The Legend of Dragoon assembly into high-level Java code with a modding API; the game is fully playable with bug fixes and new features. Runs on PC, Mac, Linux and Steam Deck from your own copy.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Dragoon+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "legendarydoors/ncaafootball14recomp": {
   "repo": "LegendaryDoors/NCAAFootball14Recomp",
@@ -129461,8 +129674,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "GT4Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Gran Turismo 4",
+  "summary": "GT4Recomp statically recompiles Gran Turismo 4 (NTSC-U, SCUS-97328) for native Windows x86-64 with Vulkan: CPU and VU code translated ahead of time, PS2 hardware modelled in software. Bring your own disc image as a plain .iso.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+4+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "gameVersion": "SCUS-97328 (USA v2.00)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "moff3tt/jsrf-pc-recomp": {
   "repo": "moff3tt/jsrf-pc-recomp",
@@ -146491,8 +146721,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenApocalypse",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "X-COM: Apocalypse",
+  "summary": "OpenApocalypse is an open-source GPL re-implementation of the X-COM: Apocalypse engine in C++/SDL2 for Windows, Linux and macOS. It requires the original game files to run. Alpha state: bugs, crashes and missing features remain.",
+  "buy": "https://www.amazon.com/s?k=X-COM+Apocalypse+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "openawe-project/openawe": {
   "repo": "OpenAWE-Project/OpenAWE",
@@ -147756,8 +148003,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenNox",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Nox",
+  "summary": "OpenNox is an open-source community project extending the Nox engine, with the original campaign playable on modern Windows and Linux. It builds natively from source and works with your own copy of the game.",
+  "buy": "https://www.amazon.com/s?k=Nox+PC+game+2000&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "openomsi-org/openomsi": {
   "repo": "openOMSI-org/openOMSI",
@@ -148968,8 +149231,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTS",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Command & Conquer: Tiberian Sun",
+  "summary": "OpenTS is a modern, faithful open-source rebuild of the Tiberian Sun engine for Windows. You install it into your own Tiberian Sun copy; it is not a distribution of the original assets, and the tree ships no game payloads.",
+  "buy": "https://www.amazon.com/s?k=Command+Conquer+Tiberian+Sun+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "openttd/openttd": {
   "repo": "OpenTTD/OpenTTD",
@@ -149032,8 +149310,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenTyrian",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Tyrian",
+  "summary": "OpenTyrian is an open-source port of the DOS scrolling shooter Tyrian for Windows, macOS and Linux, with story mode, arcade modes and networked multiplayer. Releases bundle the freeware Tyrian 2.1 data.",
+  "buy": "https://www.amazon.com/s?k=Tyrian+DOS+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "openuruunofficial/moss": {
   "repo": "openuruunofficial/MOSS",
@@ -172528,8 +172823,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Retro Engine v3 Decompilation",
+  "type": "decomp",
+  "platform": "iOS",
+  "original": "Sonic CD (2011)",
+  "summary": "A complete decompilation of Retro Engine v3, the engine behind Sonic CD (2011), with native builds for Windows, Linux, macOS and Android. Without assets from an official release it will not run.",
+  "buy": "https://www.amazon.com/s?k=Sonic+CD+2011+iOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "rsdkmodding/rsdkv3-script-decompilation": {
   "repo": "RSDKModding/RSDKv3-Script-Decompilation",
@@ -176557,8 +176869,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon's Crown Pro PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Dragon's Crown Pro",
+  "summary": "Dragon's Crown Pro running natively on Windows, and experimentally on Linux, Steam Deck and Android (ARM64), with a new Boss Battle mode, online co-op, the TRG launcher and modern graphics options. Installs your own PS4 package.",
+  "buy": "https://www.amazon.com/s?k=Dragon%27s+Crown+Pro+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "saulob/el-chavo-kart-recompiled": {
   "repo": "saulob/el-chavo-kart-recompiled",
@@ -186266,8 +186596,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario World Reimplementation (smw)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Super Mario World",
+  "summary": "smw is a reverse-engineered reimplementation of Super Mario World, playable from start to end. You need a copy of the ROM to extract its resources at build time; afterwards the ROM is no longer needed. Self-build, easiest on 64-bit Windows.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+World+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "snesrev/zelda3": {
   "repo": "snesrev/zelda3",
@@ -187600,8 +187949,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Kart 64 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mario Kart 64",
+  "summary": "Mario Kart 64: Recompiled statically recompiles the N64 game into a native port using N64: Recompiled and the RT64 renderer, for Windows, Linux, Steam Deck and macOS. The repository and releases contain no game assets.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "sonicdcer/sf64": {
   "repo": "sonicdcer/sf64",
@@ -211069,8 +211437,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "unitystation",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Space Station 13",
+  "summary": "unitystation is a Unity remake of Space Station 13 shipping its own project-created assets, playable as a multiplayer social-deduction sandbox on Windows, Linux and macOS. It is distinct from the approved Space Station 14 remake.",
+  "buy": "https://www.amazon.com/s?k=Space+Station+13+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "unkn0wnali4n/toot-r": {
   "repo": "Unkn0wnAli4n/TOoT-R",
@@ -218678,8 +219063,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "inFAMOUS Reborn",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "inFAMOUS",
+  "summary": "An unofficial native Windows port of inFAMOUS (PlayStation 3, European release BCES00220): the PowerPC and SPU code is statically recompiled to x86-64 C/C++. The repository contains no game code or data; build from your own copy.",
+  "buy": "https://www.amazon.com/s?k=inFAMOUS+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "BCES00220 (EU)",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "whompay/saintsreborn": {
   "repo": "whompay/SaintsReborn",
