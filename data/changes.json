@@ -2,6 +2,48 @@
  {
   "at": "2026-12-14",
   "type": "release",
+  "repo": "Tokatta007/OpenTM2",
+  "tag": "v1.1.22"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "ThreeToucansInATrenchcoat/catherinefullbody",
+  "tag": "v2.0.4"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "sackchief/dqix-enhanced",
+  "tag": "v36.7"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "rimidalv333/longshot-oberon",
+  "tag": "v3.3.0-bugfix"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+  "tag": "v0.6.0"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "nvd123-YT/MK7Recomp",
+  "tag": "v1.2.4"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "gamboozino/ngbrecomp",
+  "tag": "v1.1.8"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
   "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
   "tag": "v20261215-0001"
  },
@@ -1156,47 +1198,5 @@
   "type": "release",
   "repo": "amritadyne/gallian-chronicles",
   "tag": "v1.0.4"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
-  "tag": "v0.5.8"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "kvse/dsr-native",
-  "tag": "v0.7.0"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
-  "tag": "v0.8.4"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "mattkuhnQAAI/sfiii-native",
-  "tag": "v0.9.3"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "AjncSystem/ShadowOfTheColossus-PC",
-  "tag": "v0.80"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "BytesNRust/spirited-drive",
-  "tag": "v0.16.1"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-  "tag": "v0.10.79"
  }
 ]
