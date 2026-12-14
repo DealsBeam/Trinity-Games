@@ -662,7 +662,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:26:25Z",
+  "pushedAt": "2026-12-14T11:34:16Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -2523,7 +2523,7 @@
   "repo": "AbdelmoumenDeghbouche/wipeout_pc",
   "url": "https://github.com/AbdelmoumenDeghbouche/wipeout_pc",
   "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
-  "stars": 450,
+  "stars": 451,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-07T15:07:28Z",
@@ -3078,7 +3078,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:41:51Z",
+  "pushedAt": "2026-12-14T11:31:53Z",
   "license": null,
   "release": null,
   "sources": [
@@ -11702,7 +11702,7 @@
   "repo": "andrewnakas/gtav-recomp",
   "url": "https://github.com/andrewnakas/gtav-recomp",
   "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
-  "stars": 449,
+  "stars": 450,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T15:37:33Z",
@@ -12329,7 +12329,7 @@
   "repo": "Angle-Brackets/UprisingRecompiled",
   "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
   "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-  "stars": 165,
+  "stars": 166,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T02:14:20Z",
@@ -44103,7 +44103,7 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:11:31Z",
+  "pushedAt": "2026-12-14T11:28:36Z",
   "license": "MIT",
   "release": {
    "tag": "v1.0.9",
@@ -56136,7 +56136,7 @@
   "stars": 21,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:52:19Z",
+  "pushedAt": "2026-12-14T11:30:54Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v0.7.5",
@@ -59385,11 +59385,11 @@
   "stars": 196,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T22:02:44Z",
+  "pushedAt": "2026-12-14T11:31:28Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v0.5.16-alpha",
-   "date": "2026-12-13T17:42:54Z"
+   "tag": "v0.5.17-alpha",
+   "date": "2026-12-14T11:31:28Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -59427,7 +59427,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:07:19Z",
+  "pushedAt": "2026-12-14T11:31:16Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.8.0-alpha",
@@ -64425,7 +64425,7 @@
   "stars": 46,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:22:10Z",
+  "pushedAt": "2026-12-14T11:32:10Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "20261121",
@@ -78617,7 +78617,7 @@
   "stars": 55,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T05:25:42Z",
+  "pushedAt": "2026-12-14T11:29:15Z",
   "license": null,
   "release": {
    "tag": "v0.2.53",
@@ -81748,7 +81748,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:18:05Z",
+  "pushedAt": "2026-12-14T11:34:35Z",
   "license": null,
   "release": null,
   "sources": [
@@ -84066,10 +84066,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12242,
+  "stars": 12249,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:17:09Z",
+  "pushedAt": "2026-12-14T11:32:53Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -84448,7 +84448,7 @@
   "stars": 15254,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:02:36Z",
+  "pushedAt": "2026-12-14T11:30:52Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v2.0",
@@ -85074,7 +85074,7 @@
   "stars": 176,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:54:35Z",
+  "pushedAt": "2026-12-14T11:31:21Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "4.3.0-56",
@@ -98257,7 +98257,7 @@
   "stars": 693,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T07:10:44Z",
+  "pushedAt": "2026-12-14T11:34:07Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.2",
@@ -105468,7 +105468,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:21:37Z",
+  "pushedAt": "2026-12-14T11:31:18Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -110880,7 +110880,7 @@
   "stars": 35,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:08:45Z",
+  "pushedAt": "2026-12-14T11:31:21Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v1.2.9",
@@ -110919,10 +110919,10 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16849,
+  "stars": 16850,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:23:31Z",
+  "pushedAt": "2026-12-14T11:27:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -115338,7 +115338,7 @@
   "repo": "LNPANDY/NX2Apple",
   "url": "https://github.com/LNPANDY/NX2Apple",
   "description": "Play your own Switch games on iPhone/iPad — one-click macOS app, no terminal. | 把 Switch 游戏装进 iPhone：图形界面一键构建，不用命令行。Bring your own game.",
-  "stars": 10143,
+  "stars": 10144,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T16:22:09Z",
@@ -115947,10 +115947,10 @@
   "repo": "LootJunkieAzza/NVForever",
   "url": "https://github.com/LootJunkieAzza/NVForever",
   "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
-  "stars": 432,
+  "stars": 433,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:22:40Z",
+  "pushedAt": "2026-12-14T11:32:08Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -140891,7 +140891,7 @@
   ],
   "firstSeen": "2026-12-12",
   "approved": false,
-  "gone": false
+  "gone": true
  },
  "nikitaluger/castlevaniacotmdecomp": {
   "repo": "nikitaluger/CastlevaniaCotMDecomp",
@@ -142147,7 +142147,7 @@
   "stars": 1161,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:26:43Z",
+  "pushedAt": "2026-12-14T11:30:14Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1020",
@@ -142463,7 +142463,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T02:40:45Z",
+  "pushedAt": "2026-12-14T11:31:40Z",
   "license": null,
   "release": null,
   "sources": [
@@ -148582,7 +148582,7 @@
   "stars": 2985,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T20:27:26Z",
+  "pushedAt": "2026-12-14T11:31:28Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.37.5",
@@ -150016,7 +150016,7 @@
   "stars": 424,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:51:50Z",
+  "pushedAt": "2026-12-14T11:31:01Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.9",
@@ -154096,7 +154096,7 @@
   "stars": 1525,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:17:16Z",
+  "pushedAt": "2026-12-14T11:28:01Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.9.10",
@@ -154933,7 +154933,7 @@
   "stars": 31,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:26:12Z",
+  "pushedAt": "2026-12-14T11:33:55Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -157991,7 +157991,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:01:46Z",
+  "pushedAt": "2026-12-14T11:32:45Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -160883,11 +160883,11 @@
   "stars": 121,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:34:45Z",
+  "pushedAt": "2026-12-14T11:27:57Z",
   "license": "MIT",
   "release": {
-   "tag": "v20261214-1832",
-   "date": "2026-12-14T09:34:46Z"
+   "tag": "v20261214-2026",
+   "date": "2026-12-14T11:27:58Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -162338,7 +162338,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:22:09Z",
+  "pushedAt": "2026-12-14T11:33:09Z",
   "license": null,
   "release": null,
   "sources": [
@@ -165750,7 +165750,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:25:08Z",
+  "pushedAt": "2026-12-14T11:32:20Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -169551,7 +169551,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:34:07Z",
+  "pushedAt": "2026-12-14T11:33:19Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.12.0",
@@ -170234,7 +170234,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:20:18Z",
+  "pushedAt": "2026-12-14T11:29:46Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -173671,7 +173671,7 @@
   "repo": "Roman215/Weltall",
   "url": "https://github.com/Roman215/Weltall",
   "description": "An Unreal Engine port of Xenogears with additional modern features",
-  "stars": 246,
+  "stars": 247,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-02T16:47:17Z",
@@ -173980,7 +173980,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:36:11Z",
+  "pushedAt": "2026-12-14T11:29:57Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -178091,7 +178091,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:28:04Z",
+  "pushedAt": "2026-12-14T11:34:51Z",
   "license": "MIT",
   "release": {
    "tag": "v0.11.0",
@@ -179211,7 +179211,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:28:07Z",
+  "pushedAt": "2026-12-14T11:33:19Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -195132,7 +195132,7 @@
   "stars": 11152,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T09:12:37Z",
+  "pushedAt": "2026-12-14T11:27:45Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "latest",
@@ -196147,7 +196147,7 @@
   "repo": "STS78721/YATMB",
   "url": "https://github.com/STS78721/YATMB",
   "description": "Yoshi and the Mysterious Book running natively on Windows PC — 100% Pure-Rust static recompilation, SM86 Vulkan 1.3 shader compiler & Storybook F1 menu. No game files included.",
-  "stars": 83,
+  "stars": 84,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T02:39:46Z",
@@ -201637,7 +201637,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:24:44Z",
+  "pushedAt": "2026-12-14T11:27:39Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -206640,7 +206640,7 @@
   "stars": 483,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:17:45Z",
+  "pushedAt": "2026-12-14T11:28:31Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "Seed7_release_2026-07-11",
@@ -215272,7 +215272,7 @@
   "stars": 23,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:27:39Z",
+  "pushedAt": "2026-12-14T11:28:30Z",
   "license": "MIT",
   "release": {
    "tag": "v0.3.3",
@@ -215294,7 +215294,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T11:22:01Z",
+  "pushedAt": "2026-12-14T11:31:46Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -217150,7 +217150,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:34:07Z",
+  "pushedAt": "2026-12-14T11:33:19Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.12.0",
