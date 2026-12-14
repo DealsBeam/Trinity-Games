@@ -630,7 +630,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:22:05Z",
+  "pushedAt": "2026-12-14T01:52:32Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -5112,7 +5112,7 @@
   "repo": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
   "url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
   "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-  "stars": 1198,
+  "stars": 1199,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T14:56:46Z",
@@ -24652,7 +24652,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:40:24Z",
+  "pushedAt": "2026-12-14T01:52:07Z",
   "license": "MIT",
   "release": {
    "tag": "v0.845",
@@ -49284,7 +49284,7 @@
   "stars": 63,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:44:13Z",
+  "pushedAt": "2026-12-14T01:50:34Z",
   "license": "MPL-2.0",
   "release": null,
   "sources": [
@@ -50213,7 +50213,7 @@
   "stars": 166,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:54:23Z",
+  "pushedAt": "2026-12-14T01:50:57Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.3",
@@ -50234,7 +50234,7 @@
   "stars": 166,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:54:23Z",
+  "pushedAt": "2026-12-14T01:50:57Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "ph-v0.5.3",
@@ -57523,7 +57523,7 @@
   "repo": "Eglantine-Community/Eglantine",
   "url": "https://github.com/Eglantine-Community/Eglantine",
   "description": "An experimental Switch 2 Emulator built for Windows, Linux and MacOS.",
-  "stars": 6497,
+  "stars": 6498,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:21:55Z",
@@ -65843,7 +65843,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:42:19Z",
+  "pushedAt": "2026-12-14T01:54:10Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1.0",
@@ -72054,7 +72054,7 @@
   "repo": "GensokyoClub/th06",
   "url": "https://github.com/GensokyoClub/th06",
   "description": "Decompilation of 東方紅魔郷　～ the Embodiment of Scarlet Devil (1.02h)",
-  "stars": 644,
+  "stars": 645,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-05T10:25:30Z",
@@ -82898,7 +82898,7 @@
   "stars": 12195,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:49:35Z",
+  "pushedAt": "2026-12-14T01:53:14Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.97",
@@ -90469,7 +90469,7 @@
   "repo": "itsv1eds/watchdogs-nx",
   "url": "https://github.com/itsv1eds/watchdogs-nx",
   "description": "Experimental Watch Dogs (Xbox 360) static recompilation port for Nintendo Switch. Early development; gameplay unverified.",
-  "stars": 25,
+  "stars": 26,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T14:28:04Z",
@@ -94414,7 +94414,7 @@
   "repo": "jeremybris/JadeEmpire-Recompiled",
   "url": "https://github.com/jeremybris/JadeEmpire-Recompiled",
   "description": "Unofficial native Windows port of Jade Empire (original Xbox) by static recompilation. Installer builds it from your own disc image; no game files included.",
-  "stars": 15,
+  "stars": 16,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T21:17:56Z",
@@ -94532,7 +94532,7 @@
   "stars": 115,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T23:28:07Z",
+  "pushedAt": "2026-12-14T01:52:53Z",
   "license": "CC0-1.0",
   "release": {
    "tag": "0.0.11",
@@ -97444,7 +97444,7 @@
   "stars": 77,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:41:29Z",
+  "pushedAt": "2026-12-14T01:50:50Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "alpha-v0.22",
@@ -99539,7 +99539,7 @@
   "stars": 52,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:47:37Z",
+  "pushedAt": "2026-12-14T01:50:22Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -101074,7 +101074,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:57:48Z",
+  "pushedAt": "2026-12-14T01:51:36Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -104131,7 +104131,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:48:19Z",
+  "pushedAt": "2026-12-14T01:50:02Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -105685,7 +105685,7 @@
   "stars": 184,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:40:56Z",
+  "pushedAt": "2026-12-14T01:50:19Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -109545,10 +109545,10 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 16756,
+  "stars": 16757,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:20:04Z",
+  "pushedAt": "2026-12-14T01:49:14Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -112363,6 +112363,23 @@
   "approved": false,
   "gone": false
  },
+ "liltheus/crash-bandicoot-pc-ptbr": {
+  "repo": "liltheus/crash-bandicoot-pc-ptbr",
+  "url": "https://github.com/liltheus/crash-bandicoot-pc-ptbr",
+  "description": "Port nativo em C do Crash Bandicoot para PC, edição PAL traduzida para PT-BR em tempo real, com legendas, saves portáteis e suporte universal a controles. Created by Mlos.",
+  "stars": 0,
+  "archived": false,
+  "fork": false,
+  "pushedAt": "2026-12-14T01:48:49Z",
+  "license": "MIT",
+  "release": null,
+  "sources": [
+   "topic:decompilation"
+  ],
+  "firstSeen": "2026-12-14",
+  "approved": false,
+  "gone": false
+ },
  "lilybeevee/bab-be-u": {
   "repo": "lilybeevee/bab-be-u",
   "url": "https://github.com/lilybeevee/bab-be-u",
@@ -112987,7 +113004,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:17:14Z",
+  "pushedAt": "2026-12-14T01:51:50Z",
   "license": "CC0-1.0",
   "release": {
    "tag": "pokemon-dash-kor/runtime-v1",
@@ -113024,7 +113041,7 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:14:46Z",
+  "pushedAt": "2026-12-14T01:52:13Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -114409,7 +114426,7 @@
   "stars": 431,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:34:43Z",
+  "pushedAt": "2026-12-14T01:52:47Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -114574,7 +114591,7 @@
   "stars": 18,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:24:52Z",
+  "pushedAt": "2026-12-14T01:51:02Z",
   "license": null,
   "release": null,
   "sources": [
@@ -114902,7 +114919,7 @@
   "repo": "LostTheCodeInside/tales-of-the-abyss-rebirth-pc",
   "url": "https://github.com/LostTheCodeInside/tales-of-the-abyss-rebirth-pc",
   "description": "A native PC port of Tales of the Abyss (PlayStation 2), statically recompiled. Bring your own disc.",
-  "stars": 11,
+  "stars": 12,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-12T03:02:55Z",
@@ -117536,7 +117553,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T06:51:23Z",
+  "pushedAt": "2026-12-14T01:52:07Z",
   "license": "MIT",
   "release": {
    "tag": "v11.3.0",
@@ -118862,7 +118879,7 @@
   "repo": "mamesj/fulldex",
   "url": "https://github.com/mamesj/fulldex",
   "description": "FullDex: an all-in-one launcher for DS, GBA and 3DS games on PC, Mac, Steam Deck, Android, iPhone and Switch. Widescreen, 60 fps. Bring your own ROMs.",
-  "stars": 1704,
+  "stars": 1703,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-14T00:15:06Z",
@@ -119026,7 +119043,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T20:34:39Z",
+  "pushedAt": "2026-12-14T01:51:39Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -120880,7 +120897,6 @@
    "awesome-game-remakes",
    "gamingnews5-decomps",
    "recomphaven",
-   "topic:decompilation",
    "topic:pc-port"
   ],
   "firstSeen": "2026-11-25",
@@ -131359,7 +131375,7 @@
   "repo": "MrJackSpade/SuperMetroidDecomp",
   "url": "https://github.com/MrJackSpade/SuperMetroidDecomp",
   "description": null,
-  "stars": 136,
+  "stars": 137,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T01:01:35Z",
@@ -133410,7 +133426,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:47:45Z",
+  "pushedAt": "2026-12-14T01:53:27Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -140185,7 +140201,7 @@
   "stars": 1158,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:42:04Z",
+  "pushedAt": "2026-12-14T01:53:51Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.1020",
@@ -145631,7 +145647,7 @@
   "stars": 9,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:09:51Z",
+  "pushedAt": "2026-12-14T01:53:03Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -145992,7 +146008,7 @@
   "stars": 142,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:46:44Z",
+  "pushedAt": "2026-12-14T01:52:06Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -149024,7 +149040,7 @@
   "repo": "OriginalSwayze/Streets-of-Rage-Collection-Recomp",
   "url": "https://github.com/OriginalSwayze/Streets-of-Rage-Collection-Recomp",
   "description": null,
-  "stars": 31,
+  "stars": 32,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-16T12:50:29Z",
@@ -151086,7 +151102,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:10:25Z",
+  "pushedAt": "2026-12-14T01:53:45Z",
   "license": null,
   "release": null,
   "sources": [
@@ -161160,7 +161176,7 @@
   "repo": "Qilin1066/WiiSports-WiiPlay--QilinRecomp",
   "url": "https://github.com/Qilin1066/WiiSports-WiiPlay--QilinRecomp",
   "description": null,
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T01:41:54Z",
@@ -163074,7 +163090,7 @@
   "stars": 42,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:33:23Z",
+  "pushedAt": "2026-12-14T01:51:22Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.8.3",
@@ -171487,7 +171503,7 @@
   "repo": "Rossybergg/ReJet",
   "url": "https://github.com/Rossybergg/ReJet",
   "description": "Jet Set Radio Future on your PC, from your own disc, with modern upgrades. Fan project; no game data included.",
-  "stars": 6,
+  "stars": 7,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T23:35:15Z",
@@ -172212,7 +172228,7 @@
   "repo": "RuiNelson/StreetsOfRageProject",
   "url": "https://github.com/RuiNelson/StreetsOfRageProject",
   "description": "Streets of Rage recompilation project",
-  "stars": 47,
+  "stars": 48,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-08T18:54:49Z",
@@ -173383,11 +173399,11 @@
   "stars": 111,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T02:34:30Z",
+  "pushedAt": "2026-12-14T01:52:04Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v36.5",
-   "date": "2026-12-06T19:10:51Z"
+   "tag": "v36.6",
+   "date": "2026-12-14T01:52:02Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -175477,11 +175493,11 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:49:06Z",
+  "pushedAt": "2026-12-14T01:53:29Z",
   "license": "MIT",
   "release": {
-   "tag": "v0.10.0",
-   "date": "2026-12-13T19:55:01Z"
+   "tag": "v0.11.0",
+   "date": "2026-12-14T01:53:10Z"
   },
   "sources": [
    "unbaked"
@@ -176414,7 +176430,7 @@
   "stars": 40,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:31:02Z",
+  "pushedAt": "2026-12-14T01:50:18Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -176492,7 +176508,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:49:34Z",
+  "pushedAt": "2026-12-14T01:53:58Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -177982,7 +177998,7 @@
   "stars": 17671,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:41:29Z",
+  "pushedAt": "2026-12-14T01:50:42Z",
   "license": "MIT",
   "release": {
    "tag": "gui-v1.0.202612140139",
@@ -193075,7 +193091,7 @@
   "repo": "STS78721/YATMB",
   "url": "https://github.com/STS78721/YATMB",
   "description": "Yoshi and the Mysterious Book running natively on Windows PC — 100% Pure-Rust static recompilation, SM86 Vulkan 1.3 shader compiler & Storybook F1 menu. No game files included.",
-  "stars": 82,
+  "stars": 83,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T18:08:09Z",
@@ -198229,7 +198245,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:46:49Z",
+  "pushedAt": "2026-12-14T01:52:16Z",
   "license": "MIT",
   "release": {
    "tag": "v0.18.0",
@@ -198442,7 +198458,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:45:52Z",
+  "pushedAt": "2026-12-14T01:52:58Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -203914,7 +203930,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T23:50:08Z",
+  "pushedAt": "2026-12-14T01:50:25Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2026.12.09-2",
@@ -204497,7 +204513,7 @@
   "repo": "tmcleroy/fighters-megamix-recomp",
   "url": "https://github.com/tmcleroy/fighters-megamix-recomp",
   "description": "Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
-  "stars": 61,
+  "stars": 62,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T00:38:44Z",
@@ -210837,7 +210853,7 @@
   "repo": "valentderah/totk-pc-recomp",
   "url": "https://github.com/valentderah/totk-pc-recomp",
   "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.",
-  "stars": 9117,
+  "stars": 9118,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-13T20:36:13Z",
@@ -214510,7 +214526,7 @@
   "stars": 213,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T01:48:32Z",
+  "pushedAt": "2026-12-14T01:51:52Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "launcher-v1.26.2",
@@ -227014,7 +227030,7 @@
   "stars": 58,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T00:59:55Z",
+  "pushedAt": "2026-12-14T01:51:15Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.13.0",
