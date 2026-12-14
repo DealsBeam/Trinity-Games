@@ -3,6 +3,12 @@
   "at": "2026-12-14",
   "type": "release",
   "repo": "kirby-letsgo/oracles-decomp",
+  "tag": "v1.0.17"
+ },
+ {
+  "at": "2026-12-14",
+  "type": "release",
+  "repo": "kirby-letsgo/oracles-decomp",
   "tag": "v1.0.16"
  },
  {
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "gminustwo/mgs-snakes",
   "tag": "v1.1.2"
- },
- {
-  "at": "2026-12-09",
-  "type": "release",
-  "repo": "adriadam10/mkw-recomp",
-  "tag": "v0.1.24"
  }
 ]
