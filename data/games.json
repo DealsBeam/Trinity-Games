@@ -6676,8 +6676,24 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MechCommander 2 Open-Source Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "MechCommander 2",
+  "summary": "An open-source implementation of the closed MechCommander 2 engine, using the available interface files, running on Linux and Windows in 64-bit mode with many original bugs fixed. Sound panning/doppler are not fully implemented yet; game data lives in a separate repository.",
+  "buy": "https://www.amazon.com/s?k=MechCommander+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "alaxend0l/hwvx-ps2-decomp": {
   "repo": "Alaxend0l/HWVX-PS2-Decomp",
@@ -23043,8 +23059,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Final Fantasy VII Android Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Final Fantasy VII",
+  "summary": "FINAL FANTASY VII (PC, Steam release) statically recompiled to native ARM64 Android, rendered by FFNx on Vulkan (or OpenGL ES) with a 7th Heaven-style mod launcher. The repository and APK contain no game code or data: the app recompiles your own ff7_en.exe on-device.",
+  "buy": "https://www.amazon.com/s?k=Final+Fantasy+VII+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "bhuiyah/ff8-recomp-android": {
   "repo": "bhuiyah/ff8-recomp-android",
@@ -39269,8 +39300,29 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Monster Hunter 4 Ultimate Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "Monster Hunter 4 Ultimate",
+  "summary": "A playable static recompilation of Monster Hunter 4 Ultimate (Nintendo 3DS): a static recompiler translates the whole game (~40,000 functions) ahead of time. Status Phase 5 — the port's own app, playable on USA v1.3.0.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+4+Ultimate+Nintendo+3DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "gameVersion": "USA v1.3.0",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
  },
  "compilersoftware/babaliba": {
   "repo": "compilersoftware/babaliba",
@@ -41456,8 +41508,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "CrossUO",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Ultima Online",
+  "summary": "CrossUO is a cross-platform open-source Ultima Online client for Windows, Linux and macOS (plus Web/Wasm), an independent codebase distinct from the approved ClassicUO. It needs game files from your own Ultima Online installation; no extracted assets are shipped.",
+  "buy": "https://www.amazon.com/s?k=Ultima+Online+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "croteam-official/serious-engine": {
   "repo": "Croteam-official/Serious-Engine",
@@ -83767,8 +83836,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWE SmackDown vs. Raw 2007 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "WWE SmackDown vs. Raw 2007",
+  "summary": "A static recompilation of WWE SmackDown vs. Raw 2007 (Xbox 360) that runs natively on Windows on a RexGlue PPC-to-x64 runtime (a fork of the ReXGlue SDK). The game is playable end-to-end at a stable 60 FPS matching the retail release; bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=WWE+SmackDown+vs+Raw+2007+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "holycaonima/ra3-ios-android-win-mac-recomp": {
   "repo": "HolyCaonima/ra3-ios-android-win-mac-recomp",
@@ -99811,8 +99896,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Citadel",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "System Shock",
+  "summary": "Citadel is a fan remake of System Shock (1994) in Unity with recreated models and textures (MIT-0 including assets), for Windows and Linux. It requires the original game's .RES audio data at runtime, which is not shipped.",
+  "buy": "https://www.amazon.com/s?k=System+Shock+1994+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "josuloku-new/fenix-reborn": {
   "repo": "josuloku-new/Fenix-Reborn",
@@ -103092,8 +103194,32 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Star Fox Enhanced",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Star Fox",
+  "summary": "Star Fox Enhanced is a native C++/SDL3 port of UltraStarFox with Original Star Fox and Star Fox EX experiences, high-frame-rate presentation, widescreen and optional visual enhancements — built with AI assistance (Codex), disclosed by the author. A retail ROM is required; none is included.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android",
+   "iOS",
+   "Steam Deck",
+   "Nintendo Switch (homebrew)",
+   "PlayStation Vita (homebrew)",
+   "PlayStation 5 (jailbroken)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "kandowontu2/urbanrecomp": {
   "repo": "kandowontu2/UrbanRecomp",
@@ -107268,8 +107394,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-09",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Monster Hunter Rise Android Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Monster Hunter Rise",
+  "summary": "A native Android port of Monster Hunter Rise (Switch): the game's own ARM64 code runs straight on the phone's CPU while the project rewrites the console services it talks to, with NVN graphics on Vulkan. From your own copy with extracted files; the repository has no game code or assets.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+Rise+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "klattalytic-converter/sonic-r---a-human-disassembly": {
   "repo": "klattalytic-converter/Sonic-R---A-Human-Disassembly",
@@ -125727,8 +125869,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tails Adventure Remake",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Game Gear",
+  "original": "Tails Adventure",
+  "summary": "Tails Adventure remade from the ground up as a standalone remake with its own recreated assets, for Windows, Linux and Android. The repository ships the remake's own art and maps as a complete playable game.",
+  "buy": "https://www.amazon.com/s?k=Tails+Adventure+Game+Gear&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "finished",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mechasource/mechcommander2": {
   "repo": "mechasource/mechcommander2",
@@ -135947,8 +136106,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rich Man 4 Reimplementation (rich4)",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Rich Man 4",
+  "summary": "rich4 is a reverse-engineering project reconstructing the dice board game Rich Man 4 (大富翁4, v3.11) in C: since 2025 the annotated disassembly links against MinGW/msvcrt to build a usable rich4.exe. It is a functional reimplementation that needs your own game directory.",
+  "buy": "https://www.amazon.com/s?k=Rich+Man+4+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mythosofs/orchid": {
   "repo": "MythosOfs/Orchid",
@@ -139848,8 +140021,26 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenCrown PC",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Dragon's Crown Pro",
+  "summary": "OpenCrown PC plays Dragon's Crown Pro on Windows, Linux and Steam Deck from your own PS4 dump (Android beta runs the Vita version from your own Vita dump), with a launcher, PC renderer, keyboard/mouse, PS4-compatible saves and peer-to-peer online co-op. Distinct from the approved Dragon's Crown Pro PC Port.",
+  "buy": "https://www.amazon.com/s?k=Dragon%27s+Crown+Pro+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "nfgodin/shadow-hearts-nocturne": {
   "repo": "NfgOdin/Shadow-Hearts-Nocturne",
@@ -153332,8 +153523,24 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PanzerChasm",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Chasm: The Rift",
+  "summary": "PanzerChasm is a free recreation of Chasm: The Rift in the Chasm-Reverse repository, built on SDL2/OpenGL for Windows and Linux using your original game data (CSM.BIN from your GOG or disc copy). No game data is included in the tree.",
+  "buy": "https://www.amazon.com/s?k=Chasm+The+Rift+PC+game&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "papand7/007-nightfire-remastered": {
   "repo": "papand7/007-NightFire-Remastered",
@@ -155807,8 +156014,26 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Golden Fist (Tekken Tag Tournament 2 Wii U Port)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii U",
+  "original": "Tekken Tag Tournament 2",
+  "summary": "Despite its launcher name, Golden Fist builds and runs an in-repo static-recompilation native port of Tekken Tag Tournament 2 (Wii U Edition) for Windows, Linux and Steam Deck, playable from boot to arcade, with Tekken 7 and 8 fighters added. No game files are included; your own .wua copy is required.",
+  "buy": "https://www.amazon.com/s?k=Tekken+Tag+Tournament+2+Wii+U&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "petexy/tekken-tag-2-ultimate-edition": {
   "repo": "Petexy/Golden-Fist-Launcher",
@@ -167997,8 +168222,28 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SuperHaxagon",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Super Hexagon",
+  "summary": "SuperHaxagon is a cross-platform open-source clone of Super Hexagon in C++ with its own assets, for Windows, Linux and macOS, Nintendo Switch and 3DS homebrew, and more: survive as long as possible avoiding the falling walls in a trippy, spinny frenzy.",
+  "buy": "https://www.amazon.com/s?k=Super+Hexagon+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Nintendo Switch (homebrew)",
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "redtreerat/crash-team-racing-nitro-fueled-macos": {
   "repo": "redtreerat/Crash-Team-Racing-Nitro-Fueled-MacOS",
@@ -171177,8 +171422,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Longshot Oberon (Ocarina of Time NS2 on PS5)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch 2",
+  "original": "The Legend of Zelda: Ocarina of Time",
+  "summary": "Longshot Oberon recompiles the Switch 2 version of Ocarina of Time (NS2 title 0400486024DEC000) to run natively on a jailbroken base PlayStation 5: locked 30 fps stable, up to 60 with built-in frame generation, built from your own game file in one command. No included.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+Ocarina+of+Time+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "PlayStation 5 (jailbroken)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "gameVersion": "rev 1.1.1",
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+2+console&tag=indkin-20"
  },
  "rincewindcz/openseek": {
   "repo": "rincewindcz/openseek",
@@ -178023,8 +178285,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "13 Sentinels: Aegis Rim PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "13 Sentinels: Aegis Rim",
+  "summary": "13 Sentinels: Aegis Rim (PlayStation 4) running natively on Windows, and experimentally on Linux and Steam Deck, via replacement PS4 libraries and a Vulkan renderer, with direct PS4 PKG installation and the TRG launcher. No game files are included.",
+  "buy": "https://www.amazon.com/s?k=13+Sentinels+Aegis+Rim+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "saulob/alienation-pc": {
   "repo": "saulob/alienation-pc",
@@ -178088,8 +178367,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Crackdown PC Port (Recompilation)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Crackdown",
+  "summary": "Crackdown (Xbox 360) running natively on Windows, and experimentally on Linux and Steam Deck, through static recompilation — full single-player campaign, optional online co-op, high frame rates, 4K rendering and the TRG launcher. No game files are included.",
+  "buy": "https://www.amazon.com/s?k=Crackdown+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "saulob/dragons-crown-pro-pc": {
   "repo": "saulob/dragons-crown-pro-pc",
@@ -214800,8 +215097,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "strahlender-xnu",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Pokémon Brilliant Diamond",
+  "summary": "Pokémon Brilliant Diamond as a native app on iPad, iPhone, Mac, Linux and Windows: the game's own ARM64 code is translated into native code ahead of time and the installer turns your legally obtained copy and keys into an app on your device. Not an emulator; the repository contains no game data, keys or generated code.",
+  "buy": "https://www.amazon.com/s?k=Pokemon+Brilliant+Diamond+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "vegastrike/vega-strike-engine-source": {
   "repo": "vegastrike/Vega-Strike-Engine-Source",
@@ -217221,8 +217538,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Crash of the Titans Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Crash of the Titans",
+  "summary": "Crash of the Titans (Xbox 360) as a native Windows port by statically recompiling its PowerPC code to x86-64 with XenonRecomp, plus DLSS/FSR and PC improvements. Linux and Steam Deck installer in testing (v1.07); bring your own copy.",
+  "buy": "https://www.amazon.com/s?k=Crash+of+the+Titans+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "vitor-vaz/mk8drecomp": {
   "repo": "Vitor-Vaz/MK8DRecomp",
@@ -226253,8 +226588,23 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Free in the Dark (FITD)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Alone in the Dark",
+  "summary": "Free in the Dark (FITD) is an engine reimplementation making the Alone in the Dark games of 1992–1995 playable on modern machines, focused on the Steam/GOG versions. The tree is clean with no shipped assets, so your own Steam or GOG files are required.",
+  "buy": "https://www.amazon.com/s?k=Alone+in+the+Dark+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "yaz0r/noah": {
   "repo": "yaz0r/Noah",
