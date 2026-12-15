@@ -8953,8 +8953,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Syphon Filter 2 Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Syphon Filter 2",
+  "summary": "Syphon Filter 2 (PlayStation, USA SCUS-94451) recompiled with PSXRecomp setup kits for Windows, Linux and macOS: it recompiles your own two-disc set locally, running on your own SCPH-1001 BIOS dump (512 KiB) instead of bundled OpenBIOS. Both discs, the connected campaign and the disc transition are verified played.",
+  "buy": "https://www.amazon.com/s?k=Syphon+Filter+2+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "alexbeavs-ps1-ports/tenchu-2-birth-of-the-stealth-assassins-recomp": {
   "repo": "alexbeavs-ps1-ports/tenchu-2-birth-of-the-stealth-assassins-recomp",
@@ -44200,8 +44219,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kalamar (Splatoon 3)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Splatoon 3",
+  "summary": "Kalamar builds Splatoon 3 (Switch, v12.0.1) into a native Windows program from your own dumped game and update with console keys, using a static-recompiler engine forked from the approved TotK recomp framework. Offline play works experimentally; no game files ship.",
+  "buy": "https://www.amazon.com/s?k=Splatoon+3+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "cyscott/dkr-recomp": {
   "repo": "cyscott/dkr-recomp",
@@ -75833,8 +75870,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Street Fighter III: 3rd Strike CPS3 Decompilation",
+  "type": "decomp",
+  "platform": "Arcade",
+  "original": "Street Fighter III: 3rd Strike",
+  "summary": "Street Fighter III: 3rd Strike's CPS3 program ROM decompiled into byte-matched C and SH-2 assembly, rebuilt with a reconstructed Hitachi toolchain. Graphics tables stay in your own ROM set; parts were ported with approval from the approved PS2 decomp.",
+  "buy": "https://www.amazon.com/s?k=Street+Fighter+III+3rd+Strike+Arcade&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "gillou68310/dukenukemzerohour": {
   "repo": "Gillou68310/DukeNukemZeroHour",
@@ -83608,8 +83659,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Bounce Tales Decompilation",
+  "type": "decomp",
+  "platform": "Mobile",
+  "original": "Bounce Tales",
+  "summary": "Bounce Tales (2008 J2ME/S40) decompiled into readable Java game classes that compile to reproduce the original behaviour, with optional engine fixes and a Windows Jademula layer. Your own Bounce Tales JAR must be dumped for resources; none ship here.",
+  "buy": "https://www.amazon.com/s?k=Bounce+Tales&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "hellow554/rustyblazer": {
   "repo": "hellow554/RustyBlazer",
@@ -104921,8 +104986,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Buffy the Vampire Slayer: Chaos Bleeds Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Buffy the Vampire Slayer: Chaos Bleeds",
+  "summary": "Buffy the Vampire Slayer: Chaos Bleeds (Xbox PAL/NTSC) translated with xboxrecomp into a native Windows program and an Android port with touch controls; Steam Deck/Linux through Proton is untested. Your own Xbox disc image is required; no game data, XBE or movies are included.",
+  "buy": "https://www.amazon.com/s?k=Buffy+the+Vampire+Slayer+Chaos+Bleeds+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "kaikoclanworth1/buffy-tvs-xbox-pc": {
   "repo": "KaikoClanworth1/buffy-tvs-xbox-pc",
@@ -108057,8 +108139,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MH3U Native",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 3DS",
+  "original": "Monster Hunter 3 Ultimate",
+  "summary": "Monster Hunter 3 Ultimate (Nintendo 3DS, USA) recompiled ahead of time into native Android and Windows programs with touch controls, on the MH4UltimateDC runtime. Supply your own decrypted .3ds/.cci copy; no update, game code, ROMs or keys are included. Distinct from the approved Wii U Cha-Cha recomp.",
+  "buy": "https://www.amazon.com/s?k=Monster+Hunter+3+Ultimate+Nintendo+3DS&tag=indkin-20",
+  "hosts": [
+   "Android",
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+3DS+console&tag=indkin-20"
  },
  "khorne-hub/4u-native": {
   "repo": "khorne-hub/4u-native",
@@ -112737,8 +112836,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-05",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Batman: Arkham Origins (Apple Silicon Mac)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Batman: Arkham Origins",
+  "summary": "Batman: Arkham Origins (PC) translated on an Apple Silicon Mac itself: Ghidra P-code from your own GOG/Steam Windows copy becomes native ARM64 with D3D11/D3D9 through Metal, including DX11 Enhanced options. No game files are included; experimental, with glitches possible and no multiplayer.",
+  "buy": "https://www.amazon.com/s?k=Batman+Arkham+Origins+PC&tag=indkin-20",
+  "hosts": [
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "l4venderos/thelegendofzeldaoraclespcrecomp": {
   "repo": "l4venderos/TheLegendOfZeldaOraclesPCRecomp",
@@ -118312,8 +118426,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Lombyte Ratchet & Clank Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Ratchet & Clank",
+  "summary": "Lombyte is a work-in-progress byte-matching decompilation in C of Ratchet & Clank (2002, PlayStation 2 USA SCUS_971.99), built from your own disc image. It ships no game data or proprietary toolchains, and is a separate USA target from the approved PAL decomp.",
+  "buy": "https://www.amazon.com/s?k=Ratchet+%26+Clank+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "lomoxsoft/afrosamurairecomp": {
   "repo": "LomoXSoft/AfroSamuraiRecomp",
@@ -129457,8 +129588,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Digital Devil Saga 1 & 2 Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Shin Megami Tensei: Digital Devil Saga / Shin Megami Tensei: Digital Devil Saga 2",
+  "summary": "Work-in-progress matching decompilation of Shin Megami Tensei: Digital Devil Saga (USA SLUS-209.74) and Digital Devil Saga 2 (SLUS-211.52) for PlayStation 2, in C with assembly fallbacks tracked separately. Builds verify each ELF by SHA-1 from your own disc images; no retail executables are included.",
+  "buy": "https://www.amazon.com/s?k=Digital+Devil+Saga+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "megami-decomps/p3fes-decomp": {
   "repo": "Megami-Decomps/p3fes-decomp",
@@ -161311,8 +161457,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DRIG (Race Driver: GRID)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Race Driver: GRID",
+  "summary": "DRIG is a Rust/Bevy reimplementation of Race Driver: GRID (2008 PC) reading tracks, cars and sounds from your own Steam or GOG copy, with no game assets included. Driving, events, AI, damage, career and front end are ported in an early, experimental build you can already race.",
+  "buy": "https://www.amazon.com/s?k=Race+Driver+GRID+2008+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "pipeknight/toca-race-driver-2": {
   "repo": "PipeKnight/toca-race-driver-2",
@@ -198906,8 +199070,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenBF",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Star Wars Battlefront / Star Wars Battlefront II",
+  "summary": "OpenBF is a Rust remake combining Star Wars Battlefront (2004) and Battlefront II (2005) into one native Windows, Linux and macOS game built from your own PC copies, with Battlefront II required. Instant Action, Galactic Conquest, splitscreen and LAN play are included; no game files ship.",
+  "buy": "https://www.amazon.com/s?k=Star+Wars+Battlefront+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "sputnikkaputtnik/interstate82-widescreen-4k-fix": {
   "repo": "SputnikKaputtnik/interstate82-widescreen-4k-fix",
@@ -208812,8 +208993,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Valkyrie Profile 2: Silmeria Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Valkyrie Profile 2: Silmeria",
+  "summary": "Valkyrie Profile 2: Silmeria (PlayStation 2, USA SLUS-21452) statically recompiled with PS2Recomp/BozoEngine into a native Windows and Linux port with no GS, VU or SPU2 emulation. Your own USA disc image is required and built locally; no ELF, overlays or textures are included.",
+  "buy": "https://www.amazon.com/s?k=Valkyrie+Profile+2+Silmeria+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "thebozos/yugioh_the_duelists_of_the_roses_recomp": {
   "repo": "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
@@ -212650,8 +212848,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Burnout 2: Point of Impact Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Burnout 2: Point of Impact",
+  "summary": "Burnout 2: Point of Impact (Xbox) statically recompiled to a native Windows program, with experimental Linux, Steam Deck and macOS builds that still need testing. Your USA or European XISO is required; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Burnout+2+Point+of+Impact+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "timftw21/scoobymm-recompilation": {
   "repo": "timftw21/scoobymm-recompilation",
@@ -232320,8 +232537,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-27",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MW2 Recomp (Modern Warfare 2 Android)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty: Modern Warfare 2",
+  "summary": "Call of Duty: Modern Warfare 2 (Xbox 360) recompiled with XenonRecomp into a native Android app building campaign, Special Ops and multiplayer on-device from your own 1.0.557 disc .iso, on the PaulCombal runtime/mw2-android layer. No game data is included and the title update is not used.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Modern+Warfare+2+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "yassinsolim/mw3-recomp": {
   "repo": "yassinsolim/mw3-recomp",
@@ -233862,8 +234095,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ground Zero for Yamagi Quake II",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Quake II: Ground Zero",
+  "summary": "Ground Zero for Yamagi Quake II is a bugfixed build of the Quake II mission-pack game code from id's Quake II SDK source, made for the approved Yamagi client and compatible with Quake II 3.20. Your own Ground Zero data is required; no game data ships.",
+  "buy": "https://www.amazon.com/s?k=Quake+II+Ground+Zero+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "yquake2/xatrix": {
   "repo": "yquake2/xatrix",
@@ -234042,8 +234292,26 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic and the Black Knight Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Wii",
+  "original": "Sonic and the Black Knight",
+  "summary": "Sonic and the Black Knight (Wii) statically recompiled from each release's main.dol into a native Windows, Linux and Steam Deck program with controller input replacing Wii Remote motion controls. You supply your own USA, European or Japanese disc image.",
+  "buy": "https://www.amazon.com/s?k=Sonic+and+the+Black+Knight+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "yunophilia/castawayrecomp": {
   "repo": "yunophilia/CastawayRecomp",
@@ -235166,8 +235434,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Final Fantasy Crystal Chronicles Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Final Fantasy Crystal Chronicles",
+  "summary": "Final Fantasy Crystal Chronicles (Nintendo GameCube) decompiled into matching C++ and C source, PAL primary with USA and Japanese configurations, aided by retail symbol files. Assets are not bundled; supply your own disc image for your region to build.",
+  "buy": "https://www.amazon.com/s?k=Final+Fantasy+Crystal+Chronicles+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "zcanann/sfa-decomp": {
   "repo": "zcanann/SFA-Decomp",
