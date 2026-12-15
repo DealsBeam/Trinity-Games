@@ -18884,8 +18884,23 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Gyakuten Saiban Decompilation",
+  "type": "decomp",
+  "platform": "Game Boy Advance",
+  "original": "Phoenix Wright: Ace Attorney",
+  "summary": "A matching decompilation of Gyakuten Saiban (Game Boy Advance, Japan) in C that builds sha1-verified pwaa1 ROMs with the pret-style agbcc/gbagfx toolchain on Linux. The tree ships source-form graphics and matching-decomp data assembled at build time; no ROM is needed.",
+  "buy": "https://www.amazon.com/s?k=Phoenix+Wright+Ace+Attorney+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "atasro2/pwaa2": {
   "repo": "atasro2/pwaa2",
@@ -27722,8 +27737,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Army of Two: The Devil's Cartel Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Army of Two: The Devil's Cartel",
+  "summary": "Army of Two: The Devil's Cartel (Xbox 360) statically recompiled with ReXGlue into a native Windows build with D3D12 or experimental Vulkan rendering. Title Update 1 and your own disc dump are required; the repository contains no game code or data.",
+  "buy": "https://www.amazon.com/s?k=Army+of+Two+The+Devils+Cartel+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "breydominik/zombies-ate-my-neighbors-four-survivors": {
   "repo": "BreyDominik/zombies-ate-my-neighbors-four-survivors",
@@ -36670,8 +36702,24 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "SpaghettiPad (Mario Kart 64 iOS)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mario Kart 64",
+  "summary": "Mario Kart 64 on iPhone and iPad through the SpaghettiKart source port, with native Metal rendering, analog touch controls and Bluetooth controllers. You supply your own US ROM; no game data is bundled, and a complete touch-only Grand Prix is still being verified.",
+  "buy": "https://www.amazon.com/s?k=Mario+Kart+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "chrissotraidis/squirrelpad": {
   "repo": "chrissotraidis/squirrelpad",
@@ -38650,8 +38698,21 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Harvest Moon: Back to Nature Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Harvest Moon: Back to Nature",
+  "summary": "A matching decompilation of Harvest Moon: Back to Nature (PlayStation, USA SLUS_011.15): the C source builds the EXE and its 13 overlays byte for byte. The code binaries need no game data, while building the whole disc image requires your own disc.",
+  "buy": "https://www.amazon.com/s?k=Harvest+Moon+Back+to+Nature+PlayStation&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "coaltergeist/brothership-recomp": {
   "repo": "Coaltergeist/Brothership-Recomp",
@@ -42715,8 +42776,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "F-Zero X 3DS Port (G-Diffuser 3DS)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "F-Zero X",
+  "summary": "F-Zero X (Nintendo 64) ported natively to Old and New Nintendo 3DS homebrew on the G-Diffuser PC port, with stereoscopic 3D, full audio and optional 64DD Expansion Kit support. Convert your own ROM on PC first and dump the console DSP firmware for audio; no ROM or assets are included.",
+  "buy": "https://www.amazon.com/s?k=F-Zero+X+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Nintendo 3DS (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "crypto137/mhserveremu": {
   "repo": "Crypto137/MHServerEmu",
@@ -57652,8 +57730,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Halo: Reach Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Halo: Reach",
+  "summary": "Halo: Reach (Xbox 360) statically recompiled with ReXGlue into a native port playable on Linux, with a Windows build cross-compiled from Linux and tried only under Proton. Campaign, Firefight, Forge and other modes run from your own base disc image.",
+  "buy": "https://www.amazon.com/s?k=Halo+Reach+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "dysasm/ps3recomp-ce": {
   "repo": "dysasm/ps3recomp-ce",
@@ -57710,8 +57805,29 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Robot Wars 64 Recomp (Marchwind 64)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Super Robot Wars 64",
+  "summary": "Super Robot Wars 64 (N64) statically recompiled into a native multi-host port for Windows, macOS, Linux, Steam Deck, Android and Switch homebrew, with five-language translations, widescreen, mods and bug fixes. Your own Japanese ROM is required.",
+  "buy": "https://www.amazon.com/s?k=Super+Robot+Wars+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "macOS",
+   "Linux",
+   "Steam Deck",
+   "Android",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "dzakyraf/fifastreet2012-recomp": {
   "repo": "dzakyraf/fifastreet2012-recomp",
@@ -62823,8 +62939,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Wolfenstein RPG Reverse Engineering",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Mobile",
+  "original": "Wolfenstein RPG",
+  "summary": "Wolfenstein RPG recreated from reverse engineering in SDL2/OpenAL as a C++ remake for Windows and Linux, version 0.1. The code loads the original game data files from your own copy, so it is partly playable rather than a complete release.",
+  "buy": "https://www.amazon.com/s?k=Wolfenstein+RPG+mobile&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "erickgxbriel/littlerecomp": {
   "repo": "erickgxbriel/littlerecomp",
@@ -89414,8 +89546,26 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rock Band 3 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Rock Band 3",
+  "summary": "Rock Band 3 (Xbox 360, title update 5) at an early stage of ReXGlue static recompilation for Windows and Linux, described by its author as playable, but just barely. You need your own game copy and title update; the tree ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Rock+Band+3+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ihhub/fheroes2": {
   "repo": "ihhub/fheroes2",
@@ -89783,8 +89933,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Yo-kai Watch 4++ Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Yo-kai Watch 4++",
+  "summary": "Yo-kai Watch 4++ (Switch, update 2.2.0) statically recompiled into native Windows and Linux builds with a Vulkan renderer, higher resolutions and frame rates, and online play. Beta and playable but not finished; bring your own dump and update.",
+  "buy": "https://www.amazon.com/s?k=Yo-kai+Watch+4+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "ilfforever/yw4recomp-android": {
   "repo": "ILFforever/YW4Recomp-Android",
@@ -112980,8 +113148,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God Hand Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "God Hand",
+  "summary": "God Hand (PlayStation 2, USA SLUS-21503) statically recompiled to a native Windows PC port via PS2Recomp, with 3x resolution and rebindable keyboard and controller prompts. Tested in play through stage 3 bosses against real hardware; later stages are untested.",
+  "buy": "https://www.amazon.com/s?k=God+Hand+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "lasvola/hauntingground-recomp": {
   "repo": "LasVola/hauntingground-recomp",
@@ -119519,8 +119703,28 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tactics Ogre: The Knight of Lodis Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "Tactics Ogre: The Knight of Lodis",
+  "summary": "Tactics Ogre: The Knight of Lodis (Game Boy Advance, US and Japanese versions) statically recompiled with gbarecomp for Android and desktop systems, with widescreen and other optional enhancements. Bring your own ROM; nothing copyrighted is distributed.",
+  "buy": "https://www.amazon.com/s?k=Tactics+Ogre+Knight+of+Lodis+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "luceraproject/abbaye-des-morts": {
   "repo": "luceraproject/abbaye-des-morts",
@@ -125261,8 +125465,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Destroy All Humans! Path of the Furon Recomp (ReDAHM)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Destroy All Humans! Path of the Furon",
+  "summary": "Destroy All Humans! Path of the Furon (Xbox 360) recompiled with the ReXGlue SDK into a Windows PC build you run against your own extracted ISO contents. The minimal tree ships no game files; its only risky path is assets/.gitignore.",
+  "buy": "https://www.amazon.com/s?k=Destroy+All+Humans+Path+of+the+Furon+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "masterspike52/renut": {
   "repo": "masterspike52/reNut",
@@ -127150,8 +127370,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mind over Recomp (Crash: Mind over Mutant)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Crash: Mind over Mutant",
+  "summary": "Crash: Mind over Mutant (Xbox 360, USA) statically recompiled with ReXGlue into a native Windows and Linux port with its own Vulkan renderer. Alpha and playable but not yet played through to the end; your own disc ISO is required, and no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Crash+Mind+over+Mutant+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "maximlopez/heartofdarkness-sdl": {
   "repo": "MaximLopez/HeartOfDarkness-SDL",
@@ -128221,8 +128458,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Smash TV Enhanced PC Recompilation",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Arcade",
+  "original": "Smash TV",
+  "summary": "Smash TV (arcade) statically recompiled into an enhanced native port for Windows and Linux x64, built from your own retail L8 ROM set. Adds a 16:9 widescreen campaign, new weapons and characters, companions and online play; no ROMs, art or audio ship with it.",
+  "buy": "https://www.amazon.com/s?k=Smash+TV+arcade&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mech4decomp/mech4mercdecomp": {
   "repo": "mech4decomp/Mech4MercDecomp",
@@ -136662,8 +136915,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mega Man X2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Mega Man X2",
+  "summary": "Mega Man X2 (Super Nintendo, USA) statically recompiled with snesrecomp into a playable Windows release, with an optional widescreen mod. Nothing ROM-derived is committed; you must supply your own legally obtained ROM matching the documented digest.",
+  "buy": "https://www.amazon.com/s?k=Mega+Man+X2+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "mstan/megamanx3snesrecomp": {
   "repo": "mstan/MegamanX3SNESRecomp",
@@ -140900,8 +141169,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ICO Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "ICO",
+  "summary": "A matching decompilation of ICO (PlayStation 2) that rebuilds byte-identical boot ELF files for seven retail, prototype and demo disc variants with the original toolchain on Linux. No disc data is shipped; you supply your own disc images.",
+  "buy": "https://www.amazon.com/s?k=ICO+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "nathanialf/ico-pc": {
   "repo": "nathanialf/ico-pc",
@@ -153732,8 +154016,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Xenosaga Episode I Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation 2",
+  "original": "Xenosaga Episode I: Der Wille zur Macht",
+  "summary": "A matching decompilation of Xenosaga Episode I: Der Wille zur Macht (PlayStation 2, NTSC-U), reconstructing all 7,645 in-scope functions in C so the six original files rebuild byte for byte. Your own disc files and toolchain are required; no game binaries ship.",
+  "buy": "https://www.amazon.com/s?k=Xenosaga+Episode+I+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "opokxeno/xsg-ii-decomp": {
   "repo": "OpokXeno/xsg-ii-decomp",
@@ -158662,8 +158961,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ghost Recon 2 + Summit Strike XBE Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Tom Clancy's Ghost Recon 2",
+  "summary": "Tom Clancy's Ghost Recon 2 and Ghost Recon 2: Summit Strike (Xbox) recompiled with Xbox XBE Recomp into one native Windows launcher using D3D12, from your own disc files. A distinct project from the approved Vulkan Ghost Recon 2 recomp, and it includes Summit Strike.",
+  "buy": "https://www.amazon.com/s?k=Tom+Clancy%27s+Ghost+Recon+2+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "percangle312/icon-recomp": {
   "repo": "PercAngle312/Icon-Recomp",
@@ -177256,8 +177571,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Guitar Hero: Warriors of Rock Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Guitar Hero: Warriors of Rock",
+  "summary": "Guitar Hero: Warriors of Rock (Xbox 360) statically recompiled with RexGlue into a native Windows PC port with XInput guitar support and decoded audio. This test build needs your own disc files in assets/ and may crash on song transitions.",
+  "buy": "https://www.amazon.com/s?k=Guitar+Hero+Warriors+of+Rock+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ronyxdumb/mkds": {
   "repo": "RonyxDumb/mkds",
@@ -177703,8 +178034,24 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Retro Engine v2 Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Sonic Nexus",
+  "summary": "A complete decompilation of Retro Engine v2, the engine behind the 2008 Sonic Nexus demo, with CMake builds for Windows, macOS and Linux. It needs assets from your own Sonic Nexus copy to run; the tree ships no game assets.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Nexus+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "rsdkmodding/rsdkv3-decompilation": {
   "repo": "RSDKModding/RSDKv3-Decompilation",
@@ -178741,8 +179088,23 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Jet Force Gemini Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Jet Force Gemini",
+  "summary": "A human-made matching decompilation of Jet Force Gemini (Nintendo 64) that builds from the US or kiosk ROM dropped in as baserom.us.z64 on Linux. It aims to reconstruct the game in editable C and ships no assets; PAL and Japanese support is minimal.",
+  "buy": "https://www.amazon.com/s?k=Jet+Force+Gemini+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "ryan-myers/onegaimonsters": {
   "repo": "Ryan-Myers/onegaimonsters",
@@ -179888,8 +180250,24 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ace Combat 3: Electrosphere Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Ace Combat 3: Electrosphere",
+  "summary": "Ace Combat 3: Electrosphere (PlayStation, Japanese Rev 1 discs) statically recompiled from MIPS to C into native Windows builds, including an enhanced Vulkan renderer with widescreen. No game data or translated code is shipped; both of your own discs are required.",
+  "buy": "https://www.amazon.com/s?k=Ace+Combat+3+Electrosphere+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "sal063/ace-combat-5-static-recompilation": {
   "repo": "sal063/Ace-Combat-5-Static-recompilation",
@@ -208330,8 +208708,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Bourne Conspiracy Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Robert Ludlum's The Bourne Conspiracy",
+  "summary": "Robert Ludlum's The Bourne Conspiracy (Xbox 360) statically recompiled with ReXGlue into a native Windows and experimental Linux port with a Vulkan renderer. Fully playable start to finish at 60 fps in testing; your own supported disc ISO is required.",
+  "buy": "https://www.amazon.com/s?k=The+Bourne+Conspiracy+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "thegh0sts/deadpool-ps4-port": {
   "repo": "thegh0sts/Deadpool-PS4-PORT",
@@ -215102,8 +215497,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "LEGO Marvel Super Heroes Android",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "LEGO Marvel Super Heroes",
+  "summary": "LEGO Marvel Super Heroes (PC, 2013) statically recompiled for arm64 Android phones with Vulkan 1.1, using your own PC install files. The repository contains no game code or data; the recompiled code is generated from your copy at build time.",
+  "buy": "https://www.amazon.com/s?k=LEGO+Marvel+Super+Heroes+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "ttom795/oblivion_android": {
   "repo": "ttom795/Oblivion_Android",
@@ -215219,8 +215629,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Metal Gear Rising Switch Recomp (deko3d)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Metal Gear Rising: Revengeance",
+  "summary": "Metal Gear Rising: Revengeance (Xbox 360) statically recompiled with ReXGlue for Nintendo Switch homebrew, rendered through Renut on deko3d. Boots to in-game play on a real Switch; you must supply your own extracted Xbox 360 copy, and no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Metal+Gear+Rising+Revengeance+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "tudorek12345/decomptwdgame1season": {
   "repo": "tudorek12345/decomptwdgame1season",
@@ -221411,8 +221837,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Spore Android Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Spore",
+  "summary": "Spore (with Galactic Adventures) statically recompiled from x86 to arm64 Android, running through the author's own Win32/D3D9 layer over SDL2 and DXVK. All stages, editors, saves and sound work on a Pixel 6; the APK contains no game files.",
+  "buy": "https://www.amazon.com/s?k=Spore+PC&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "viper-bit/retrocast": {
   "repo": "retrocast/retrocast",
