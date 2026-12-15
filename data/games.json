@@ -3552,8 +3552,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Animal Forest e+ Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Animal Forest e+",
+  "summary": "A work-in-progress decompilation of Dobutsu no Mori e+ (Animal Forest e+, Nintendo GameCube, Japan) into C, built from your own disc image. The repository contains no game assets or assembly, and your own copy of the game is required to build it.",
+  "buy": "https://www.amazon.com/s?k=Animal+Forest+e%2B+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "acreteam/cf-decomp": {
   "repo": "ACreTeam/cf-decomp",
@@ -4788,8 +4805,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "THPSource2: Tony Hawk's Pro Skater 2 PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Tony Hawk's Pro Skater 2",
+  "summary": "Tony Hawk's Pro Skater 2 (English PC, 2000) fully decompiled and rebuilt as a native 64-bit game for Windows and Linux, based on OpenTony. Bring your own PC copy; higher resolutions, widescreen and new modes are added, with no game files included.",
+  "buy": "https://www.amazon.com/s?k=Tony+Hawk%27s+Pro+Skater+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "afkarxyz/ramaport": {
   "repo": "afkarxyz/RamaPort",
@@ -10179,8 +10212,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tony Hawk's Pro Skater 2X Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Tony Hawk's Pro Skater 2X",
+  "summary": "Tony Hawk's Pro Skater 2X (Xbox, USA) statically recompiled to native Windows and Linux code with a Vulkan renderer, built on your PC from your own disc image. Widescreen, 120 fps and custom soundtracks are added; no game data or keys ship.",
+  "buy": "https://www.amazon.com/s?k=Tony+Hawk%27s+Pro+Skater+2X+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "almost-drowned-rat/thps2x-recompiled-android": {
   "repo": "almost-drowned-rat/THPS2X-Recompiled-Android",
@@ -10384,8 +10434,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Automobili Lamborghini Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Automobili Lamborghini",
+  "summary": "Automobili Lamborghini (Nintendo 64, USA) statically recompiled into a native port for Windows and Linux, with experimental Android builds, widescreen rendering and larger race fields. You must supply the hash-checked USA ROM; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Automobili+Lamborghini+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "alondero/cm0102-decomp": {
   "repo": "alondero/cm0102-decomp",
@@ -17452,8 +17520,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "God of War: Chains of Olympus Recomp (Olympus)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation Portable",
+  "original": "God of War: Chains of Olympus",
+  "summary": "God of War: Chains of Olympus (PSP, European UCES-00842) statically recompiled with PortableKit into an alpha native port for macOS and Android from your own ISO. Only the opening has been played so far, at 60 fps, with crashes expected.",
+  "buy": "https://www.amazon.com/s?k=God+of+War+Chains+of+Olympus+PlayStation+Portable&tag=indkin-20",
+  "hosts": [
+   "macOS",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Sony+PSP+console&tag=indkin-20"
  },
  "arnaldolima1/gow-ghost-of-sparta-pc": {
   "repo": "arnaldolima1/gow-ghost-of-sparta-pc",
@@ -31805,8 +31890,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Little Planet (Sonic CD)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Sega Mega-CD",
+  "original": "Sonic CD",
+  "summary": "Sonic CD (Mega-CD) recompiled from a byte-identical disassembly into C, running on a scratch-built runtime for Windows, macOS and Linux, tested against the Japanese disc. No BIOS is needed and no game data ships in the tree; releases bundle a remastered opening (fetched with permission); you supply your own disc image.",
+  "buy": "https://www.amazon.com/s?k=Sonic+CD+Sega+Mega-CD&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "carlhako/keen-clone": {
   "repo": "carlhako/keen-clone",
@@ -36574,8 +36676,24 @@
    "topic:source-port"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MaskPad (Majora's Mask iOS)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "The Legend of Zelda: Majora's Mask",
+  "summary": "Majora's Mask on iPhone and iPad through the 2 Ship 2 Harkinian source port, with native Metal rendering and adjustable touch controls. You supply your own ROM; the build clones pinned upstream sources and ships no game data.",
+  "buy": "https://www.amazon.com/s?k=Majora%27s+Mask+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "iOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "chrissotraidis/meleepad": {
   "repo": "chrissotraidis/meleepad",
@@ -42710,8 +42828,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenMCM2 (Motocross Madness 2)",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Motocross Madness 2",
+  "summary": "Motocross Madness 2 engine rewritten from scratch in Rust, running natively on Windows, Linux, macOS and Steam Deck from your own copy, with Motocross Madness 1 support. A free pack of the project's own art also lets it run without the original files.",
+  "buy": "https://www.amazon.com/s?k=Motocross+Madness+2+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "crspytopgn/opensgolf": {
   "repo": "crspytopgn/opensgolf",
@@ -59334,8 +59470,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Scarface: The World Is Yours Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Scarface: The World Is Yours",
+  "summary": "Scarface: The World Is Yours (Xbox) statically recompiled with Xbox XBE Recomp into a native Windows port with Direct3D 12, playable start to finish from your own disc image. AI-assisted development is disclosed; no game assets ship.",
+  "buy": "https://www.amazon.com/s?k=Scarface+The+World+Is+Yours+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "efroemling/ballistica": {
   "repo": "efroemling/ballistica",
@@ -71304,8 +71456,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-05",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ReSettlered II",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "The Settlers II",
+  "summary": "The Settlers II Gold Edition (MS-DOS, 1.51) statically recompiled from its own code into a native C program for Windows, Linux, macOS and Android. There is no emulator and no game files are included; you supply your own GOG copy.",
+  "buy": "https://www.amazon.com/s?k=The+Settlers+II+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "fthomys/resettlered4": {
   "repo": "fthomys/ReSettlered4",
@@ -80201,8 +80371,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Street Fighter EX Plus Alpha Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Street Fighter EX Plus Alpha",
+  "summary": "Street Fighter EX Plus Alpha (PlayStation, USA SLUS-00548) statically recompiled into a Windows port with offline and online rollback Versus. Your own SCPH1001.BIN BIOS and disc image are required; the repository ships no BIOS, images or generated code.",
+  "buy": "https://www.amazon.com/s?k=Street+Fighter+EX+Plus+Alpha+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "guimaxbr/alienportandroid": {
   "repo": "GuimaxBr/AlienPortAndroid",
@@ -106176,8 +106363,23 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ridge Racer Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Ridge Racer",
+  "summary": "A complete matching decompilation of Ridge Racer (PlayStation, Japan SLPS-00001): all 408 game functions in C rebuild PSX.EXE byte for byte, plus a static-recompilation runtime that boots to a race. Your own disc is required; no game data ships.",
+  "buy": "https://www.amazon.com/s?k=Ridge+Racer+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "kazuyette/rr-pc-port": {
   "repo": "kazuyette/rr-pc-port",
@@ -123846,8 +124048,23 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Party 2 Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Mario Party 2",
+  "summary": "A Mario Party 2 (Nintendo 64, US) decompilation in C, built from your own baserom.us.z64 with splat and the project Makefile on Linux. This snapshot has no README and ships no ROM or game assets; the generated asm tree is produced from your baserom at build time.",
+  "buy": "https://www.amazon.com/s?k=Mario+Party+2+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "mariopartyrd/marioparty3": {
   "repo": "mariopartyrd/marioparty3",
@@ -125861,8 +126078,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Tourline Prologue (Gran Turismo 5 Prologue)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Gran Turismo 5 Prologue",
+  "summary": "Gran Turismo 5 Prologue (PS3, US BCUS98158 v03.00) statically recompiled with ps3recomp into a partly playable Windows port, continued from sp00nznet/GT5P. Your own disc and a decrypted EMAIN.ELF are needed; no game files ship.",
+  "buy": "https://www.amazon.com/s?k=Gran+Turismo+5+Prologue+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "mathiaskowoll/bmaa-recomp": {
   "repo": "MathiasKowoll/BMAA-Recomp",
@@ -145054,8 +145287,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Birdman64 (Pilotwings 64)",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Pilotwings 64",
+  "summary": "Pilotwings 64 (Nintendo 64, US) as a native Rust port for Windows, Linux and experimental Android, built on first start from your own ROM by downloading and compiling the open decompilation. Widescreen, high frame rates and split-screen are included.",
+  "buy": "https://www.amazon.com/s?k=Pilotwings+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "noalexan/pikminrecomp": {
   "repo": "noalexan/PikminRecomp",
@@ -157277,8 +157528,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rhythm Heaven Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "Rhythm Heaven",
+  "summary": "A work-in-progress decompilation of Rhythm Heaven (Nintendo DS, USA YLZE01) in C++, aiming to rebuild the ROM from your own copy. No assets or assembly code ship; you supply the base ROM from your own cartridge.",
+  "buy": "https://www.amazon.com/s?k=Rhythm+Heaven+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "patchdev-am2arm/am2r-autopatcher-android": {
   "repo": "PatchDev-AM2ARM/AM2R-Autopatcher-Android",
@@ -163310,8 +163578,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Underworld Revisited",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Ultima Underworld",
+  "summary": "Ultima Underworld I and II reimplemented from scratch in Unity on data read from your own GOG, Steam or EA copy, for Windows and Linux: the first game complete, the second in beta. A distinct project from the approved byte-matching Exhumed port; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Ultima+Underworld+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "pr7games/fifa-08-x360-pc-port": {
   "repo": "pr7games/FIFA-08-X360-PC-PORT",
@@ -170850,8 +171134,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dead Nation PS4 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 4",
+  "original": "Dead Nation",
+  "summary": "Dead Nation (PlayStation 4) running its own x86-64 code natively on Windows, Linux and Steam Deck, with reimplemented PS4 libraries and Vulkan rendering. Setup requires your decrypted CUSA00236 dump and its 1.03 update; no game files are included.",
+  "buy": "https://www.amazon.com/s?k=Dead+Nation+PlayStation+4&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "update"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "rcostanza/deception-iv-nightmareprincess-recomp": {
   "repo": "rcostanza/Deception-IV-NightmarePrincess-recomp",
@@ -185425,8 +185727,26 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Noble Archimedes (Curse of Darkness)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Castlevania: Curse of Darkness",
+  "summary": "Castlevania: Curse of Darkness from the original Xbox statically recompiled to native code for Windows, Linux and Android, generating the game locally from your own extracted USA disc. No disc image, executable or game assets are included.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Curse+of+Darkness+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "sergiomanzur/regaiden-recomp": {
   "repo": "sergiomanzur/regaiden-recomp",
@@ -198124,8 +198444,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "JSRF-PC (Jet Set Radio Future)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Jet Set Radio Future",
+  "summary": "Jet Set Radio Future (Xbox, USA) statically recompiled into a native Windows and Linux program built on JSRF Unleashed, distinct from the approved Miggas recomp. First start builds the engine from your own disc; the author reports 100% completion is verified.",
+  "buy": "https://www.amazon.com/s?k=Jet+Set+Radio+Future+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "sprucey149/openbf": {
   "repo": "sprucey149/openbf",
@@ -208010,8 +208347,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Twisted Metal: Black Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Twisted Metal: Black",
+  "summary": "Twisted Metal: Black (PlayStation 2, USA SCUS-97101) statically recompiled to C++ on BozoEngine into a native Windows and Linux port reported playable at full speed. You build it locally from your own disc; no ELF, modules or data archives are included.",
+  "buy": "https://www.amazon.com/s?k=Twisted+Metal+Black+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "thebozos/vp2s_recomp": {
   "repo": "TheBozos/VP2S_Recomp",
@@ -231295,8 +231649,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-27",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "AW Recomp (Advanced Warfare Android)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty: Advanced Warfare",
+  "summary": "Call of Duty: Advanced Warfare (Xbox 360) statically recompiled with XenonRecomp into a native Android ARM64 app, built on-device from your own game and install discs. It is a first release: no level has yet been played start to finish by a person.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Advanced+Warfare+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "yassinsolim/bo1-recomp": {
   "repo": "yassinsolim/bo1-recomp",
