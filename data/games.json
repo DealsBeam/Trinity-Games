@@ -710,7 +710,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:54:03Z",
+  "pushedAt": "2026-12-15T13:00:21Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -2920,7 +2920,7 @@
   "repo": "abhishekraj038252-byte/recompstore-ps5-homebrew-store",
   "url": "https://github.com/abhishekraj038252-byte/recompstore-ps5-homebrew-store",
   "description": "Add ROMs and DLC, then install and update PS5 ports with RecompStore.",
-  "stars": 214,
+  "stars": 215,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T19:13:10Z",
@@ -4300,7 +4300,7 @@
   "stars": 2222,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T08:08:25Z",
+  "pushedAt": "2026-12-15T13:00:02Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.25",
@@ -4998,7 +4998,7 @@
   "stars": 24,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:42:02Z",
+  "pushedAt": "2026-12-15T12:59:47Z",
   "license": "MIT",
   "release": {
    "tag": "v0.9.10",
@@ -29519,7 +29519,7 @@
   "stars": 26,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:15:02Z",
+  "pushedAt": "2026-12-15T12:58:38Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -30143,7 +30143,7 @@
   "stars": 83,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:17Z",
+  "pushedAt": "2026-12-15T12:59:34Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.16.4",
@@ -51432,7 +51432,7 @@
   "stars": 5,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:10Z",
+  "pushedAt": "2026-12-15T12:58:54Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -65846,7 +65846,7 @@
   "repo": "exoteric33/ps2-native-recomp",
   "url": "https://github.com/exoteric33/ps2-native-recomp",
   "description": "Turns a PS2 disc image into a native PC program by static recompilation; builds on ps2-web-recomp (MIT). Work in progress. Bring your own disc.",
-  "stars": 287,
+  "stars": 288,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T09:54:52Z",
@@ -68541,7 +68541,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:58:21Z",
+  "pushedAt": "2026-12-15T13:01:05Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.2.0",
@@ -74854,11 +74854,11 @@
   "stars": 111,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:49:06Z",
+  "pushedAt": "2026-12-15T13:00:27Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v1.2.34",
-   "date": "2026-12-14T01:54:22Z"
+   "tag": "v1.2.35",
+   "date": "2026-12-15T13:00:28Z"
   },
   "sources": [
    "porthub",
@@ -86448,10 +86448,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 13511,
+  "stars": 13514,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:00Z",
+  "pushedAt": "2026-12-15T13:00:27Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher@0.2.110",
@@ -97454,7 +97454,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:47:04Z",
+  "pushedAt": "2026-12-15T13:00:34Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -98891,7 +98891,7 @@
   "repo": "jhaizhou-ops/S2Arm",
   "url": "https://github.com/jhaizhou-ops/S2Arm",
   "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
-  "stars": 5054,
+  "stars": 5055,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T11:28:00Z",
@@ -99338,7 +99338,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T20:40:28Z",
+  "pushedAt": "2026-12-15T13:00:49Z",
   "license": "MIT",
   "release": {
    "tag": "v3.3.0",
@@ -108372,7 +108372,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:53:55Z",
+  "pushedAt": "2026-12-15T12:59:20Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -114007,7 +114007,7 @@
   "stars": 17071,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:56:07Z",
+  "pushedAt": "2026-12-15T12:59:20Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -119247,7 +119247,7 @@
   "stars": 436,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:37:56Z",
+  "pushedAt": "2026-12-15T13:00:23Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -119344,7 +119344,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-07-30T09:26:11Z",
+  "pushedAt": "2026-12-15T13:00:04Z",
   "license": null,
   "release": {
    "tag": "v0.4",
@@ -123937,7 +123937,7 @@
   "stars": 3,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T05:57:03Z",
+  "pushedAt": "2026-12-15T13:00:19Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v0.4.0",
@@ -128091,7 +128091,7 @@
   "stars": 100,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:03Z",
+  "pushedAt": "2026-12-15T13:00:19Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v2.17",
@@ -130394,7 +130394,7 @@
   "stars": 156,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:37:12Z",
+  "pushedAt": "2026-12-15T12:59:26Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "v2.93d",
@@ -141031,7 +141031,7 @@
   "stars": 4,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:44:09Z",
+  "pushedAt": "2026-12-15T13:01:18Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -147964,7 +147964,7 @@
  "noxiousgit/sporecreatures-recomp": {
   "repo": "NoxiousGit/SporeCreatures-Recomp",
   "url": "https://github.com/NoxiousGit/SporeCreatures-Recomp",
-  "description": "Unofficial community Android ARM64 port of Spore Creatures. Build locally from your own compatible IPA with a Windows static recompiler and optional HD restoration.",
+  "description": "Native Android ARM64 static recompilation and portable Builder for Spore Creatures.",
   "stars": 0,
   "archived": false,
   "fork": false,
@@ -167547,7 +167547,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:55:09Z",
+  "pushedAt": "2026-12-15T13:00:09Z",
   "license": null,
   "release": null,
   "sources": [
@@ -175049,7 +175049,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:43:01Z",
+  "pushedAt": "2026-12-15T12:59:12Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.12.0",
@@ -175932,7 +175932,7 @@
   "repo": "Revivedx/SavageWindRecomp",
   "url": "https://github.com/Revivedx/SavageWindRecomp",
   "description": "Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.",
-  "stars": 5969,
+  "stars": 5970,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T12:13:57Z",
@@ -183848,7 +183848,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:17Z",
+  "pushedAt": "2026-12-15T13:01:06Z",
   "license": "MIT",
   "release": {
    "tag": "v0.14.0",
@@ -185075,7 +185075,7 @@
   "stars": 10,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:35:35Z",
+  "pushedAt": "2026-12-15T13:01:10Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -192284,7 +192284,7 @@
   "repo": "skate6743/skate2-rust-port",
   "url": "https://github.com/skate6743/skate2-rust-port",
   "description": "Port of Skate 2 rewritten in Rust natively for PC.",
-  "stars": 167,
+  "stars": 168,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-06T19:01:25Z",
@@ -212307,7 +212307,7 @@
   "stars": 66,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:56:38Z",
+  "pushedAt": "2026-12-15T13:00:22Z",
   "license": "CC0-1.0",
   "release": null,
   "sources": [
@@ -216052,7 +216052,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:37:15Z",
+  "pushedAt": "2026-12-15T12:58:14Z",
   "license": null,
   "release": null,
   "sources": [
@@ -223768,7 +223768,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:54:25Z",
+  "pushedAt": "2026-12-15T13:00:53Z",
   "license": "AGPL-3.0",
   "release": null,
   "sources": [
@@ -224080,7 +224080,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:43:01Z",
+  "pushedAt": "2026-12-15T12:59:12Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.12.0",
@@ -239222,7 +239222,7 @@
   "stars": 10896,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:57:17Z",
+  "pushedAt": "2026-12-15T12:57:58Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "build-650",
