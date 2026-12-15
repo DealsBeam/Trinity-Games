@@ -710,7 +710,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:46:48Z",
+  "pushedAt": "2026-12-15T02:49:48Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -44516,7 +44516,7 @@
   "stars": 9,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:47:06Z",
+  "pushedAt": "2026-12-15T02:49:46Z",
   "license": "AGPL-3.0",
   "release": null,
   "sources": [
@@ -59592,7 +59592,7 @@
   "stars": 6604,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:39:04Z",
+  "pushedAt": "2026-12-15T02:48:01Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.0.1",
@@ -68182,7 +68182,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:25:34Z",
+  "pushedAt": "2026-12-15T02:48:34Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.2.0",
@@ -78433,7 +78433,7 @@
   "repo": "gothamor/gta-vcs-recomp",
   "url": "https://github.com/gothamor/gta-vcs-recomp",
   "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
-  "stars": 864,
+  "stars": 865,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-11-27T01:16:53Z",
@@ -79284,7 +79284,7 @@
   "stars": 105,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:25:30Z",
+  "pushedAt": "2026-12-15T02:48:33Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -86010,10 +86010,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 13007,
+  "stars": 13011,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:46:19Z",
+  "pushedAt": "2026-12-15T02:50:01Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher@0.2.110",
@@ -92716,7 +92716,7 @@
   "stars": 3296,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:14:46Z",
+  "pushedAt": "2026-12-15T02:49:24Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v3.4.1",
@@ -94442,7 +94442,7 @@
   "stars": 30,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:14:49Z",
+  "pushedAt": "2026-12-15T02:47:22Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.0-dev.77-setup-display",
@@ -100522,7 +100522,7 @@
   "stars": 695,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:45:11Z",
+  "pushedAt": "2026-12-15T02:47:09Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.2.2",
@@ -100656,7 +100656,7 @@
   "repo": "joncampbell123/dosbox-x",
   "url": "https://github.com/joncampbell123/dosbox-x",
   "description": "DOSBox-X fork of the DOSBox project",
-  "stars": 3845,
+  "stars": 3846,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T19:35:16Z",
@@ -102639,11 +102639,11 @@
   "stars": 14,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T16:27:20Z",
+  "pushedAt": "2026-12-15T02:50:32Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "latest",
-   "date": "2026-12-12T16:41:21Z"
+   "date": "2026-12-15T02:50:39Z"
   },
   "sources": [
    "topic:decompilation"
@@ -104695,8 +104695,7 @@
   "license": "MIT",
   "release": null,
   "sources": [
-   "topic:pc-port",
-   "topic:static-recompilation"
+   "topic:pc-port"
   ],
   "firstSeen": "2026-12-13",
   "approved": false,
@@ -107805,7 +107804,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:45:42Z",
+  "pushedAt": "2026-12-15T02:48:44Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -113355,7 +113354,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 17005,
+  "stars": 17006,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T02:42:05Z",
@@ -124207,7 +124206,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:52:24Z",
+  "pushedAt": "2026-12-15T02:50:23Z",
   "license": null,
   "release": null,
   "sources": [
@@ -129550,7 +129549,7 @@
   "repo": "MeganGrass/bio2-ds",
   "url": "https://github.com/MeganGrass/bio2-ds",
   "description": "Resident Evil 2 Dual Shock Version (PS1/1998) Complete Decompilation",
-  "stars": 32,
+  "stars": 33,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T00:00:40Z",
@@ -141889,7 +141888,7 @@
   "repo": "NationalSecurityAgency/ghidra",
   "url": "https://github.com/NationalSecurityAgency/ghidra",
   "description": "Ghidra is a software reverse engineering (SRE) framework",
-  "stars": 103068,
+  "stars": 103069,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T20:07:01Z",
@@ -154932,7 +154931,7 @@
   "stars": 126,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:38:37Z",
+  "pushedAt": "2026-12-15T02:47:49Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v2.0.3",
@@ -182694,7 +182693,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:45:20Z",
+  "pushedAt": "2026-12-15T02:49:28Z",
   "license": "MIT",
   "release": {
    "tag": "v0.13.0",
@@ -185393,11 +185392,11 @@
   "stars": 17713,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:44:06Z",
+  "pushedAt": "2026-12-15T02:48:27Z",
   "license": "MIT",
   "release": {
-   "tag": "gui-v1.0.202612150146",
-   "date": "2026-12-15T01:47:49Z"
+   "tag": "gui-v1.0.202612150246",
+   "date": "2026-12-15T02:48:25Z"
   },
   "sources": [
    "awesome-switch-recomp",
@@ -187041,13 +187040,14 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:47:18Z",
+  "pushedAt": "2026-12-15T02:48:04Z",
   "license": "MIT",
   "release": {
    "tag": "v0.3.6-beta",
    "date": "2026-12-13T14:45:07Z"
   },
   "sources": [
+   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-12-07",
@@ -206750,7 +206750,7 @@
   "stars": 74,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:38:25Z",
+  "pushedAt": "2026-12-15T02:48:19Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -235508,7 +235508,7 @@
   "repo": "zeldaret/oot",
   "url": "https://github.com/zeldaret/oot",
   "description": "Decompilation of The Legend of Zelda: Ocarina of Time",
-  "stars": 5833,
+  "stars": 5832,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-09T18:47:02Z",
@@ -237738,7 +237738,7 @@
   "stars": 575,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T02:21:20Z",
+  "pushedAt": "2026-12-15T02:50:37Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "2.55.19",
