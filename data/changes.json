@@ -2,6 +2,12 @@
  {
   "at": "2026-12-15",
   "type": "release",
+  "repo": "nathanialf/ico-pc",
+  "tag": "v0.12.5"
+ },
+ {
+  "at": "2026-12-15",
+  "type": "release",
   "repo": "VCKing101/Dissidia012-pc",
   "tag": "v0.10.2"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
   "tag": "v0.2.76"
- },
- {
-  "at": "2026-12-12",
-  "type": "release",
-  "repo": "cuesta4/GOW3rehooked",
-  "tag": "v0.4.0-beta"
  }
 ]
