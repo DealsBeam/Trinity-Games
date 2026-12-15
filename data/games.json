@@ -2221,7 +2221,7 @@
   "stars": 29,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-08T13:06:04Z",
+  "pushedAt": "2026-12-15T01:42:27Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -2922,7 +2922,7 @@
   "repo": "abhishekraj038252-byte/recompstore-ps5-homebrew-store",
   "url": "https://github.com/abhishekraj038252-byte/recompstore-ps5-homebrew-store",
   "description": "Add ROMs and DLC, then install and update PS5 ports with RecompStore.",
-  "stars": 45,
+  "stars": 46,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T19:13:10Z",
@@ -20526,7 +20526,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:12:21Z",
+  "pushedAt": "2026-12-15T01:41:04Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -20546,7 +20546,7 @@
   "stars": 200,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:12:21Z",
+  "pushedAt": "2026-12-15T01:41:04Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.5.1",
@@ -28708,7 +28708,7 @@
   "stars": 6,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:16:00Z",
+  "pushedAt": "2026-12-15T01:42:27Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.2",
@@ -46234,7 +46234,7 @@
   "stars": 772,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-13T03:03:00Z",
+  "pushedAt": "2026-12-15T01:41:25Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v3.3.1",
@@ -60348,7 +60348,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:37:11Z",
+  "pushedAt": "2026-12-15T01:41:17Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.8.0-alpha",
@@ -61419,7 +61419,7 @@
   "repo": "elyosh/OpenXW",
   "url": "https://github.com/elyosh/OpenXW",
   "description": null,
-  "stars": 140,
+  "stars": 141,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-06T10:57:06Z",
@@ -80185,7 +80185,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:24:40Z",
+  "pushedAt": "2026-12-15T01:43:48Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -85636,10 +85636,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 12946,
+  "stars": 12951,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:38:09Z",
+  "pushedAt": "2026-12-15T01:41:05Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher@0.2.110",
@@ -96535,7 +96535,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:21:59Z",
+  "pushedAt": "2026-12-15T01:42:11Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -97466,7 +97466,7 @@
   "stars": 115,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T23:23:38Z",
+  "pushedAt": "2026-12-15T01:42:39Z",
   "license": "CC0-1.0",
   "release": {
    "tag": "0.0.11",
@@ -107343,7 +107343,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:35:59Z",
+  "pushedAt": "2026-12-15T01:41:30Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -109704,7 +109704,7 @@
   "stars": 162,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:33:50Z",
+  "pushedAt": "2026-12-15T01:43:13Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -112894,7 +112894,7 @@
   "repo": "larpcity/larp",
   "url": "https://github.com/larpcity/larp",
   "description": "LarpCity main repository.",
-  "stars": 17000,
+  "stars": 17001,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T01:30:49Z",
@@ -114938,7 +114938,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:23:16Z",
+  "pushedAt": "2026-12-15T01:43:44Z",
   "license": null,
   "release": {
    "tag": "v0.9.14",
@@ -118225,7 +118225,7 @@
   "stars": 110,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:39:04Z",
+  "pushedAt": "2026-12-15T01:39:51Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.4.63",
@@ -138810,7 +138810,7 @@
   "stars": 412,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:04:45Z",
+  "pushedAt": "2026-12-15T01:41:23Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -145945,7 +145945,7 @@
   "stars": 2335,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:37:17Z",
+  "pushedAt": "2026-12-15T01:42:20Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "1.37.0",
@@ -169952,7 +169952,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:30:44Z",
+  "pushedAt": "2026-12-15T01:43:29Z",
   "license": "CC0-1.0",
   "release": {
    "tag": "v0.2.0",
@@ -171410,7 +171410,7 @@
   "repo": "redeclipse/base",
   "url": "https://github.com/redeclipse/base",
   "description": "Base environment for Red Eclipse and associated source files.",
-  "stars": 550,
+  "stars": 549,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T12:42:51Z",
@@ -178933,7 +178933,7 @@
   "stars": 284,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:27:42Z",
+  "pushedAt": "2026-12-15T01:42:01Z",
   "license": "GPL-2.0",
   "release": {
    "tag": "rygt-2026-12-03",
@@ -181615,7 +181615,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:39:49Z",
+  "pushedAt": "2026-12-15T01:42:11Z",
   "license": "MIT",
   "release": {
    "tag": "v0.13.0",
@@ -184314,11 +184314,11 @@
   "stars": 17713,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:38:06Z",
+  "pushedAt": "2026-12-15T01:41:58Z",
   "license": "MIT",
   "release": {
-   "tag": "gui-v1.0.202612150120",
-   "date": "2026-12-15T01:22:48Z"
+   "tag": "gui-v1.0.202612150140",
+   "date": "2026-12-15T01:41:56Z"
   },
   "sources": [
    "awesome-switch-recomp",
@@ -187425,7 +187425,7 @@
   "stars": 32,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T23:33:43Z",
+  "pushedAt": "2026-12-15T01:43:39Z",
   "license": "MIT",
   "release": {
    "tag": "v1.1.1",
@@ -192092,7 +192092,7 @@
   "stars": 161,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T08:15:25Z",
+  "pushedAt": "2026-12-15T01:42:26Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -196842,7 +196842,7 @@
   "stars": 351,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:28:14Z",
+  "pushedAt": "2026-12-15T01:41:15Z",
   "license": "MIT",
   "release": {
    "tag": "v0.6.1",
@@ -211862,8 +211862,7 @@
    "gamingnews5-decomps",
    "porthub",
    "topic:pc-port",
-   "topic:recompilation",
-   "topic:static-recompilation"
+   "topic:recompilation"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -214804,7 +214803,7 @@
   "stars": 8,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:26:56Z",
+  "pushedAt": "2026-12-15T01:42:58Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -217233,7 +217232,7 @@
   "stars": 37,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:32:25Z",
+  "pushedAt": "2026-12-15T01:42:18Z",
   "license": "MIT",
   "release": {
    "tag": "launcher-v0.4.2",
@@ -217241,6 +217240,8 @@
   },
   "sources": [
    "native-ports",
+   "topic:recompilation",
+   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
@@ -222126,7 +222127,7 @@
   "stars": 221,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T01:39:43Z",
+  "pushedAt": "2026-12-15T01:42:34Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "launcher-v1.26.2",
@@ -226986,7 +226987,7 @@
   "stars": 97,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T00:45:23Z",
+  "pushedAt": "2026-12-15T01:40:36Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.17",
@@ -232587,7 +232588,7 @@
   "repo": "YuriPlanet/vera20k",
   "url": "https://github.com/YuriPlanet/vera20k",
   "description": "Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》",
-  "stars": 1269,
+  "stars": 1270,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T00:27:24Z",
@@ -232744,7 +232745,7 @@
   "repo": "YuriPlanet/vera20k",
   "url": "https://github.com/YuriPlanet/vera20k",
   "description": "Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》",
-  "stars": 1269,
+  "stars": 1270,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T00:27:24Z",
@@ -236379,7 +236380,7 @@
   "stars": 575,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T00:30:24Z",
+  "pushedAt": "2026-12-15T01:43:17Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "2.55.19",
