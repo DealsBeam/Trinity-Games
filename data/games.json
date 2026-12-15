@@ -10852,8 +10852,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Black Ops II 360-NX Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty: Black Ops II",
+  "summary": "Call of Duty: Black Ops II (Xbox 360, Title Update 18) statically recompiled from PowerPC to C++ for Nintendo Switch homebrew and Windows, with its own Vulkan renderer. Campaign, bot multiplayer and every Zombies map are documented; build it from your own 360 copy and TU18.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+Black+Ops+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Nintendo Switch (homebrew)"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc",
+   "update"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "alvarollopezgarcia-cpu/doa4-recomp": {
   "repo": "alvarollopezgarcia-cpu/doa4-recomp",
@@ -13675,8 +13693,26 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Suffering Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "The Suffering",
+  "summary": "The Suffering (original Xbox, USA) statically recompiled on the XboxXBERecomp SDK to native Windows and Linux/Steam Deck, built locally from your own disc image mounted read-only. No game assets, XBE or generated code ships.",
+  "buy": "https://www.amazon.com/s?k=The+Suffering+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "anthoo582/retrace-mcp": {
   "repo": "anthoo582/retrace-mcp",
@@ -74907,8 +74943,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Killer Instinct Gold Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Killer Instinct Gold",
+  "summary": "Killer Instinct Gold (Nintendo 64, US Rev 2 v1.2) statically recompiled with N64Recomp and RT64 into a native Windows program, with an experimental Linux build from source. Intro, character select and full fights work; saving and every character/stage are still being checked.",
+  "buy": "https://www.amazon.com/s?k=Killer+Instinct+Gold+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "geno55/wg3d-recomp": {
   "repo": "geno55/wg3d-recomp",
@@ -81533,8 +81586,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Resident Evil: Dead Aim PC Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Resident Evil: Dead Aim",
+  "summary": "Resident Evil: Dead Aim (PlayStation 2, USA SLUS-20669) as a fan-made native Windows port. The launcher downloads verified build tools and prepares the game locally from your own ISO, which it still reads; the game is playable start to finish. No game data is included.",
+  "buy": "https://www.amazon.com/s?k=Resident+Evil+Dead+Aim+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "hab3x/biohazard-1-2-decomp": {
   "repo": "HAB3X/Biohazard-1-2-Decomp",
@@ -95087,8 +95156,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Dragon Ball Z: Super Saiya Densetsu Rust",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "Dragon Ball Z: Super Saiya Densetsu",
+  "summary": "Dragon Ball Z: Super Saiya Densetsu (SNES, 1992) rewritten in Rust from your own ROM, with a frame-verified Classic mode, a 65816-to-Rust recompiled mode and an HD widescreen remaster on Windows and Android. No ROM or original assets ship.",
+  "buy": "https://www.amazon.com/s?k=Dragon+Ball+Z+Super+Saiya+Densetsu+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "jackruss9/dq8-recompiled": {
   "repo": "JackRuss9/DQ8-Recompiled",
@@ -96919,8 +97005,24 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Body Harvest Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Body Harvest",
+  "summary": "A matching decompilation of Body Harvest (Nintendo 64, US/EU) in C, with code decompilation claimed complete. Documented Windows and Linux flows extract your own baserom and build it back, printing a matching-ROM OK on success. No ROM or release ships.",
+  "buy": "https://www.amazon.com/s?k=Body+Harvest+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jazzneo/gb3-recompiler": {
   "repo": "Jazzneo/gb3-recompiler",
@@ -105551,8 +105653,22 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Super Mario Land 3: Wario Land Disassembly",
+  "type": "decomp",
+  "platform": "Game Boy",
+  "original": "Super Mario Land 3: Wario Land",
+  "summary": "A disassembly of Super Mario Land 3: Wario Land (Game Boy) in RGBDS assembly that builds a bit-perfect ROM with the shipped Windows batch script and toolchain. Game data ships in source form; your ROM is only compared against the result.",
+  "buy": "https://www.amazon.com/s?k=Super+Mario+Land+3+Wario+Land+Game+Boy&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-15"
  },
  "kakashurukiora/the-only-one-project": {
   "repo": "KaKaShUruKioRa/The-Only-One-Project",
@@ -134434,8 +134550,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mega Man Zero 3 Decompilation (rmz3)",
+  "type": "decomp",
+  "platform": "Game Boy Advance",
+  "original": "Mega Man Zero 3",
+  "summary": "A matching decompilation of Mega Man Zero 3 (Game Boy Advance, Japanese) in C and assembly, using the pret/agbcc toolchain to rebuild the SHA-1-pinned ROM. Source-form graphics and sound data ship in the tree; no ROM is needed to build.",
+  "buy": "https://www.amazon.com/s?k=Mega+Man+Zero+3+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "mnalis/ironseed_fpc": {
   "repo": "mnalis/ironseed_fpc",
@@ -138456,8 +138589,26 @@
    "porthub"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Legend of Zelda: The Minish Cap Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Game Boy Advance",
+  "original": "The Legend of Zelda: The Minish Cap",
+  "summary": "The Legend of Zelda: The Minish Cap (Game Boy Advance, USA) statically recompiled ARM7TDMI-to-C on the author's gbarecomp framework, with a Windows release and experimental Android build. It boots into gameplay with saves and an interpreter-to-JIT fallback; supply your own ROM and BIOS.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+The+Minish+Cap+Game+Boy+Advance&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Android"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump",
+   "bios"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Game+Boy+Advance+console&tag=indkin-20"
  },
  "mstan/pokemonredandbluerecomp": {
   "repo": "mstan/PokemonRedAndBlueRecomp",
@@ -140669,8 +140820,24 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Touhou 4: Lotus Land Story Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC-9801",
+  "original": "Touhou 4: Lotus Land Story",
+  "summary": "Touhou 4: Lotus Land Story (PC-9801, Japanese full version) reconstructed in C++ with a portable Windows/Linux build that needs no DOS emulator. Prepare an HDI container from your own installer files; Normal, Extra, Music Room, endings and saves are supported with sound.",
+  "buy": "https://www.amazon.com/s?k=Touhou+4+Lotus+Land+Story+PC-9801&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15"
  },
  "n0zom1z0/th05": {
   "repo": "N0zoM1z0/th05",
@@ -144383,8 +144550,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shadow Hearts: Nocturne",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Koudelka / Shadow Hearts / Shadow Hearts: Covenant / Shadow Hearts: From the New World",
+  "summary": "Koudelka (PS1) and Shadow Hearts, Covenant and From the New World (PS2) statically recompiled on your PC from your own discs into native Windows builds. In beta: Koudelka is tracked through Disc 2 and into Disc 3, the later games to their first battles. No game code, BIOS or disc data ships.",
+  "buy": "https://www.amazon.com/s?k=Shadow+Hearts+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "nfroggy/openmadoola": {
   "repo": "nfroggy/openmadoola",
@@ -145004,8 +145187,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-06",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DOOM Eternal Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "DOOM Eternal",
+  "summary": "DOOM Eternal (PC, 2020) statically recompiled from its Windows executable to native Apple Silicon macOS, with id Tech 7 rendering on Metal instead of Vulkan. The installer builds it from your own Steam or GOG copy; no game code or data ships.",
+  "buy": "https://www.amazon.com/s?k=DOOM+Eternal+PC&tag=indkin-20",
+  "hosts": [
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15"
  },
  "nightsightproductions/doom-recomp": {
   "repo": "NightSightProductions/DOOM-Recomp",
@@ -170232,8 +170430,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Genma Onimusha Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Genma Onimusha",
+  "summary": "Genma Onimusha (original Xbox, USA) statically recompiled with Xbox XBE Recomp into a native Windows port, with an experimental Linux build, from your own disc image or extracted folder. No game code or assets ship in the repository or releases.",
+  "buy": "https://www.amazon.com/s?k=Genma+Onimusha+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "rafarvns/tiny-toon-acme-all-stars---native": {
   "repo": "rafarvns/Tiny-Toon-Acme-All-Stars---Native",
@@ -182648,8 +182863,24 @@
    "topic:static-recompilation"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "PlayStation All-Stars Battle Royale Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "PlayStation All-Stars Battle Royale",
+  "summary": "PlayStation All-Stars Battle Royale (PlayStation 3) statically recompiled with a ps3recomp fork into a native Windows D3D12 port, built from your own disc or US digital PKG and licence and updated to 1.12 by the launcher. No game files ship.",
+  "buy": "https://www.amazon.com/s?k=PlayStation+All-Stars+Battle+Royale+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "samuelmadureira23/lbp-port": {
   "repo": "samuelMadureira23/lbp-port",
@@ -184941,8 +185172,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kirby and the Forgotten Land Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Kirby and the Forgotten Land",
+  "summary": "Kirby and the Forgotten Land (Nintendo Switch, base v1.0.0) statically recompiled with LAS Recomp for Windows, with an untested Linux AppImage; it boots, plays the opening and first stage, and tours all 109 stages from your own exefs/romfs dump. No game files ship.",
+  "buy": "https://www.amazon.com/s?k=Kirby+and+the+Forgotten+Land+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "scd5dev/grannydecompilation": {
   "repo": "scd5dev/GrannyDecompilationLegacy",
@@ -185653,8 +185901,25 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sheep, Dog 'n' Wolf: Rewooled",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Sheep, Dog 'n' Wolf",
+  "summary": "Sheep, Dog 'n' Wolf (Sheep Raider, PC) reimplemented in SDL3 with Vulkan, DirectX 12 and Metal renderers, unlocked framerate and bug fixes for Windows, Linux and macOS. It is stable and fully completable from your own PC game files; no assets are included.",
+  "buy": "https://www.amazon.com/s?k=Sheep+Dog+n+Wolf+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15"
  },
  "se2ba4st6ia8n18/nitro-kart-recompiled": {
   "repo": "se2ba4st6ia8n18/Nitro-Kart-Recompiled",
@@ -187028,8 +187293,27 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "ISSD Native (International Superstar Soccer Deluxe)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Super Nintendo",
+  "original": "International Superstar Soccer Deluxe",
+  "summary": "International Superstar Soccer Deluxe (SNES, USA) with its 65816 code translated to C, running natively with widescreen, campaign saves and local multiplayer on Windows, Linux, Steam Deck and Android. Bring your own headerless ROM dump; no ROM ships.",
+  "buy": "https://www.amazon.com/s?k=International+Superstar+Soccer+Deluxe+Super+Nintendo&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=Super+Nintendo+console&tag=indkin-20"
  },
  "sergiomanzur/moondancer": {
   "repo": "sergiomanzur/MoonDancer",
@@ -199506,8 +199790,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Castlevania Chronicles Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Castlevania Chronicles",
+  "summary": "Castlevania Chronicles (PlayStation, USA SLUS-01384) experimentally recompiled with RecompOne for Windows, macOS and Linux. All eight stage overlays are registered, but full playthrough validation is still under way; choose your own USA CUE/BIN or CHD disc in the launcher.",
+  "buy": "https://www.amazon.com/s?k=Castlevania+Chronicles+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-15",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "spiffcode/hostile-takeover": {
   "repo": "spiffcode/hostile-takeover",
@@ -212747,8 +213049,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "iwd2r (Icewind Dale II Resurrected)",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Icewind Dale II",
+  "summary": "Icewind Dale II (PC) engine decompiled function by function and rebuilt natively for Windows, Linux and macOS, matched against the original through character creation and the first fight. Bring your own GOG copy; no game content ships.",
+  "buy": "https://www.amazon.com/s?k=Icewind+Dale+II+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-15"
  },
  "thijs2004/cyport": {
   "repo": "Thijs2004/CyPort",
