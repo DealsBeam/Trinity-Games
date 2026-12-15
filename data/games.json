@@ -2152,7 +2152,7 @@
   "repo": "999sian/melee-pc",
   "url": "https://github.com/999sian/melee-pc",
   "description": "Native PC port of Super Smash Bros. Melee (NTSC-U 1.02), built from doldecomp/melee on aurora. No game data; bring your own disc.",
-  "stars": 630,
+  "stars": 629,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-10-20T23:52:18Z",
@@ -3191,7 +3191,7 @@
   "stars": 2,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:08:22Z",
+  "pushedAt": "2026-12-15T12:14:23Z",
   "license": null,
   "release": null,
   "sources": [
@@ -12692,7 +12692,7 @@
   "repo": "Angle-Brackets/UprisingRecompiled",
   "url": "https://github.com/Angle-Brackets/UprisingRecompiled",
   "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
-  "stars": 168,
+  "stars": 167,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T10:12:06Z",
@@ -17491,7 +17491,7 @@
   "stars": 7,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T04:09:14Z",
+  "pushedAt": "2026-12-15T12:16:18Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.1.1",
@@ -17788,11 +17788,11 @@
   "stars": 19,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:09:31Z",
+  "pushedAt": "2026-12-15T12:14:32Z",
   "license": "MIT",
   "release": {
-   "tag": "v1.1",
-   "date": "2024-05-31T04:54:12Z"
+   "tag": "v1.2",
+   "date": "2026-12-15T12:14:33Z"
   },
   "sources": [
    "osgameclones"
@@ -20017,7 +20017,7 @@
   "repo": "Awakenchan/LanternEngine",
   "url": "https://github.com/Awakenchan/LanternEngine",
   "description": "Lantern Engine: run your own copy of Bloodborne on Windows. A launcher and engine where the game's code runs natively; bring your own game dump.",
-  "stars": 2233,
+  "stars": 2234,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-07T02:42:58Z",
@@ -26781,7 +26781,7 @@
   "repo": "bonemeld/El1xr",
   "url": "https://github.com/bonemeld/El1xr",
   "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on VIctory. GPL-3.0.",
-  "stars": 42,
+  "stars": 43,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-01T06:29:41Z",
@@ -29416,7 +29416,7 @@
   "stars": 26,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:55:12Z",
+  "pushedAt": "2026-12-15T12:15:02Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -35886,8 +35886,7 @@
   "sources": [
    "awesome-decomp-games",
    "awesome-decomp-games-zh",
-   "gamingnews5-decomps",
-   "topic:static-recompilation"
+   "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
   "approved": false,
@@ -40462,7 +40461,7 @@
   "repo": "Confetti3/SF4-Ember-Netplay",
   "url": "https://github.com/Confetti3/SF4-Ember-Netplay",
   "description": "Private rollback rooms and a controller-first overlay for Ultra Street Fighter IV. An unofficial experimental port of Anthony Danducci's sf4e.",
-  "stars": 217,
+  "stars": 216,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T19:58:22Z",
@@ -58085,7 +58084,7 @@
   "stars": 591,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:33:44Z",
+  "pushedAt": "2026-12-15T12:15:41Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -65302,7 +65301,7 @@
   "repo": "ewing002/openassault",
   "url": "https://github.com/ewing002/openassault",
   "description": "Native rewrite of Blue Byte's Extreme Assault (1997); needs your own copy of the game",
-  "stars": 3,
+  "stars": 4,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-10T19:41:53Z",
@@ -65684,7 +65683,7 @@
   "repo": "EXOK/Celeste64",
   "url": "https://github.com/EXOK/Celeste64",
   "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
-  "stars": 2072,
+  "stars": 2073,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-09-07T06:19:47Z",
@@ -67800,7 +67799,7 @@
   "stars": 591,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:33:44Z",
+  "pushedAt": "2026-12-15T12:15:41Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v0.5.0",
@@ -68401,7 +68400,7 @@
   "stars": 33,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:12:50Z",
+  "pushedAt": "2026-12-15T12:17:30Z",
   "license": "Apache-2.0",
   "release": {
    "tag": "v1.2.0",
@@ -69359,7 +69358,7 @@
   "stars": 1,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:54:39Z",
+  "pushedAt": "2026-12-15T12:15:00Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -86276,10 +86275,10 @@
   "repo": "horizon-rust/horizon",
   "url": "https://github.com/horizon-rust/horizon",
   "description": "Minecraft 26.3 rewritten in Rust.",
-  "stars": 13467,
+  "stars": 13470,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:10:57Z",
+  "pushedAt": "2026-12-15T12:15:50Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "launcher@0.2.110",
@@ -92984,11 +92983,11 @@
   "stars": 3312,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:11:41Z",
+  "pushedAt": "2026-12-15T12:13:14Z",
   "license": "GPL-3.0",
   "release": {
-   "tag": "v3.4.1",
-   "date": "2026-12-14T22:34:34Z"
+   "tag": "v3.4.2",
+   "date": "2026-12-15T12:13:15Z"
   },
   "sources": [
    "awesome-decomp-games",
@@ -97249,7 +97248,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:00:46Z",
+  "pushedAt": "2026-12-15T12:16:21Z",
   "license": "MIT",
   "release": {
    "tag": "v0.1.0",
@@ -113768,7 +113767,7 @@
   "stars": 17066,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:10:49Z",
+  "pushedAt": "2026-12-15T12:13:44Z",
   "license": "GPL-3.0",
   "release": {
    "tag": "v1.3.1",
@@ -137005,7 +137004,7 @@
   "repo": "MrJackSpade/SuperMetroidDecomp",
   "url": "https://github.com/MrJackSpade/SuperMetroidDecomp",
   "description": null,
-  "stars": 222,
+  "stars": 224,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-15T11:15:08Z",
@@ -139144,7 +139143,7 @@
   "stars": 0,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:52:36Z",
+  "pushedAt": "2026-12-15T12:15:57Z",
   "license": "MIT",
   "release": null,
   "sources": [
@@ -140239,7 +140238,7 @@
   "stars": 292,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:12:38Z",
+  "pushedAt": "2026-12-15T12:17:25Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v1.0.11-alpha.3",
@@ -152417,7 +152416,7 @@
   "stars": 28,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-14T10:14:48Z",
+  "pushedAt": "2026-12-15T12:13:28Z",
   "license": "MIT",
   "release": {
    "tag": "latest",
@@ -153540,7 +153539,7 @@
   "stars": 819,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T08:24:42Z",
+  "pushedAt": "2026-12-15T12:13:47Z",
   "license": "AGPL-3.0",
   "release": {
    "tag": "v0.3.60.1",
@@ -156813,6 +156812,8 @@
   "license": "MIT",
   "release": null,
   "sources": [
+   "topic:recompilation",
+   "topic:static-recompilation",
    "unbaked"
   ],
   "firstSeen": "2026-11-26",
@@ -165897,7 +165898,7 @@
   "repo": "projectarchangelrecomped/RecompHeroes",
   "url": "https://github.com/projectarchangelrecomped/RecompHeroes",
   "description": null,
-  "stars": 80,
+  "stars": 81,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-14T18:51:54Z",
@@ -169422,7 +169423,7 @@
   "stars": 109,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:56:42Z",
+  "pushedAt": "2026-12-15T12:13:46Z",
   "license": "MIT",
   "release": {
    "tag": "v0.8.3",
@@ -171343,7 +171344,7 @@
   "stars": 201,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:07:23Z",
+  "pushedAt": "2026-12-15T12:16:56Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -175471,7 +175472,7 @@
   "stars": 5969,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:03:26Z",
+  "pushedAt": "2026-12-15T12:13:57Z",
   "license": "NOASSERTION",
   "release": null,
   "sources": [
@@ -183331,7 +183332,7 @@
   "stars": 62,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T11:56:55Z",
+  "pushedAt": "2026-12-15T12:15:13Z",
   "license": "MIT",
   "release": {
    "tag": "v0.28.0",
@@ -183351,7 +183352,7 @@
   "stars": 11,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:13:19Z",
+  "pushedAt": "2026-12-15T12:16:51Z",
   "license": "MIT",
   "release": {
    "tag": "v0.14.0",
@@ -202904,7 +202905,7 @@
   "repo": "Supermedo/bloodborne_pc",
   "url": "https://github.com/Supermedo/bloodborne_pc",
   "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
-  "stars": 5971,
+  "stars": 5972,
   "archived": false,
   "fork": true,
   "pushedAt": "2026-12-08T11:03:43Z",
@@ -207207,7 +207208,7 @@
   "stars": 12,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:11:39Z",
+  "pushedAt": "2026-12-15T12:16:32Z",
   "license": "MIT",
   "release": {
    "tag": "v0.18.1",
@@ -209727,7 +209728,7 @@
   "repo": "TheDemandingNinja/Pluckomp",
   "url": "https://github.com/TheDemandingNinja/Pluckomp",
   "description": "Static recompilation of Pikmin 4 to native x86-64 with a Vulkan renderer",
-  "stars": 45,
+  "stars": 46,
   "archived": false,
   "fork": false,
   "pushedAt": "2026-12-11T01:08:57Z",
@@ -216721,7 +216722,6 @@
   "sources": [
    "native-ports",
    "topic:pc-port",
-   "topic:recompilation",
    "topic:static-recompilation",
    "unbaked"
   ],
@@ -218971,7 +218971,7 @@
   "stars": 364,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:03:02Z",
+  "pushedAt": "2026-12-15T12:16:31Z",
   "license": "NOASSERTION",
   "release": {
    "tag": "v0.3.0",
@@ -230555,7 +230555,7 @@
   "stars": 201,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:07:23Z",
+  "pushedAt": "2026-12-15T12:16:56Z",
   "license": "GPL-3.0",
   "release": null,
   "sources": [
@@ -230577,6 +230577,8 @@
   "license": "GPL-3.0",
   "release": null,
   "sources": [
+   "topic:decompilation",
+   "topic:pc-port",
    "unbaked"
   ],
   "firstSeen": "2026-11-28",
@@ -237153,7 +237155,7 @@
   "stars": 892,
   "archived": false,
   "fork": false,
-  "pushedAt": "2026-12-15T12:10:21Z",
+  "pushedAt": "2026-12-15T12:12:50Z",
   "license": "GPL-2.0",
   "release": null,
   "sources": [
