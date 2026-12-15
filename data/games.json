@@ -4167,8 +4167,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Predator: Concrete Jungle PC Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Predator: Concrete Jungle",
+  "summary": "Predator: Concrete Jungle (Xbox, 2005) statically recompiled to a native Windows and Linux port from your own USA disc. The tree ships hand-redrawn Sharp UI texture packs, with fonts rebuilt from Liberation Sans, and no game data.",
+  "buy": "https://www.amazon.com/s?k=Predator+Concrete+Jungle+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "adonis-singh/re4": {
   "repo": "adonis-singh/re4",
@@ -32602,8 +32619,23 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Snowboard Kids Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo 64",
+  "original": "Snowboard Kids",
+  "summary": "A matching decompilation of Snowboard Kids (N64) for US, JP and PAL versions that rebuilds an identical ROM from decompiled C plus assets extracted from your own cartridge ROM at build time. No game assets are shipped, and it is explicitly not a port.",
+  "buy": "https://www.amazon.com/s?k=Snowboard+Kids+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "cdlewis/snowboardkids-recomp": {
   "repo": "cdlewis/snowboardkids-recomp",
@@ -54821,8 +54853,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Pokémon Colosseum Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Pokémon Colosseum",
+  "summary": "A matching GameCube decompilation of Pokémon Colosseum (GC6E01) built with dtk-template from your own disc image. It claims 100% matched code and data across the DOL and 25 REL modules, with no game assets shipped.",
+  "buy": "https://www.amazon.com/s?k=Pok%C3%A9mon+Colosseum+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "douglashalse/ssx3recompandroid": {
   "repo": "DouglasHalse/SSX3RecompAndroid",
@@ -60528,8 +60577,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ghost Recon 2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Tom Clancy's Ghost Recon 2",
+  "summary": "Tom Clancy's Ghost Recon 2 (Xbox, 2004) statically recompiled from its default.xbe into a native Windows port with Vulkan, mouse look and widescreen. No game data is included; copy your own disc files into the game folder.",
+  "buy": "https://www.amazon.com/s?k=Tom+Clancy%27s+Ghost+Recon+2+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "elkev118/summitstrike-recomp": {
   "repo": "ElKev118/summitstrike-recomp",
@@ -69491,8 +69556,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Medal of Honor PSX Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Medal of Honor",
+  "summary": "Medal of Honor (PlayStation, SLUS-00974) statically recompiled with psxrecomp for flat Windows play, with mouse and keyboard support and an experimental VR alpha. You supply your own disc image; no game data is included.",
+  "buy": "https://www.amazon.com/s?k=Medal+of+Honor+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "fractalengineer/medal-of-honor-underground-psx-recomp": {
   "repo": "FractalEngineer/Medal-Of-Honor-Underground-PSX-Recomp",
@@ -81827,8 +81908,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "FableDroid (Fable II Android)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Fable II",
+  "summary": "Fable II (Xbox 360, GOTY) statically recompiled to arm64 Android with a Vulkan renderer, built on the approved himdo desktop recompilation. It contains no game content; the launcher installs from your own supported ISO.",
+  "buy": "https://www.amazon.com/s?k=Fable+II+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "harmanuppal019-lgtm/popww-ww-ios": {
   "repo": "harmanuppal019-lgtm/popww-ww-ios",
@@ -82832,8 +82929,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Byte Tactics (Total Annihilation Decompilation)",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Total Annihilation",
+  "summary": "Total Annihilation (PC) matching decompilation in C++ that compiles with the original Visual C++ 5.0 toolchain to a byte-identical TotalA.exe (100% of code claimed matched). No game files ship; own-copy art/exe is taken locally, and data/*.csv are decompilation tables.",
+  "buy": "https://www.amazon.com/s?k=Total+Annihilation+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "hedge-dev/unleashedrecomp": {
   "repo": "hedge-dev/UnleashedRecomp",
@@ -97506,8 +97617,24 @@
    "topic:n64recomp"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "WWF No Mercy Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "WWF No Mercy",
+  "summary": "WWF No Mercy (N64) statically recompiled with N64Recomp into a native Windows PC port, in beta: boots, plays matches and keeps flash saves. Only the USA Rev 1 ROM is accepted. The tree ships fonts, icons, screenshots and CC0 starter model packs, no game assets.",
+  "buy": "https://www.amazon.com/s?k=WWF+No+Mercy+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jessetbh/wwfwrestlemania2000recomp": {
   "repo": "jessetbh/WWFWrestleMania2000Recomp",
@@ -134198,8 +134325,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Xenoblade Chronicles: Definitive Edition NS2 Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Xenoblade Chronicles: Definitive Edition",
+  "summary": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition (v2.0.0) statically recompiled to Windows x64 with Vulkan, forked from the XC2 NS2 recomp toolkit. It boots to title and plays as a milestone, from your own .nup dump.",
+  "buy": "https://www.amazon.com/s?k=Xenoblade+Chronicles+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "morpheustrek/downwell-miaui-port": {
   "repo": "MorpheusTrek/Downwell-MiaUi-port",
@@ -138750,8 +138893,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Soulcalibur II HD Online Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "Soulcalibur II HD Online",
+  "summary": "Soulcalibur II HD Online (PS3, NPUB31366) statically recompiled so the PSN game package and its license are translated to C++ on your own machine and run natively on macOS, Windows or Linux. Nothing from the game or Sony firmware is in the repository; the update is optional.",
+  "buy": "https://www.amazon.com/s?k=Soulcalibur+II+HD+Online+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "n0madic/soulcalibur3-recomp": {
   "repo": "n0madic/Soulcalibur3-recomp",
@@ -190870,8 +191032,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Severance: Blade of Darkness Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Severance: Blade of Darkness",
+  "summary": "Severance: Blade of Darkness (PC, classic v1.01) decompiled source recovery: function-by-function C++ reconstruction with the remaining assembly kept in tree, four modules fully recovered and Blade.exe/rOpenGL still partial. Its bitmaps are small dialog resources, and building runs on Windows.",
+  "buy": "https://www.amazon.com/s?k=Severance+Blade+of+Darkness+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "smartdude400/flute-of-age-2ds": {
   "repo": "Smartdude400/flute-of-age-2ds",
@@ -192151,8 +192327,25 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Digger Reloaded",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Digger",
+  "summary": "Digger Reloaded is a standalone SDL remake of the 1983 IBM PC game Digger, porting Andrew Jenner's Digger Remastered code to Windows, Linux and macOS with network play and a secondary WebAssembly build. It needs no original copy; the .drf/.edrf files are test recordings.",
+  "buy": "https://www.amazon.com/s?k=Digger+IBM+PC+1983&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "softbearstudios/kiomet": {
   "repo": "SoftbearStudios/kiomet",
@@ -194062,8 +194255,22 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenSHC (Stronghold Crusader)",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Stronghold Crusader",
+  "summary": "OpenSHC reimplements Stronghold Crusader 1.41 function by function (94.2% of functions by Dec 2026) as a DLL hooked into the original game, with byte-level comparison against the original binary. You need your own Latin 1.41 copy; the tree's images are documentation only.",
+  "buy": "https://www.amazon.com/s?k=Stronghold+Crusader+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "sourcehold/sourcehold": {
   "repo": "sourcehold/Sourcehold",
@@ -201507,8 +201714,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Kirby's Epic Yarn Decompilation",
+  "type": "decomp",
+  "platform": "Wii",
+  "original": "Kirby's Epic Yarn",
+  "summary": "A work-in-progress matching decompilation of Kirby's Epic Yarn (Wii, USA RK5E01) for research into the original code. The tree has no game assets or assembly and only two documentation PNGs; an existing copy of the game is required to build.",
+  "buy": "https://www.amazon.com/s?k=Kirby%27s+Epic+Yarn+Wii&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Wii+console&tag=indkin-20"
  },
  "swiftshine/wlsi": {
   "repo": "Swiftshine/wlsi",
@@ -210076,8 +210300,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "inFAMOUS 2 PC Port (ThiagoFraga761)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation 3",
+  "original": "inFAMOUS 2",
+  "summary": "inFAMOUS 2 (PS3, BCUS98125 01.00) statically recompiled with ps3recomp to native Linux and Windows, with Vulkan rendering up to 4K and keyboard and mouse play. The builder kit works from your own dump and ships no game files.",
+  "buy": "https://www.amazon.com/s?k=inFAMOUS+2+PlayStation+3&tag=indkin-20",
+  "hosts": [
+   "Linux",
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+3+console&tag=indkin-20"
  },
  "thiagolira/trouble-makers-pc-recomp": {
   "repo": "ThiagoLira/trouble-makers-pc-recomp",
@@ -226506,8 +226747,26 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "DinoTale (Yoshi's Story Recomp)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Yoshi's Story",
+  "summary": "Yoshi's Story (N64, USA) statically recompiled with N64Recomp for native Windows, Linux and Steam Deck play from your own ROM, with widescreen options and remappable controls. No game files are included; the risky tree files are fonts and UI icons.",
+  "buy": "https://www.amazon.com/s?k=Yoshi%27s+Story+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "wootbeer/gsrandroid": {
   "repo": "wootbeer/gsrandroid",
@@ -234250,8 +234509,24 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty 3 PC Edition (Project 1944)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty 3",
+  "summary": "Call of Duty 3 (Xbox 360) statically recompiled with ReXGlue into a native Windows build with level DLLs and a launcher. You supply your own legally obtained copy; the whole campaign is not yet verified beyond early missions.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+3+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "zenit2893-cmyk/project-1944": {
   "repo": "zenit2893-cmyk/Call-of-Duty-3-PC-Editon",
@@ -234854,8 +235129,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Bayonetta 2 Recomp (Moon River)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo Switch",
+  "original": "Bayonetta 2",
+  "summary": "Bayonetta 2 (Switch, v1.2) statically recompiled on your PC from your own dump into a native Windows or Linux program with a Vulkan renderer. No game code, assets, SDK code, firmware or keys are included; everything derived from a dump is generated locally.",
+  "buy": "https://www.amazon.com/s?k=Bayonetta+2+Nintendo+Switch&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+Switch+console&tag=indkin-20"
  },
  "zexyen/scarborough": {
   "repo": "Zexyen/scarborough",
