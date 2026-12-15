@@ -2,6 +2,12 @@
  {
   "at": "2026-12-15",
   "type": "release",
+  "repo": "MysteriousAeon/rayman3-hd-recompiled",
+  "tag": "v1.7.0"
+ },
+ {
+  "at": "2026-12-15",
+  "type": "release",
   "repo": "zolaware/reblue",
   "tag": "v1.6.0"
  },
@@ -1192,11 +1198,5 @@
   "type": "release",
   "repo": "gminustwo/3dnew-world",
   "tag": "v1.3.4"
- },
- {
-  "at": "2026-12-11",
-  "type": "release",
-  "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
-  "tag": "v0.5.0"
  }
 ]
