@@ -4651,8 +4651,22 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "OpenJPOG Decompilation",
+  "type": "decomp",
+  "platform": "PC",
+  "original": "Jurassic Park: Operation Genesis",
+  "summary": "A decompilation of Jurassic Park: Operation Genesis and the Toshi Engine 1.0 in C++, built for Windows with Visual Studio. The tree is source and third-party SDKs only; you supply your own JPOG data to run it.",
+  "buy": "https://www.amazon.com/s?k=Jurassic+Park+Operation+Genesis+PC&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "adventuret/opentoshi": {
   "repo": "AdventureT/OpenToshi",
@@ -10427,8 +10441,26 @@
    "topic:n64recomp"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "AeroGauge Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "AeroGauge",
+  "summary": "AeroGauge (N64, USA/Japan Rev A) statically recompiled into native Windows, Linux and Android builds with local split-screen, mostly playable in beta. You must supply your own legally dumped 8MiB ROM.",
+  "buy": "https://www.amazon.com/s?k=AeroGauge+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "alondero/automobililamborghini-recomp": {
   "repo": "alondero/automobililamborghini-recomp",
@@ -11973,8 +12005,27 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Legend of Legaia Re",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Legend of Legaia",
+  "summary": "A from-scratch Rust port of Legend of Legaia (PlayStation, USA SCUS-94254) playing New Game to the ending credits natively on Windows, Linux, macOS and Android from your own disc image.",
+  "buy": "https://www.amazon.com/s?k=Legend+of+Legaia+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS",
+   "Android"
+  ],
+  "playability": "finished",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "andrewboudreau/sm64ds-vita": {
   "repo": "andrewboudreau/sm64ds-vita",
@@ -18337,8 +18388,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "RAC-RS 2",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PlayStation 2",
+  "original": "Ratchet & Clank: Going Commando",
+  "summary": "An unofficial Rust PC port of Ratchet & Clank 2: Going Commando built from your own supported PS2 disc ISO (PAL, US or Japanese serials). Windows and Linux setup; no disc or extracted content is included.",
+  "buy": "https://www.amazon.com/s?k=Ratchet+%26+Clank+Going+Commando+PlayStation+2&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+2+console&tag=indkin-20"
  },
  "asomimlrxd/starfall": {
   "repo": "asomimlrxd/Starfall",
@@ -31625,8 +31693,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-08",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mirror's Edge Apple Silicon Port",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Mirror's Edge",
+  "summary": "Mirror's Edge (2008 PC) statically recompiled to a native ARM64 macOS app rendering through Metal, with no Vulkan, DXVK, Wine or Rosetta at runtime. Build it locally from your own DRM-free GOG copy (SteamStub copies unsupported); about 270 C shards lift on first build and no game files ship in the repo.",
+  "buy": "https://www.amazon.com/s?k=Mirror%27s+Edge+PC&tag=indkin-20",
+  "hosts": [
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "captainj-sparrow/astral-chain-pc-recomp": {
   "repo": "captainj-sparrow/astral-chain-pc-recomp",
@@ -33262,8 +33345,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Legend of Mana Decompilation",
+  "type": "decomp",
+  "platform": "PlayStation",
+  "original": "Legend of Mana",
+  "summary": "A matching decompilation of Legend of Mana for PlayStation in C, with the US and Japanese releases both fully linked from the same sources and bit-identical compressor round-trips. You supply your own disc files.",
+  "buy": "https://www.amazon.com/s?k=Legend+of+Mana+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "celophi/lom-native": {
   "repo": "celophi/lom-native",
@@ -55356,8 +55456,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Ballanced",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Ballance",
+  "summary": "A source-level reimplementation of Ballance combining BallancePlayer with a reimplemented Virtools engine runtime, cross-platform on SDL3 for Windows, Linux and macOS. You need a legal copy of the original game.",
+  "buy": "https://www.amazon.com/s?k=Ballance+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "dpjudas/surrealengine": {
   "repo": "dpjudas/SurrealEngine",
@@ -81099,8 +81216,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-06",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Shin Megami Tensei NINE Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Shin Megami Tensei NINE",
+  "summary": "Shin Megami Tensei NINE (Xbox, Japanese retail disc) statically recompiled with xboxrecomp into a native Windows program, Japanese base with optional Chinese and English-patch imports. Bring your own ISO.",
+  "buy": "https://www.amazon.com/s?k=Shin+Megami+Tensei+NINE+Xbox&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "gzhneo/game": {
   "repo": "gzhneo/Game",
@@ -99603,8 +99736,24 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Star Fox 64 Dreamcast Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Star Fox 64",
+  "summary": "Star Fox 64 ported to real Dreamcast hardware from sonicdcer's decompilation, with a raw PowerVR Fast3D backend, VMU saves and rumble support. Build it yourself from your own US Rev A N64 ROM (SHA-1 pinned); no CDI is provided and emulator use is unsupported.",
+  "buy": "https://www.amazon.com/s?k=Star+Fox+64+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Dreamcast"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "jnmartin84/sonic-r": {
   "repo": "jnmartin84/sonic-r",
@@ -102709,8 +102858,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic Heroes Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo GameCube",
+  "original": "Sonic Heroes",
+  "summary": "A work-in-progress matching decompilation of Sonic Heroes for GameCube (NTSC-U G9SE8P) in C and C++ with the original CodeWarrior compilers, rebuilding the retail game byte for byte. It is not a playable port.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Heroes+Nintendo+GameCube&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+GameCube+console&tag=indkin-20"
  },
  "joyelthedev/jbytemod-reforked": {
   "repo": "JoyelTheDev/JByteMod-ReForked",
@@ -109450,8 +109616,24 @@
    "openportsgames"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Halo: Combat Evolved Anbernic Port",
+  "type": "port",
+  "stage": "playable",
+  "platform": "Xbox",
+  "original": "Halo: Combat Evolved",
+  "summary": "Halo: Combat Evolved (Xbox) ported from the OpenCE decompilation to native ARM64 for Allwinner H700 handhelds running Knulli or muOS, tested in menus and three campaign levels. Bring your own Xbox disc image.",
+  "buy": "https://www.amazon.com/s?k=Halo+Combat+Evolved+Xbox&tag=indkin-20",
+  "hosts": [
+   "Linux"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Original+Xbox+console&tag=indkin-20"
  },
  "kirklandsig/halo-mega-bloks-decompiled": {
   "repo": "kirklandsig/halo-mega-bloks-decompiled",
@@ -112339,8 +112521,25 @@
    "gamingnews5-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Unity Underground",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Ultima Underworld",
+  "summary": "A Unity remake of Ultima Underworld (1992) with new 3D models, lighting and modern controls, fully playable start to finish on Windows and via Proton on Linux and Steam Deck. Levels, music and cutscenes use your copy.",
+  "buy": "https://www.amazon.com/s?k=Ultima+Underworld+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck"
+  ],
+  "playability": "finished",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "kwintenvdb/willow-game-remake": {
   "repo": "Kwintenvdb/Willow-Game-Remake",
@@ -115215,8 +115414,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-12-01",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Spyro Recomp Trilogy",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "PlayStation",
+  "original": "Spyro the Dragon / Spyro 2: Ripto's Rage! / Spyro: Year of the Dragon",
+  "summary": "Native PC ports of Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon (PlayStation, PAL and NTSC) built by PSXRecomp static recompilation from your own disc images in this Windows/Linux app, which then launches and configures them. No game data, code or prebuilt games ship.",
+  "buy": "https://www.amazon.com/s?k=Spyro+the+Dragon+PlayStation&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=PlayStation+1+console&tag=indkin-20"
  },
  "leoncon99/spyro-recomp-trilogy-deps": {
   "repo": "leoncon99/Spyro-Recomp-Trilogy-Deps",
@@ -128273,8 +128489,25 @@
    "osgameclones"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "MAXR",
+  "type": "remake",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "M.A.X.: Mechanized Assault & Exploration",
+  "summary": "MAXR is a turn-based strategy remake of M.A.X.: Mechanized Assault & Exploration (1996) for Windows, Linux and macOS, playable standalone with bundled free graphics or with original graphics/sounds from your own CD/GOG via resinstaller. Network play is the focus; single-player missions and AI are still missing.",
+  "buy": "https://www.amazon.com/s?k=M.A.X.+Mechanized+Assault+and+Exploration+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "partial",
+  "requires": [
+   "none"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "maxsavenkov/drdestructo2": {
   "repo": "MaxSavenkov/drdestructo2",
@@ -136016,8 +136249,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Stunts HD",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "MS-DOS",
+  "original": "Stunts",
+  "summary": "Stunts (DOS, 1990) with your own GAME.EXE translated instruction by instruction to JavaScript on a small emulated DOS PC, redrawn in HD 3D with widescreen. Play in a browser or the desktop Windows, Linux and macOS apps; no game files are included or hosted.",
+  "buy": "https://www.amazon.com/s?k=Stunts+4D+Sports+Driving+MS-DOS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "mr-finster/vf1-recomp": {
   "repo": "mr-finster/vf1-recomp",
@@ -140827,8 +141077,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Mario Party Recompiled",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Mario Party",
+  "summary": "Mario Party (N64, USA) statically recompiled with N64Recomp and RT64 into native Windows and Linux builds, playing boards and minigames in widescreen. Bring your own .z64 ROM; no ROM or extracted game data ships.",
+  "buy": "https://www.amazon.com/s?k=Mario+Party+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "n64hub/paper-mario-recomp": {
   "repo": "n64hub/paper-mario-recomp",
@@ -142606,8 +142873,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "NocturneDecomp",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Nocturne",
+  "summary": "A non-matching reverse-engineered recreation of Nocturne (1999, PC) from Ghidra pseudocode with a compatibility layer, playable in alpha form on Linux and Windows from your own copy, with macOS and Arm Linux builds untested. A clean C++ recreation and Blair Witch engine support are in progress; no game data ships.",
+  "buy": "https://www.amazon.com/s?k=Nocturne+1999+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "nearoo/wario-land-3": {
   "repo": "Nearoo/Wario-Land-3",
@@ -170443,8 +170727,24 @@
    "native-ports"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "2010 FIFA World Cup South Africa Recomp",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "2010 FIFA World Cup South Africa",
+  "summary": "2010 FIFA World Cup South Africa (Xbox 360) recompiled with ReXGlue into a Windows PC port built locally from your own ISO, based on a FIFA Street port template. Matches run in testing (title through gameplay, a hand-played throw-in), but some qualification paths crash; no game files or generated code ship.",
+  "buy": "https://www.amazon.com/s?k=2010+FIFA+World+Cup+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Windows"
+  ],
+  "playability": "partial",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "ramn100dev/galaxies": {
   "repo": "ramn100dev/Galaxy-Wars-Galadroid",
@@ -179587,8 +179887,25 @@
    "samidy-decomps"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Sonic Rush Adventure Decompilation",
+  "type": "decomp",
+  "platform": "Nintendo DS",
+  "original": "Sonic Rush Adventure",
+  "summary": "Work-in-progress matching decompilation of Sonic Rush Adventure (Nintendo DS, EU rev01) building a byte-identical ROM from your own baserom.nds. Most assembly is extracted and categorised, library C is largely still to decompile, and the build is not shiftable.",
+  "buy": "https://www.amazon.com/s?k=Sonic+Rush+Adventure+Nintendo+DS&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "builds-only",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+DS+console&tag=indkin-20"
  },
  "ruslan831/plantsvszombies-decompilation": {
   "repo": "ruslan831/PlantsVsZombies-decompilation",
@@ -208170,8 +208487,27 @@
    "recomphaven"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Rocket-R",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Nintendo 64",
+  "original": "Rocket: Robot on Wheels",
+  "summary": "Rocket: Robot on Wheels (N64, US NSUE) recompiled from RocketRet's matching decompilation with N64Recomp and RT64 for Windows, Linux, Steam Deck and Android. Supply your own unmodified US ROM (canonical SHA-1 pinned); the game is not included. Linux ARM64 and some Android GPUs still need testing.",
+  "buy": "https://www.amazon.com/s?k=Rocket+Robot+on+Wheels+Nintendo+64&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "Steam Deck",
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Nintendo+64+console&tag=indkin-20"
  },
  "thatkidluke/superghoulsnghostssnesrecomp": {
   "repo": "thatkidluke/SuperGhoulsNGhostsSNESRecomp",
@@ -232504,8 +232840,24 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-28",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "Call of Duty 4 Recompiled (Android)",
+  "type": "recomp",
+  "stage": "playable",
+  "platform": "Xbox 360",
+  "original": "Call of Duty 4: Modern Warfare",
+  "summary": "Call of Duty 4: Modern Warfare (Xbox 360) statically recompiled with XenonRecomp into a native Android ARM64 app building campaign and multiplayer on-device from your own disc .iso. No game data is included.",
+  "buy": "https://www.amazon.com/s?k=Call+of+Duty+4+Modern+Warfare+Xbox+360&tag=indkin-20",
+  "hosts": [
+   "Android"
+  ],
+  "playability": "playable",
+  "requires": [
+   "disc"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Xbox+360+console&tag=indkin-20"
  },
  "yassinsolim/ghosts-recomp": {
   "repo": "yassinsolim/ghosts-recomp",
@@ -234149,8 +234501,25 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Reckoning for Yamagi Quake II",
+  "type": "port",
+  "stage": "playable",
+  "platform": "PC",
+  "original": "Quake II: The Reckoning",
+  "summary": "The Reckoning for Yamagi Quake II is a bugfixed build of Quake II's first official missionpack, based on id's Quake II SDK source (GPL-2.0) with hundreds of fixes and convenience features. Made for the approved Yamagi client and compatible with Quake II 3.20; your own Reckoning data is required and no game data ships.",
+  "buy": "https://www.amazon.com/s?k=Quake+II+The+Reckoning+PC&tag=indkin-20",
+  "hosts": [
+   "Windows",
+   "Linux",
+   "macOS"
+  ],
+  "playability": "playable",
+  "requires": [
+   "dump"
+  ],
+  "verifiedAt": "2026-12-14"
  },
  "yquake2/yquake2": {
   "repo": "yquake2/yquake2",
@@ -236149,8 +236518,23 @@
    "unbaked"
   ],
   "firstSeen": "2026-11-25",
-  "approved": false,
-  "gone": false
+  "approved": true,
+  "gone": false,
+  "title": "The Legend of Zelda: The Wind Waker HD Decompilation",
+  "type": "decomp",
+  "platform": "Wii U",
+  "original": "The Legend of Zelda: The Wind Waker HD",
+  "summary": "Verified decompilation of The Legend of Zelda: The Wind Waker HD (Wii U US): 38,828 of 39,713 cking.rpx functions rewritten in C++ and differentially tested against your own copy. It is hybrid with the recomp port and does not build into a game on its own; no game code, assets or keys ship.",
+  "buy": "https://www.amazon.com/s?k=The+Legend+of+Zelda+The+Wind+Waker+HD+Wii+U&tag=indkin-20",
+  "hosts": [],
+  "playability": "builds-only",
+  "requires": [
+   "disc",
+   "dump",
+   "keys"
+  ],
+  "verifiedAt": "2026-12-14",
+  "buyConsole": "https://www.amazon.com/s?k=Wii+U+console&tag=indkin-20"
  },
  "zeldawwhdrecomp/zeldawwhdrecomp": {
   "repo": "ZeldaWWHDRecomp/ZeldaWWHDRecomp",
