@@ -1,5 +1,395 @@
 [
  {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
+  "tag": "v0.9.5-beta"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "YuriPlanet/vera20k",
+  "tag": "v0.5.2"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "weile10000/xc2-ns2-recomp",
+  "tag": "v0.5.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "VlcekM/MeitouClient",
+  "tag": "launcher-v1.29.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "vita-recomps/ss-delta",
+  "tag": "v0.9.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "VCKing101/Dissidia012-pc",
+  "tag": "v1.0.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "ttom795/Fallout_Android",
+  "tag": "0.10.8"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Tokatta007/OpenTM2",
+  "tag": "v1.1.28"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Supermedo/gowc-pc",
+  "tag": "v0.1.13"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "smolderyguest/Super3DXPlus",
+  "tag": "v1.3.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "tag": "v1.5.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "saulob/dragons-crown-pro-pc",
+  "tag": "v2.2.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "saulob/crackdown-xbox360-recompiled",
+  "tag": "v1.1.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "sam110411/fastball",
+  "tag": "v0.2.2"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "roz1077/true-crime-new-york-city-recomp",
+  "tag": "v1.0.5"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "RobiasTheTieper/open-blood-money",
+  "tag": "v0.1.19"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "rimidalv333/longshot-oberon",
+  "tag": "v4.0.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "ps4star/WhiteRecomp",
+  "tag": "v0.0.42"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "ps4star/AlbaRecomp",
+  "tag": "v22"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "previouslevelgames/recharged",
+  "tag": "v1.2.10"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "PateeerQ/FreedomUniteRecomp",
+  "tag": "v0.5.3"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "pakompom/SpaceRangersHD_FPC",
+  "tag": "build-20261221-080951-2d466e0b4ef1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "OpokXeno/project-zohar",
+  "tag": "0.4.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "openOMSI-org/openOMSI",
+  "tag": "v0.3.62"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "mr-finster/vf3-recomp",
+  "tag": "v1.0.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "mr-finster/vf2-recomp",
+  "tag": "v1.0.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "mr-finster/vf1-recomp",
+  "tag": "v1.10.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "tag": "v0.1.268"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "MiniBandit/MKW-3DS",
+  "tag": "v0.8.4"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "meathax/smashport",
+  "tag": "v1.0.33"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "mattkuhnQAAI/sfiii-native",
+  "tag": "v0.9.7"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "mathewdouglas/Project-Tourline-5",
+  "tag": "v0.7.2"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Mango77x/MHForever",
+  "tag": "v0.19.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "LuvAbyss/B3-Express",
+  "tag": "0.5.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "loremipsum1077/NSD3Recomp",
+  "tag": "v0.4.74"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "linkssy2/RoadRash64Recompiled",
+  "tag": "v1.5.2"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "lakshya16157/midtown-madness-3-PC-Native",
+  "tag": "v2.8.10"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "j0braun/overbright",
+  "tag": "v0.15.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
+  "tag": "v0.9.18"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "i2kiselev/fm4-static-recomp",
+  "tag": "v0.4.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "HDErick/BO2-Requiem-NX",
+  "tag": "0.5.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "gminustwo/primerecomp",
+  "tag": "v0.2.3"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "gminustwo/albs",
+  "tag": "v0.1.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "germanalvarez15/nfsmw-vita",
+  "tag": "1.7.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+  "tag": "v1.2.41"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "gamboozino/ngbrecomp",
+  "tag": "v1.2.1"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "freefrank/LostOdysseyRecomp",
+  "tag": "v1.2.3"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "fabiangreffrath/taradino",
+  "tag": "20261220"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "ElKiro1311/smrpg-recompiled",
+  "tag": "0.69.2-beta"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "eliasm4r/AgeOfCalamityRecomp",
+  "tag": "v0.5.22-alpha"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
+  "tag": "v1.3.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "droogie/bbhost",
+  "tag": "v0.2.40"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "djanice1980/VF4-Final-Tuned-Rev-B-Recomp",
+  "tag": "v0.5.66"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Dittobyte/Recompia",
+  "tag": "v0.25.10"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+  "tag": "v1.6.5"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "cheviman/outrunners-port",
+  "tag": "v2.0.2"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
+  "tag": "v0.9.8e"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "BytesNRust/spirited-drive",
+  "tag": "v0.18.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "Buyukcaglar/NFS3",
+  "tag": "v1.3.7"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "bhuiyah/ff9-recomp-android",
+  "tag": "v1.0.59"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "bhuiyah/ff7-recomp-android",
+  "tag": "v2.0.63"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "batinium/gta-stories-recompiled",
+  "tag": "v0.3.4"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "AndrewAltimit/legend-of-legaia-re",
+  "tag": "v1.64.0"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "AksharDP/xc2-recomp",
+  "tag": "v0.1.16"
+ },
+ {
+  "at": "2026-12-21",
+  "type": "release",
+  "repo": "afcurtis/THPSource2",
+  "tag": "v1.2.0"
+ },
+ {
   "at": "2026-12-20",
   "type": "release",
   "repo": "Zexyen/Hotel-Luigi",
@@ -808,395 +1198,5 @@
   "type": "release",
   "repo": "danisandoval/Kamata",
   "tag": "v1.4.0"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "cuesta4/GOW3rehooked",
-  "tag": "v0.4.1-beta"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "contatg/Def-Jam-Android-Native-Port",
-  "tag": "v1.5-138-v17"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "codepdbh/nfsu2-recompiled",
-  "tag": "v0.14.21"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "codepdbh/nfsmwpc-recompiled",
-  "tag": "v0.1.20"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "BytesNRust/spirited-drive",
-  "tag": "v0.17.0"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "Buyukcaglar/NFS3",
-  "tag": "v1.3.6"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "Asli-s/NeoTS2",
-  "tag": "v0.4.2"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
-  "tag": "v1.4.0"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "AbdelmoumenDeghbouche/wipeout_pc",
-  "tag": "windows-v0.2.82"
- },
- {
-  "at": "2026-12-19",
-  "type": "release",
-  "repo": "AbdelmoumenDeghbouche/knack_pc",
-  "tag": "v0.1.19"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Zexyen/Moon-River",
-  "tag": "v0.16.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "zer0ducksgiven/Gran-Turismo-4-ReGPU",
-  "tag": "v0.8.0-beta"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "YuutaTsubasa/Free-Riders-Recompiled",
-  "tag": "v0.10.81"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "wootbeer/ortarecomp",
-  "tag": "v0.1.20"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "vfjoo888/SuperTreasure",
-  "tag": "v0.3.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "TwilitRealm/dusklight",
-  "tag": "v2.0.4"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "tmcleroy/cps2recomp",
-  "tag": "v2.7.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "timboat/demons-souls-recomp",
-  "tag": "v2026.12.17"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "ThreeToucansInATrenchcoat/catherinefullbody",
-  "tag": "v2.0.5.1"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "TheBozos/VP2S_Recomp",
-  "tag": "v0.1.7"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "ThatGuyMcd/DKR-R",
-  "tag": "Version1.0.19"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Supermedo/uncharted_pc",
-  "tag": "v0.3.17"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Supermedo/gowc-pc",
-  "tag": "v0.1.11"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Stormy1701/GT-Enhanced",
-  "tag": "v0.9.5"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "sprucey149/openbf",
-  "tag": "v0.3.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
-  "tag": "v1.4.11"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "saulob/dragons-crown-pro-pc",
-  "tag": "v2.1.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "RobiasTheTieper/open-blood-money",
-  "tag": "v0.1.15"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "rob646464/luigis-mansion-recompiled",
-  "tag": "v1.1.8"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "rimidalv333/longshot-oberon",
-  "tag": "v4.0.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "retrogameworld/Diablo3Recomp",
-  "tag": "v1.10.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "recompsmith/Dragon-Quest-IX-Modern",
-  "tag": "v4.10"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "rcostanza/resogun-recomp",
-  "tag": "v0.17"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "r2109732-coder/guardians",
-  "tag": "v0.0.2"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
-  "tag": "v20261218-1537"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "power-pudu/egg-of-time",
-  "tag": "v1.8.1"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Petexy/Golden-Fist-Launcher",
-  "tag": "v0.10.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "patchzyy/Wiicompiled",
-  "tag": "v0.9.12"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "pakompom/SpaceRangersHD_FPC",
-  "tag": "build-20261218-051019-5365253f3c8c"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "OpokXeno/project-zohar",
-  "tag": "0.3.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
-  "tag": "v0.6.3"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "nvd123-YT/MK7Recomp",
-  "tag": "v1.2.7"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "nsmbu-recomp/nsmbu-recomp",
-  "tag": "v0.16.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "nikolaygorb/PerfectDarkRemasterRecomp",
-  "tag": "1.9"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
-  "tag": "v1.24.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "n64hub/mario-party-recomp",
-  "tag": "v0.2.98"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "MormonFTP-hub/gt5-recomp",
-  "tag": "v0.1.258"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "meathax/smashport",
-  "tag": "v1.0.31"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "mauricristiano95-hub/F1_CE_PS3",
-  "tag": "0.7.2"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Mango77x/MHForever",
-  "tag": "v0.18.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "Lucas-blip-png/dkb-pc-recomp",
-  "tag": "v0.7.1"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "loremipsum1077/NSD3Recomp",
-  "tag": "v0.4.70"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "linkssy2/DarkwatchDarkerEdition",
-  "tag": "v0.8.5"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "kirby-letsgo/oracles-decomp",
-  "tag": "v1.0.19"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "kayliox/transformers-armada-recomp",
-  "tag": "setup-v1.0.8"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "kanapitsas/source-recomp",
-  "tag": "v0.5.2"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "jmars125/xcx-recomp",
-  "tag": "v0.2.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "j0braun/overbright",
-  "tag": "v0.12.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "imyourhuckleberryponcho/Pokemon-XD-PC-Port",
-  "tag": "v0.9.14"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
-  "tag": "v0.8.5"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "himdo/Fable-2-Recomp",
-  "tag": "1.7.0"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "HighDrexler/RACiT",
-  "tag": "v1.5"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "haaisexyz/dead-aim-pc-port-public",
-  "tag": "v1.3.1"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "GiZcesi/OpenTricky",
-  "tag": "v0.1.8"
- },
- {
-  "at": "2026-12-18",
-  "type": "release",
-  "repo": "gamboozino/ngbrecomp",
-  "tag": "v1.1.10"
  }
 ]
